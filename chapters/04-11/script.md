@@ -68,4 +68,4 @@ OBPI의 주식·채권 조합과 풋옵션 매수 효과의 관계를 설명하�
 
 ## Source pagination note
 
-Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use ../../docs/CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

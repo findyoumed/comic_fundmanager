@@ -24,7 +24,7 @@ def read_json(path):
 
 
 def planned_topics(chapter):
-    plan = ROOT / '01_기획_캐릭터' / f'CHAPTER_{chapter}_PLAN.md'
+    plan = ROOT / 'docs' / f'CHAPTER_{chapter}_PLAN.md'
     if not plan.is_file():
         raise FileNotFoundError(f'Missing {plan.name}; verify this chapter plan before finalizing an episode.')
     topics = []
@@ -157,12 +157,14 @@ def main():
     )
     manifest_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
-    update_plan(ROOT / '01_기획_캐릭터' / f'CHAPTER_{chapter}_PLAN.md', episode, len(assets))
-    source_map = ROOT / '01_기획_캐릭터' / 'SOURCE_TOC_MAP.md'
-    with source_map.open('a', encoding='utf-8') as stream:
+    update_plan(ROOT / 'docs' / f'CHAPTER_{chapter}_PLAN.md', episode, len(assets))
+    production_log = ROOT / 'docs' / 'PRODUCTION_LOG.md'
+    if not production_log.exists():
+        production_log.write_text('# Production log\n', encoding='utf-8')
+    with production_log.open('a', encoding='utf-8') as stream:
         stream.write(f'\n- {today} {episode}: {data["sourcePage"]}; source and visual review passed; {len(assets)} cuts and export manifest verified.\n')
 
-    counts = {ch: len(planned_topics(ch)) for ch in SEQUENCE if (ROOT / '01_기획_캐릭터' / f'CHAPTER_{ch}_PLAN.md').is_file()}
+    counts = {ch: len(planned_topics(ch)) for ch in SEQUENCE if (ROOT / 'docs' / f'CHAPTER_{ch}_PLAN.md').is_file()}
     upcoming = next_episode(chapter, int(topic), counts)
     state_path = ROOT / '.codex' / 'production_state.json'
     if state_path.is_file():

@@ -216,3 +216,5 @@ Physical pages 1037–1044 were directly rendered and visually inspected in the 
 - Current source mapping, script/storyboard, exact visible lettering, speaker/tail, character, narrative, 390px readability and image hashes reviewed: **59/59 (100%)**.
 - All JSON files under the four scoped episode folders were parsed after synchronization.
 - JPG export, manifest/reader refresh, scoped final hook, completion marks and Git remain deferred as directed.
+
+Current location note (2026-11-28): The shared character sheet is now stored at docs/CHARACTER_SHEET.md. The canonical character reference image remains chapters/canonical_character_reference.png.

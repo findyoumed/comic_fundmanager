@@ -20,12 +20,12 @@ REVIEW_KEYS = (
 )
 CHAPTER_SCOPES = {
     '01-': {'plan': 'CHAPTER_01_PLAN.md', 'topics': 13, 'chapter_label': 'Chapter 1'},
-    '04-': {'plan': 'CHAPTER_04_PLAN.md', 'topics': 19, 'chapter_label': 'Chapter 4'},
-    '05-': {'plan': 'CHAPTER_05_PLAN.md', 'topics': 18, 'chapter_label': 'Chapter 5'},
-    '06-': {'plan': 'CHAPTER_06_PLAN.md', 'topics': 19, 'chapter_label': 'Chapter 6'},
-    '07-': {'plan': 'CHAPTER_07_PLAN.md', 'topics': 11, 'chapter_label': 'Chapter 7'},
-    '08-': {'plan': 'CHAPTER_08_PLAN.md', 'topics': 10, 'chapter_label': 'Chapter 8'},
-    '09-': {'plan': 'CHAPTER_09_PLAN.md', 'topics': 9, 'chapter_label': 'Chapter 9'},
+    '04-': {'plan': 'docs/CHAPTER_04_PLAN.md', 'topics': 19, 'chapter_label': 'Chapter 4'},
+    '05-': {'plan': 'docs/CHAPTER_05_PLAN.md', 'topics': 18, 'chapter_label': 'Chapter 5'},
+    '06-': {'plan': 'docs/CHAPTER_06_PLAN.md', 'topics': 19, 'chapter_label': 'Chapter 6'},
+    '07-': {'plan': 'docs/CHAPTER_07_PLAN.md', 'topics': 11, 'chapter_label': 'Chapter 7'},
+    '08-': {'plan': 'docs/CHAPTER_08_PLAN.md', 'topics': 10, 'chapter_label': 'Chapter 8'},
+    '09-': {'plan': 'docs/CHAPTER_09_PLAN.md', 'topics': 9, 'chapter_label': 'Chapter 9'},
 }
 
 
@@ -73,7 +73,7 @@ def validate_chapter_scope(root, scope, manifests):
         expected_count = config['topics']
         chapter_label = config['chapter_label']
     else:
-        plan_name = f'CHAPTER_{match.group(1)}_PLAN.md'
+        plan_name = f'docs/CHAPTER_{match.group(1)}_PLAN.md'
         expected_count = None
         chapter_label = f'Chapter {int(match.group(1))}'
     plan_path = root / plan_name
@@ -193,7 +193,7 @@ def validate_chapter_scope(root, scope, manifests):
 def validate_chapter8_release_batch(root, episode_ids):
     """Validate frozen Chapter 8 scroll art through review and export records."""
     errors = []
-    plan_path = root / 'CHAPTER_08_PLAN.md'
+    plan_path = root / 'docs' / 'CHAPTER_08_PLAN.md'
     planned = {}
     if not plan_path.is_file():
         return {'scope': '08-', 'release_episodes': episode_ids, 'reviewed_pngs': 0,
@@ -318,9 +318,9 @@ def validate_chapter8_release_batch(root, episode_ids):
     actual_rows = {key for key in export_rows if key[0] in episode_ids}
     if actual_rows != expected_rows:
         errors.append(f'{csv_path}: target batch rows do not exactly match expected JPGs')
-    reader_path = root / 'book_reader_08.html'
+    reader_path = root / 'docs' / 'readers' / 'book_reader_08.html'
     if not reader_path.is_file():
-        errors.append('missing book_reader_08.html')
+        errors.append('missing docs/readers/book_reader_08.html')
     else:
         reader = reader_path.read_text(encoding='utf-8-sig')
         for episode_id in episode_ids:
@@ -339,10 +339,10 @@ def validate_release_batch(root, scope, episode_ids):
     character_reference = root / 'chapters' / 'canonical_character_reference.png'
     if not character_reference.is_file():
         errors.append(f'missing {character_reference.relative_to(root)}')
-    plan_path = root / 'CHAPTER_07_PLAN.md'
+    plan_path = root / 'docs' / 'CHAPTER_07_PLAN.md'
     planned = {}
     if not plan_path.is_file():
-        return ['missing CHAPTER_07_PLAN.md for Chapter 7 release batch']
+        return ['missing docs/CHAPTER_07_PLAN.md for Chapter 7 release batch']
     for line in plan_path.read_text(encoding='utf-8-sig').splitlines():
         cells = [cell.strip() for cell in line.strip().strip('|').split('|')]
         if len(cells) >= 5 and cells[0].isdigit() and re.fullmatch(r'07-\d{2}', cells[4]):
@@ -612,13 +612,13 @@ def validate_release_batch(root, scope, episode_ids):
     if reviewed_total != expected_total:
         errors.append(f'publication batch expected {expected_total} verified cuts, found {reviewed_total}')
 
-    reader_path = root / 'book_reader_07.html'
+    reader_path = root / 'docs' / 'readers' / 'book_reader_07.html'
     if not reader_path.is_file():
-        errors.append('missing book_reader_07.html')
+        errors.append('missing docs/readers/book_reader_07.html')
     else:
         reader = reader_path.read_text(encoding='utf-8-sig')
         if 'id="episode-07-07"' not in reader:
-            errors.append('book_reader_07.html: expected next in-progress Topic 07 anchor is missing')
+            errors.append('docs/readers/book_reader_07.html: expected next in-progress Topic 07 anchor is missing')
     return {
         'scope': scope or 'all',
         'release_episodes': episode_ids,
@@ -731,10 +731,10 @@ def check(root=ROOT, scope=None):
     warnings = []
     draft_assets = []
 
-    if not (root / 'GOAL.md').is_file():
-        errors.append('missing GOAL.md')
+    if not (root / 'docs' / 'GOAL.md').is_file():
+        errors.append('missing docs/GOAL.md')
     character_reference = root / 'chapters' / 'canonical_character_reference.png'
-    if not character_reference.is_file() and not (root / 'CHARACTER_SHEET.md').is_file():
+    if not character_reference.is_file() and not (root / 'docs' / 'CHARACTER_SHEET.md').is_file():
         errors.append('missing canonical character reference')
 
     all_manifests = sorted((root / 'chapters').glob('*/chapter.json'))

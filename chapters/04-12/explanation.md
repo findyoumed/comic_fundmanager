@@ -18,4 +18,4 @@ CPPI는 OBPI보다 직관적인 공식을 사용하며 내재변동성 추정이
 
 ## Source pagination note
 
-Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use ../../docs/CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

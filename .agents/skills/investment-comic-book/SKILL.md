@@ -1,6 +1,6 @@
 ﻿# Investment Comic Textbook Skill
 
-Read `GOAL.md`, `.codex/production_state.json`, `chapters/canonical_character_reference.png`, and scoped hook instructions before production. Treat source maps, OCR, inventories, and proposed corrections as navigation clues, not evidence. Verify claims against source scans.
+Read `docs/GOAL.md`, `.codex/production_state.json`, `chapters/canonical_character_reference.png`, and scoped hook instructions before production. Treat source maps, OCR, inventories, and proposed corrections as navigation clues, not evidence. Verify claims against source scans.
 
 ## No-new-art finish workflow
 

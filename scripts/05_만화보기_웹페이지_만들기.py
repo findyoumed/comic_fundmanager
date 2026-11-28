@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def load_plan(chapter):
-    path = ROOT / f'CHAPTER_{chapter}_PLAN.md'
+    path = ROOT / 'docs' / f'CHAPTER_{chapter}_PLAN.md'
     text = path.read_text(encoding='utf-8-sig')
     heading = next((line[2:].strip() for line in text.splitlines() if line.startswith('# ')), '')
     match = re.match(r'제\d+장\s+(.+?)(?:\s+제작 계획)?$', heading)
@@ -61,7 +61,7 @@ def render(chapter):
                 raise FileNotFoundError(f'{episode}: invalid or missing scroll asset {asset}')
             with Image.open(path) as image_file:
                 width, height = image_file.size
-            images.append(f'<img src="chapters/{episode}/{escape(asset, quote=True)}" alt="{escape(data["title"], quote=True)} · {index}번째 세로 컷" loading="lazy" width="{width}" height="{height}">')
+            images.append(f'<img src="../../chapters/{episode}/{escape(asset, quote=True)}" alt="{escape(data["title"], quote=True)} · {index}번째 세로 컷" loading="lazy" width="{width}" height="{height}">')
         explanation_path = (folder / data.get('explanation', 'explanation.md')).resolve()
         explanation = ''
         if explanation_path.is_relative_to(ROOT) and explanation_path.is_file():
@@ -81,9 +81,10 @@ def render(chapter):
         upcoming = topics[len(completed)][0]
         articles.append(f'<section class="upcoming" id="episode-{upcoming}"><h2>다음 회차 · {upcoming}</h2><p>그림과 검수를 마친 회차를 순서대로 추가합니다.</p></section>')
 
-    template_path = ROOT / 'book_reader.html'
+    reader_dir = ROOT / 'docs' / 'readers'
+    template_path = reader_dir / 'book_reader.html'
     if not template_path.is_file():
-        available = sorted(ROOT.glob('book_reader_*.html'))
+        available = sorted(reader_dir.glob('book_reader_*.html'))
         if not available:
             raise FileNotFoundError('No existing reader design template was found.')
         template_path = available[-1]
@@ -106,8 +107,9 @@ def render(chapter):
 
 
 def update_navigation(target):
-    readers = [('05', ROOT / 'book_reader.html')]
-    readers.extend((path.stem.removeprefix('book_reader_'), path) for path in ROOT.glob('book_reader_*.html'))
+    readers = []
+    reader_dir = ROOT / 'docs' / 'readers'
+    readers.extend((path.stem.removeprefix('book_reader_'), path) for path in reader_dir.glob('book_reader_*.html'))
     readers = sorted(dict(readers + [(target.stem.removeprefix('book_reader_'), target)]).items())
     links = ' · '.join(f'<a href="{path.name}">제{int(chapter_id)}장</a>' for chapter_id, path in readers if path.is_file())
     nav = f'<p id="chapter-navigation">{links}</p>'
@@ -124,13 +126,13 @@ def update_navigation(target):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    chapters = sorted(path.name[8:10] for path in ROOT.glob('CHAPTER_*_PLAN.md') if re.fullmatch(r'CHAPTER_\d{2}_PLAN\.md', path.name))
+    chapters = sorted(path.name[8:10] for path in (ROOT / 'docs').glob('CHAPTER_*_PLAN.md') if re.fullmatch(r'CHAPTER_\d{2}_PLAN\.md', path.name))
     parser.add_argument('chapter', choices=chapters)
     parser.add_argument('--check', action='store_true', help='Validate without writing a reader')
     args = parser.parse_args()
     page, count = render(args.chapter)
     if not args.check:
-        target = ROOT / f'book_reader_{args.chapter}.html'
+        target = ROOT / 'docs' / 'readers' / f'book_reader_{args.chapter}.html'
         target.write_text(page, encoding='utf-8')
         update_navigation(target)
     print(f'Chapter {args.chapter} reader validated: {count} complete; write={not args.check}')

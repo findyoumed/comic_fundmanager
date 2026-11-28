@@ -2,7 +2,7 @@
 
 ## Project Structure
 
-This repository creates Korean investment study comics from scanned source material. `chapters/<NN-NN>/scroll/` holds vertical PNG masters, with episode manifests and review records alongside them. `upload_ready/naver_challenge/<NN-NN>/` holds exported JPGs, indexed by `upload_ready/NAVER_EXPORT_MANIFEST.csv`. Chapter plans are root-level `CHAPTER_<NN>_PLAN.md` files; source scans are under `책_투자자산운용사_p1476/` or `책_투자자산운용사_p1195/`. Record printed and physical page numbers separately. The shared character reference is `chapters/canonical_character_reference.png`; `scripts/` contains production utilities, and `.codex/hooks/` contains validation. Reader pages are root-level HTML files.
+This repository creates Korean investment study comics from scanned source material. `chapters/<NN-NN>/scroll/` holds vertical PNG masters, with episode manifests and review records alongside them. `upload_ready/naver_challenge/<NN-NN>/` holds exported JPGs, indexed by `upload_ready/NAVER_EXPORT_MANIFEST.csv`. Project plans, source crosswalks, and completion records live in `docs/`; reader pages are in `docs/readers/`. Source scans are under `책_투자자산운용사_p1476/` or `책_투자자산운용사_p1195/`. Record printed and physical page numbers separately. The shared character reference is `chapters/canonical_character_reference.png`; `scripts/` contains production utilities, and `.codex/hooks/` contains validation.
 
 ## Build and Review Commands
 
@@ -17,7 +17,7 @@ There is no dedicated automated test suite. Review source pages and rendered art
 
 Read the cited source pages before writing. Map each cut to a source claim, learning purpose, dialogue, and storyboard action. Do not invent unreadable or absent content; leave affected cuts pending. Keep scripts, production metadata, chapter metadata, and visible art synchronized. Use UTF-8 Markdown/JSON and four-space Python indentation. Episode folders use `NN-NN`; cuts use ordered names such as `07-08-001.png`. Keep Korean lettering legible, vary composition when useful, and preserve approved character designs using `chapters/canonical_character_reference.png` and current per-cut character reviews. Fix roles before drawing: the orange-hoodie boyfriend is the student and asks; the beige-blazer sister is the teacher and explains. If the girlfriend is the learner in a cut, label that explicitly. For every cut, verify the exact text, character, dialogue order, and balloon-tail target together; reject any reversed attribution.
 
-Follow the active goal and `.codex/production_state.json` for the authorized scope. If a user explicitly restarts production, archive superseded files outside the repository and do not reuse their art, claims, or review marks. Keep temporary renders in the operating system temp directory. Never overwrite source scans.
+Follow `docs/GOAL.md` and `.codex/production_state.json` for the authorized scope. If a user explicitly restarts production, archive superseded files outside the repository and do not reuse their art, claims, or review marks. Keep temporary renders in the operating system temp directory. Never overwrite source scans.
 
 ## Commits and Pull Requests
 

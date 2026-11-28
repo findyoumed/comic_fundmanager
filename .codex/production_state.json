@@ -293,7 +293,7 @@
     "jpgCount": 22,
     "manifest": "upload_ready/NAVER_EXPORT_MANIFEST.csv",
     "manifestRows": 22,
-    "reader": "book_reader_04.html",
+    "reader": "docs/readers/book_reader_04.html",
     "readerAction": "Verified all 113 relative image references resolve; 7/7, 8/8, and 7/7 target episode PNG references are current. Reader directly loads PNGs; no HTML rewrite required.",
     "exportedJpgReview": "690px and 390px review completed for changed cuts 04-11-003, 04-11-004, 04-12-004, 04-18-005",
     "hook": "python .codex/hooks/book_hooks.py --scope 04-",
@@ -634,7 +634,7 @@
     "gitUserManaged": true,
     "status": "passed",
     "finalHook": "passed: --scope 07- and 07-07..07-11 release batch (70 cuts)",
-    "reader": "book_reader_07.html validated: 11 complete Topics; --check passed"
+    "reader": "docs/readers/book_reader_07.html validated: 11 complete Topics; --check passed"
   },
   "currentReleaseScope": {
     "episode": "07-11",
@@ -770,7 +770,7 @@
     "chapter4SourcePageCrosswalk": "resolved against available p1195 PDF: printed pp.204-243 = physical pp.851-890 (printed +647); prior values retained as historical and marked superseded.",
     "overallProjectFinished": true,
     "noNewDrawingsGenerated": false,
-    "auditFile": "PROJECT_COMPLETION_AUDIT.md",
+    "auditFile": "docs/PROJECT_COMPLETION_AUDIT.md",
     "lastReconciledEpisodes": [
       "04-01",
       "04-02",
