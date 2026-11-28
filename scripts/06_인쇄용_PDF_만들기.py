@@ -1,7 +1,7 @@
 """Build a printable episode HTML; optionally export it with Edge/Chrome.
 
-python scripts/make_print_html.py 05-01 --pdf
-python scripts/make_print_html.py 05-01 --open
+python scripts/06_인쇄용_PDF_만들기.py 05-01 --pdf
+python scripts/06_인쇄용_PDF_만들기.py 05-01 --open
 Uses only the Python standard library. Never changes original comic assets.
 """
 from pathlib import Path
