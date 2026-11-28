@@ -18,7 +18,7 @@
 
 누나: 보험전략은 사전에 정한 성과를 목표로 자산구성을 동적으로 바꿔.
 여자 친구: 시장이 나쁠 때는 최소보장수익률 Floor를 지키려 하고, 시장이 오르면 상승 추세에 참여하는구나.
-누나: 교재의 설명에서는 Floor를 무위험수익률보다 낮게 설정해야 해.
+누나: 이 전략의 가정에서는 Floor를 무위험수익률보다 낮게 설정해.
 
 화면: 포트폴리오 수익률 그래프. 하락 쪽은 Floor 높이에서 평평하게 이어지고 상승 쪽은 시장 상승에 참여하는 형태를 도식화한다. 무위험수익률 기준보다 Floor가 아래에 표시되며 수치나 보장 문구는 없다.
 
@@ -58,3 +58,7 @@
 ## 원전 출처
 
 인쇄 pp.222–223 (PDF 물리 pp.1073–1074). p.222 보험자산배분의 정의·Floor·투자자 특성·Put option 복제 구조, p.223 실행 메커니즘·Positive Feedback·위험자산 비중 조정·전제·1987년 사례를 대조했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

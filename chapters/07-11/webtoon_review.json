@@ -1,0 +1,808 @@
+{
+  "episode": "07-11",
+  "status": "current-master-source-text-narrative-mobile-review-passed; export, manifest and reader passed",
+  "sourceScanRoot": "p1476 scan PNGs cross-checked with alternate p1195 PDF physical pages 1037–1044",
+  "sourcePdf": "Requested p1476 PDF not found. Directly rendered and inspected alternate D:\\temp\\책\\책_투자자산운용사_p1195.pdf physical pp.1037–1044; printed pp.389–396 match the p1476 scan PNGs and Topic 08–11 source claims. p.390/physical 1038 confirms the squared-term TM equation and wrong choice ④. PDF SHA-256: b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd.",
+  "sourcePagesInspected": [
+    {
+      "printedPage": "p.389",
+      "physicalPage": 1037,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.390",
+      "physicalPage": 1038,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.391",
+      "physicalPage": 1039,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.392",
+      "physicalPage": 1040,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.393",
+      "physicalPage": 1041,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.394",
+      "physicalPage": 1042,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.395",
+      "physicalPage": 1043,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.396",
+      "physicalPage": 1044,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    }
+  ],
+  "reviewStandard": "claim/source, exact script/storyboard/dialogue, speaker/tail, sequential panel action and learner restatement, character consistency, 390px legibility, image SHA-256",
+  "cuts": [
+    {
+      "cut": "07-11-001",
+      "sourcePage": "p.395",
+      "sourcePhysicalPage": "1043",
+      "claim": "GIPS는 운용자에게 유리한 정보만 공개하려는 문제를 줄이기 위해 성과를 측정·발표하는 표준 지침을 제시한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "GIPS는 왜 필요해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "운용자가 자신에게 유리한 성과만 골라 알릴 수 있는 문제를 줄이기 위해서야. GIPS는 성과를 측정하고 발표하는 공통 기준을 제시해."
+        },
+        {
+          "speaker": "학생",
+          "text": "그러니까 성과를 골라 알리는 문제를 줄이도록 공통 기준으로 발표하는 거구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-001.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "4746df07d71914726bcc9334c509a9c8e1c07f14d0f66fafd7f6bdbf326333bd"
+      },
+      "disposition": "script wording synchronized to the exact visible recap; meaning preserved",
+      "publicationArtifacts": {
+        "pngSha256": "4746df07d71914726bcc9334c509a9c8e1c07f14d0f66fafd7f6bdbf326333bd",
+        "jpgSha256": "8536dea68f3b37102d1d76845810e105865c4cd97125b8f1170c736c706b9bd3",
+        "mobile390Sha256": "53a2f58a251a18ca31e4e5433c5b43780d3b11c7f4f27698a56da45e755ee039",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-002",
+      "sourcePage": "p.395",
+      "sourcePhysicalPage": "1043",
+      "claim": "컴포지트는 유사한 투자정책과 운용절차를 가진 하나 이상의 포트폴리오 집합체다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "컴포지트가 뭐야?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "비슷한 투자정책과 운용절차를 가진 포트폴리오들을 묶은 집단이야. 보통 비슷한 유형끼리 묶은 동류그룹으로 이해하면 돼."
+        },
+        {
+          "speaker": "학생",
+          "text": "투자정책과 운용절차가 비슷한 포트폴리오를 한 집단으로 묶는 거구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-002.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "6e36ff4cf7b1f068e61218fa96f3763afac78e2824e8e6f928ce6a3f21b782e6"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "6e36ff4cf7b1f068e61218fa96f3763afac78e2824e8e6f928ce6a3f21b782e6",
+        "jpgSha256": "2301da8261273ed72a81ee49d64cfa19b0db39ab7953dd70ccc1aa830000f263",
+        "mobile390Sha256": "a5a49170d45afa90797aeeb320cdcfe9d0ad696c2650c53ebceb5fa7c32b3c05",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-003",
+      "sourcePage": "pp.395–396",
+      "sourcePhysicalPage": "1043–1044",
+      "claim": "컴포지트 수익률은 포함된 모든 포트폴리오 수익률을 자산가중해 반영한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "묶인 포트폴리오 수익률은 어떻게 합쳐?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "각 포트폴리오에 같은 비중을 주는 단순평균이 아니야. 포트폴리오의 자산 규모를 반영해 자산가중으로 계산해."
+        },
+        {
+          "speaker": "학생",
+          "text": "자산 규모가 다른 만큼 단순평균이 아니라 자산가중으로 합치는 거구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-003.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "1d30271f0fc4a864f0b58d68ac8c6442158ab2f18f693c45cb9bc103f00ac577"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "1d30271f0fc4a864f0b58d68ac8c6442158ab2f18f693c45cb9bc103f00ac577",
+        "jpgSha256": "468362e79c15739e3243b9b6b1383793189488c6c4731ece42a1e049e9478a8f",
+        "mobile390Sha256": "e332260bcd3578cff6de9131dd11aac826afcc273c184a075f6b2a2c92b071e9",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-004",
+      "sourcePage": "p.395",
+      "sourcePhysicalPage": "1043",
+      "claim": "자산가중 방식에서는 규모가 작은 고수익 포트폴리오가 큰 저수익 포트폴리오보다 전체 컴포지트 수익률에 미치는 영향이 작을 수 있다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "작은 펀드 수익률이 아주 높으면 전체 수익률도 크게 올라?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "꼭 그렇진 않아. 작은 펀드의 높은 수익률은 전체 자산 중 차지하는 비중이 작아, 큰 펀드의 결과보다 컴포지트에 덜 반영될 수 있어."
+        },
+        {
+          "speaker": "학생",
+          "text": "자산 비중이 작으면 수익률이 높아도 전체 결과에는 덜 반영될 수 있구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-004.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "897911e463ef1e7a56be0e0f04ca881813071684670fd51ab94f8c34fcdf9130"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "897911e463ef1e7a56be0e0f04ca881813071684670fd51ab94f8c34fcdf9130",
+        "jpgSha256": "8f08e561543053cc5c73409579ca7f6721e29f17bc0ddee08acfe57f3cfb4125",
+        "mobile390Sha256": "84f75bc94044fe74a39e96037ffea3cfb9f8a8d3221253184bcef87a43444157",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-005",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "GIPS 회계기준은 평가원칙에 부합하도록 포트폴리오를 공정가치로 가치평가할 것을 요구한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "포트폴리오 가치는 어떤 기준으로 평가해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "공정가치로 평가해야 해. 임의의 가격을 쓰는 게 아니라 GIPS의 평가원칙에 맞는 가치평가를 해야 한다는 뜻이야."
+        },
+        {
+          "speaker": "학생",
+          "text": "임의의 가격이 아니라 공정가치와 평가원칙에 맞춰야 하는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-005.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "ac13a313bbeb8171e298bc3896ee92339164036ee1a1e46c55d902adf78cc0d3"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "ac13a313bbeb8171e298bc3896ee92339164036ee1a1e46c55d902adf78cc0d3",
+        "jpgSha256": "d1bf688932d193bee4f94582f9124720ef1b916905150459b8a6637dc51586f7",
+        "mobile390Sha256": "c24a1212dab44504d1203bc13baebe056564269cf91a3abe3c9d07dea4595249",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-006",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "GIPS 회계기준은 거래일 기준 회계를 사용하도록 한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "투자 거래는 어느 날을 기준으로 기록해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "결제일이 아니라 거래가 이루어진 날을 기준으로 기록하는 거래일 기준 회계를 사용해."
+        },
+        {
+          "speaker": "학생",
+          "text": "돈이 결제된 날이 아니라 거래한 날을 기준으로 기록하는 거구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-006.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "45d649d42a878ae026f8612196c8b3cbdffad11933c26a10ddfe52af0f8e72e9"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "45d649d42a878ae026f8612196c8b3cbdffad11933c26a10ddfe52af0f8e72e9",
+        "jpgSha256": "c5bd8a819b99f1b5b386251230437cd4cb74070a6340cb43757953b76a25ab56",
+        "mobile390Sha256": "29a91bbfc46730ca901aeaf90ba0c330dc23c0890dd5c0ddc307c2ebfa90c231",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-007",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "확정이자부 증권과 이자수입을 얻는 모든 투자상품에 발생주의 회계를 사용한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "이자수입은 언제 회계에 반영해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "확정이자부 증권과 이자수입을 얻는 투자상품은 발생주의 회계를 써. 이자수입이 생긴 기간에 맞춰 반영하는 방식이야."
+        },
+        {
+          "speaker": "학생",
+          "text": "현금이 들어온 날만 기다리는 게 아니라 이자가 생긴 기간에 맞춰 기록하는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-007.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "d2b343b2bf05e973b4e7ccd8fe76c8d68eef28616cd21edb8d9585806b3c8494"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "d2b343b2bf05e973b4e7ccd8fe76c8d68eef28616cd21edb8d9585806b3c8494",
+        "jpgSha256": "068c32749c8c4cc57a673f7aba99a110894d9fef23d8eaef1bb4b2a12ad3a36d",
+        "mobile390Sha256": "5287291ebb798b28cb604c0bec78b782eab448e35338481a829dc42c6f862898",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-008",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "GIPS 회계기준은 시간가중수익률을 사용해 계산하도록 한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "개별 포트폴리오 수익률은 어떤 방식으로 계산해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "개별 포트폴리오 수익률은 시간가중수익률로 계산해. 여러 포트폴리오를 묶은 컴포지트 수익률은 자산가중으로 계산하니 두 기준을 구분해야 해."
+        },
+        {
+          "speaker": "학생",
+          "text": "개별 포트폴리오는 시간가중, 컴포지트는 자산가중으로 계산하는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-008.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "b419515066d74151524b30ac4915220752dc4a2e141e0ec8dff56895d6302e9e"
+      },
+      "disposition": "removed unsupported won mark; regenerated and rechecked at 390px",
+      "publicationArtifacts": {
+        "pngSha256": "b419515066d74151524b30ac4915220752dc4a2e141e0ec8dff56895d6302e9e",
+        "jpgSha256": "7972071fd399493edf2c9335d1deb1cdb8ae1252b77eecf599bb14769ce547fe",
+        "mobile390Sha256": "d3dac66bfddcb4db31dea331d4d663ca389a6676291c86f2989d84d93baa1e8f",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-009",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "모든 수익률은 해당 기간 발생한 실제 매매비용을 공제한 후 계산하며 추정 매매비용을 사용하지 않는다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "매매비용은 추정해서 빼도 돼?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "안 돼. 해당 기간에 실제로 발생한 매매비용을 공제해 수익률을 계산하고, 추정한 비용은 사용하지 않아."
+        },
+        {
+          "speaker": "학생",
+          "text": "실제 발생한 비용은 공제하지만 추정 비용은 쓰지 않는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-009.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "19cdf7887cbcabad914b5aec6c1a49f4b53768fbadeb5bcca8f5fbdfd73ff583"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "19cdf7887cbcabad914b5aec6c1a49f4b53768fbadeb5bcca8f5fbdfd73ff583",
+        "jpgSha256": "e9712e1cf20315587dc13fe3bc9270a77436fbb43080d167cec934a1e21db2ae",
+        "mobile390Sha256": "32c8d0f9d26a39fafe2d9ac5ec5ac2af2b2b838a3d66a6ce8a6431288743c89f",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-010",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "실재하며 보수를 지급하고 운용 재량권이 있는 포트폴리오는 컴포지트에 포함되어야 한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "회사 컴포지트에는 어떤 포트폴리오를 넣어?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "실제 운용 중이고 보수를 지급하며 운용 재량권이 있는 포트폴리오는 컴포지트에 포함해야 해."
+        },
+        {
+          "speaker": "학생",
+          "text": "실제로 운용되고 보수를 내며 운용 재량권이 있는 포트폴리오를 넣는 거구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-010.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "b990c012bf7fb95da9d980cd77765ad8ecb67b42359b7962770d8a11e47dbdf9"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "b990c012bf7fb95da9d980cd77765ad8ecb67b42359b7962770d8a11e47dbdf9",
+        "jpgSha256": "f29001d39671f9d6d50531757ea65829844f9794e0902b48d57a5f5cc75e3cd8",
+        "mobile390Sha256": "b43f401a4d5908cdcbb575c4d6eefb76dcfa61366fdd99c7820964192e5a85ca",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-011",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "운용 재량권이 없는 포트폴리오는 회사의 컴포지트에 포함하지 않는다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "재량권이 없는 계정도 같이 넣어?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "아니. 운용 재량권이 없는 포트폴리오는 회사 컴포지트에 포함하지 않아야 해. 재량권이 있는 포트폴리오와 구분해야 해."
+        },
+        {
+          "speaker": "학생",
+          "text": "재량권이 없는 포트폴리오는 제외하고, 재량권이 있는 포트폴리오와 구분하는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-011.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "31b3ab9a98b4400932824faabdf387a88779c294a91c4208c190eee5157d5006"
+      },
+      "disposition": "clarified discretionary-portfolio recap and regenerated",
+      "publicationArtifacts": {
+        "pngSha256": "31b3ab9a98b4400932824faabdf387a88779c294a91c4208c190eee5157d5006",
+        "jpgSha256": "398b8157a20ea297097ab3301ae33e7aff4e9968d1e88cf1aae56931f756e301",
+        "mobile390Sha256": "d29097602468b3bffc41870dc537fec42d7da1a8517facb929d535947ae68c8f",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-012",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "모의실험 또는 모형 포트폴리오의 성과를 실제 성과에 연결해서는 안 된다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "모형 포트폴리오 기록도 실제 성과에 붙여도 돼?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "안 돼. 모의실험이나 모형 포트폴리오에서 나온 성과를 실제 포트폴리오 성과와 연결하면 안 돼."
+        },
+        {
+          "speaker": "학생",
+          "text": "모형 결과와 실제 포트폴리오 성과를 이어 붙이면 안 되는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-012.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "bd411844e1d49835e2c70f28e73bca9b39748f1825697a1ae1500734f5a3c4ea"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "bd411844e1d49835e2c70f28e73bca9b39748f1825697a1ae1500734f5a3c4ea",
+        "jpgSha256": "06ffa40ce18669f640a5d4d7b99dcc45f652cc73a137d5d86f3d01191c8686f4",
+        "mobile390Sha256": "269e0a519f2f29d24469fc7f1f93bc30616827ee558ff16f530760b26e912633",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-013",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "회사는 컴포지트의 개요와 벤치마크의 개요를 공시해야 한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "보고할 때 무엇의 개요를 공개해야 해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "회사의 컴포지트가 무엇인지, 비교하는 벤치마크가 무엇인지 그 개요를 공시해야 해."
+        },
+        {
+          "speaker": "학생",
+          "text": "컴포지트와 벤치마크, 두 개의 개요를 공개하는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-013.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "d4a1dcc0cd667d0c6907e0ef7dd005f9b58c7094541e86606e3c39f967015a08"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "d4a1dcc0cd667d0c6907e0ef7dd005f9b58c7094541e86606e3c39f967015a08",
+        "jpgSha256": "99dcf4e0c8c122da94a9896174108839d53bb046a9d37c8399dccdbad0d89528",
+        "mobile390Sha256": "ecf61ec7a10fddf72de9f2e61b7af32693e8520bc81675266db443f39ca2e1ec",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-014",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "회사는 성과를 나타내기 위해 사용한 통화를 공시해야 한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "보고서에는 통화도 밝혀야 해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "응. 성과를 어떤 통화로 표시했는지 공시해야 해. 읽는 사람이 수익률의 표시 기준을 알 수 있어."
+        },
+        {
+          "speaker": "학생",
+          "text": "성과를 어떤 통화 기준으로 표시했는지도 공개하는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-014.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "db1fec98928630e1c69c0559c0e0a9db02a084232a61ee7f803ba103ab5ad42b"
+      },
+      "disposition": "script wording synchronized to the exact visible recap; meaning preserved",
+      "publicationArtifacts": {
+        "pngSha256": "db1fec98928630e1c69c0559c0e0a9db02a084232a61ee7f803ba103ab5ad42b",
+        "jpgSha256": "aafb193c9a8da2572b5b8a16d7ac7bd5f38cd4c742e834194f50c19bfa710b04",
+        "mobile390Sha256": "b763f152085cf5bf15080c02961725b6566ce4b9aa19f4ff4a77bfd3b4658c27",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-015",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "회사는 어떤 내부 분산도 지표를 제시했는지 공시해야 한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "컴포지트 안의 성과 차이도 알려야 해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "어떤 내부 분산도 지표를 제시했는지 공시해야 해. 컴포지트 안에서 포트폴리오 성과가 얼마나 퍼져 있는지 보여주는 지표야."
+        },
+        {
+          "speaker": "학생",
+          "text": "어떤 내부 분산도 지표를 썼는지 공개해 성과의 퍼짐을 보여 주는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-015.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "7adca1681f044d44448addfc85b7aa4ef71ce4ea7a5b87efd9eb64599c7baafd"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "7adca1681f044d44448addfc85b7aa4ef71ce4ea7a5b87efd9eb64599c7baafd",
+        "jpgSha256": "a15c9228f7455f3269c8789dec82792ac8c5ca43af403b6e707e582cde487a2a",
+        "mobile390Sha256": "6a6bb2aa463db0dfaf6321d6d705992d84d95350e6bdd4c7e158ac6b62f56636",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-016",
+      "sourcePage": "pp.395–396",
+      "sourcePhysicalPage": "1043–1044",
+      "claim": "회사는 컴포지트와 벤치마크 모두에 대해 3년 연환산 사후 표준편차를 제시해야 한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "표준편차는 언제부터 표시해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "컴포지트와 벤치마크가 모두 3년 이상이면, 최근 3년의 연환산 사후 표준편차를 표시해야 해. 월별 수익률로 계산한 변동성 지표야."
+        },
+        {
+          "speaker": "학생",
+          "text": "둘 다 3년 이상이면 최근 3년의 연환산 사후 표준편차를 함께 표시하는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-016.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "2a2c53a600c6dc27573e25dedea374e4b4fe0a47abeea0edbc0784d384b764cc"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "2a2c53a600c6dc27573e25dedea374e4b4fe0a47abeea0edbc0784d384b764cc",
+        "jpgSha256": "609cfe5945a37ee03ee94c3eca6a497a1f22c78b46f9a705943b129057870d16",
+        "mobile390Sha256": "86753340e42cd8266c2ff9e7284ac9144aca51b13a70c050a06d36cb7d9e287e",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-017",
+      "sourcePage": "pp.395–396",
+      "sourcePhysicalPage": "1043–1044",
+      "claim": "GIPS는 1년 미만 기간 수익률의 연환산을 금지한다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "짧은 기간 수익률을 1년 수익률처럼 바꿔도 돼?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "안 돼. 1년보다 짧은 기간의 수익률은 연환산하지 않아. 실제 관측 기간의 수익률 그대로 표시해야 해."
+        },
+        {
+          "speaker": "학생",
+          "text": "1년 미만 수익률은 늘려 계산하지 않고 관측된 기간 그대로 표시하는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-017.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "6f0f74784b39a095398d2ad9f9da23b85252ff9828d9924700fa18ea59c4c1c4"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "6f0f74784b39a095398d2ad9f9da23b85252ff9828d9924700fa18ea59c4c1c4",
+        "jpgSha256": "8e392956e77d218e395cbd6fc0ac0e6a8abdca1da65e1f813359cf7d2f718059",
+        "mobile390Sha256": "ea00e4f653d034d634c962fae0ae481c54008e950da850f0e3ffa0f63388c171",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-11-018",
+      "sourcePage": "p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "검증은 독립적인 제3자가 수행하며 GIPS 준수 여부는 성과뿐 아니라 절차도 평가대상이다.",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "검증은 성과 숫자만 다시 보면 돼?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "아니야. 검증자는 독립적인 제3자여야 해. 성과 자체가 아니라 회사의 컴포지트 구성과 성과 계산 절차가 GIPS를 따르는지 확인해."
+        },
+        {
+          "speaker": "학생",
+          "text": "독립된 제3자가 성과 숫자뿐 아니라 구성과 계산 절차도 확인하는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student restatement; exact roles/tails checked at 390px",
+      "characterConsistency": "pass: orange-hoodie male student and beige-blazer sister teacher; a neutral independent verifier appears only in cut 018 as required by source",
+      "narrativeProgression": "pass: distinct sequential action and visible learner restatement; two explanatory steps in teacher dialogue",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-11/scroll/07-11-018.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "9ff2508474c4449890fa88f1d42729f39939be4c1a19b97064ecba7e38fedaca"
+      },
+      "disposition": "rebuilt with sequential beats and explicit learner restatement",
+      "publicationArtifacts": {
+        "pngSha256": "9ff2508474c4449890fa88f1d42729f39939be4c1a19b97064ecba7e38fedaca",
+        "jpgSha256": "d32db2abae6758453c40812828a1d43c360af8ba09bfaebc27950ccfc60ea7a7",
+        "mobile390Sha256": "26997e41adf35d215a2e9e359e9b59bc1177d70f54f9724b0855dd8149bfd6d2",
+        "mobile390Width": 390
+      }
+    }
+  ],
+  "publicationStatus": {
+    "state": "passed",
+    "exportedJpgCount": 18,
+    "manifestRows": 18,
+    "completedAt": "2026-11-27"
+  },
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed"
+}

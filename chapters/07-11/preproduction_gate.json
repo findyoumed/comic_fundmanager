@@ -1,0 +1,28 @@
+{
+  "chapter": "07-11",
+  "sourcePages": [
+    {
+      "printed": "395",
+      "physical": 1043,
+      "verifiedVisually": true
+    },
+    {
+      "printed": "396",
+      "physical": 1044,
+      "verifiedVisually": true
+    }
+  ],
+  "scriptStatus": "source-mapped; three-turn dialogue and sequential storyboards aligned",
+  "plannedCuts": 18,
+  "artworkStatus": "18 current masters rebuilt and inspected at 390px; exact text/source/roles/tails recorded",
+  "requirements": {
+    "everyClaimHasSource": true,
+    "studentQuestionTeacherAnswer": true,
+    "noInventedNumbersOrClaims": true,
+    "allTextbookRelevantPageAreaReviewed": true,
+    "twoSequentialPanelBeats": true,
+    "twoExplanatoryStepsAndLearnerRestatement": true,
+    "dialogueFirstIntegratedLettering": true
+  },
+  "releaseGate": "pending official export, manifest, reader refresh and scoped final hook"
+}

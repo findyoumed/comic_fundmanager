@@ -1,0 +1,60 @@
+{
+  "id": "07-09",
+  "title": "포트폴리오를 들여다보다",
+  "sourceChapter": 7,
+  "sourceTopic": "Topic 09 포트폴리오 및 스타일 분석",
+  "sourcePage": "391–393",
+  "sourcePhysicalPages": [
+    1039,
+    1040,
+    1041
+  ],
+  "sourcePdf": "책_투자자산운용사_p1476.pdf",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "보유자산 자체를 보는 포트폴리오 분석과 수익률로 스타일을 추정하는 Sharpe 분석을 비교하고, 스타일에 맞는 평가 기준을 고른다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "preproductionGate": "preproduction_gate.json",
+  "sourceContentReview": "source_content_review.json",
+  "visualSourceAudit": "visual_source_audit.json",
+  "narrativeAudit": "webtoon_narrative_audit.json",
+  "plannedCutCount": 15,
+  "scrollAssets": [
+    "scroll/07-09-001.png",
+    "scroll/07-09-002.png",
+    "scroll/07-09-003.png",
+    "scroll/07-09-004.png",
+    "scroll/07-09-005.png",
+    "scroll/07-09-006.png",
+    "scroll/07-09-007.png",
+    "scroll/07-09-008.png",
+    "scroll/07-09-009.png",
+    "scroll/07-09-010.png",
+    "scroll/07-09-011.png",
+    "scroll/07-09-012.png",
+    "scroll/07-09-013.png",
+    "scroll/07-09-014.png",
+    "scroll/07-09-015.png"
+  ],
+  "status": "complete",
+  "reviewStatus": "all 15 cuts passed source, dialogue/tail, narrative, character and 390px review; Naver JPG export and manifest verified; scoped hook passed",
+  "exportDirectory": "../../upload_ready/naver_challenge/07-09",
+  "artworkReviewStatus": {
+    "state": "passed",
+    "assetCount": 15,
+    "completedAt": "2026-11-27"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-27",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-27"
+  }
+}

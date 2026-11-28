@@ -1,0 +1,53 @@
+{
+  "id": "06-17",
+  "title": "옵션가격결정-(2) 블랙-숄즈모형",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 17 옵션가격결정-(2) 블랙-숄즈모형",
+  "sourcePage": "인쇄 pp.354–355 / 현재 p1195 PDF 물리 pp.1002–1003; 다음 Topic 경계1004/인쇄356",
+  "sourceDetails": "# 06-17 블랙-숄즈모형 원전 사전 검토\n\n2026-11-17 캡처1002~1003의 인쇄354~355 전체와1004의 Topic18 인쇄356 시작을 시각 확인했다. 현재 p1195 물리1002~1004 대응은 sources/chapter06-topic17-map.json에 기록했다.\n\n기본 무배당 유럽형 모형에서 c=S N(d1)−B N(d2), B=PV(K)다. 현재가치B와 만기K를 구별하고 금리의 할인 관례는 일관되게 적용한다. 이 회차에서 원전에 없는 d1/d2 수치나 계산 예제를 만들지 않는다.\n\n- 다섯 입력은 현재S,행사가K,무위험금리r,변동성σ,잔존만기τ=T−t다. 예상 주식수익률이나 최초 계약기간T를 현재S/잔존τ 대신 넣지 않는다.\n- N은 표준정규 누적분포함수이며 N(d1)은 무배당 콜 델타, N(d2)는 모형의 위험중립 만기 내가격확률과 관련된다. N(d2)를 델타나 실제 성공확률로 바꾸지 않는다.\n- 풋 델타는 N(d1)−1=−N(−d1)다. 원전354의 N(−d1)만으로 풋 델타를 표기한 부분은 절댓값인지 부호 포함인지 구분해 보완한다. 콜 델타+|풋 델타|=1은 동일 조건의 무배당 기본모형이다. 배당모형·다른조건에 그대로 일반화하지 않는다.\n- 교재 숫자 예제 Δc=+0.70이면 Δp=0.70−1=−0.30, 절댓값합0.70+0.30=1이다. 풋매도 포지션은 부호가 반대지만 이번 숫자는 풋매수 옵션의 델타다.\n- p=c+B−S는 패리티 계산 경로다. 블랙-숄즈에 풋 직접 공식이 없다는 뜻으로 설명하지 않는다. 만기에서B→K라는 관계와 옵션의 현재가격을 구별한다.\n\n공식 보완 (2026-11-17 확인):\n\nhttps://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuation-contingent-claims — N(d1)과 복제/델타, N(d2)와 위험중립 만기확률의 역할 구분.\n\nhttps://www.cmegroup.com/education/courses/option-greeks/options-delta-the-greeks — 옵션 매수 델타 부호와 매도 포지션의 반대 부호.\n\n시험 선택지는 복제하지 않는다. 그림·실제JPG·모바일 검토는 미완료이며 제작 준비다.\n",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "블랙-숄즈의 다섯 입력과 N(d1)/N(d2)를 구분하고 풋 델타 부호를 계산한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 10,
+  "scrollAssets": [
+    "scroll/06-17-001.png",
+    "scroll/06-17-002.png",
+    "scroll/06-17-003.png",
+    "scroll/06-17-004.png",
+    "scroll/06-17-005.png",
+    "scroll/06-17-006.png",
+    "scroll/06-17-007.png",
+    "scroll/06-17-008.png",
+    "scroll/06-17-009.png",
+    "scroll/06-17-010.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-17",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 10,
+    "completedAt": "2026-11-19",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-19",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-19"
+  },
+  "sourcePrintedPages": "354–355",
+  "sourcePhysicalPages": "1002–1003",
+  "reviewStatus": "Frozen-art source, visual, speaker/tail, mobile and hash audit recorded; episode remains pending Chapter 6 batch approval and final scoped hook."
+}

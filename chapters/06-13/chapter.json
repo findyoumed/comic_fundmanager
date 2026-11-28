@@ -1,0 +1,56 @@
+{
+  "id": "06-13",
+  "title": "풋-콜 패리티(Put-Call Parity)",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 13 풋-콜 패리티(Put-Call Parity)",
+  "sourcePage": "인쇄 pp.346–347 / 현재 p1195 PDF 물리 pp.994–995; 다음 Topic 경계996/인쇄348",
+  "sourceDetails": "# 06-13 풋-콜 패리티 원전 사전 검토\n\n2026-11-17 인쇄346~347(캡처0994~0995) 전체와 다음 Topic14 인쇄348(0996)을 직접 시각 확인했다. 현재 p1195 물리994~996 대응은 sources/chapter06-topics13-14-map.json에 기록했다.\n\n원전 순서:346 풋가격 예제, 패리티 세 표기, 유럽형 조건과 두 포트폴리오 만기 일치 증명 →347 현재가치 동일성, 차익·보험 활용, 콜/풋/현물/채권 변형식, 보충문제. 선택지는 복제하지 않는다.\n\n## 보완할 표현\n\n1. 교재346의 S=X를 일반 패리티의 필수 전제로 옮기지 않는다. 콜과 풋의 기초자산·행사가·만기가 같아야 하며, 일반 유럽형 무배당 패리티 c+PV(K)=p+S는 S와K가 달라도 성립한다. 배당·행사형태·거래마찰 등의 가정을 구분한다.\n2. 만기지급액 K와 현재 채권가치 B=PV(K)를 같은 금액으로 그리지 않는다. 현재 시점의 가격식과 만기 시점의 현금흐름을 분리한다.\n3. 기본식은 무배당·유럽형·동일 만기/행사가·일관된 할인과 무차익 시장의 모형이다. 미국형이나 배당이 있는 실제 상품에 조정 없이 적용하지 않는다. SOA 공식 학습자료의 유럽형 무배당 조건을 참고했다: https://www.soa.org/globalassets/assets/Files/Edu/MFE-09-07.pdf . OIC 보완: https://www.optionseducation.org/advancedconcepts/put-call-parity . (2026-11-17 확인)\n4. 교재는 블랙-숄즈에서 콜값으로 풋을 구한다고 설명하지만, 이는 패리티를 이용한 계산 경로다. 해당 모형에 풋 가격의 직접 공식이 없다는 주장으로 쓰지 않는다.\n5. 동일한 만기 지급구조가 같다는 것은 모형의 가격관계이며, 모든 실제 거래비용과 체결·공매도·배정 위험까지 사라진다는 뜻이 아니다.\n\n## 계산 기준 불일치 처리\n\n교재 예제:S=200,K=200,연4%,잔존3개월,c=4. 원문의 풀이 분모는1+0.04×3/12다. 따라서 B=198.0198019802, p=c+B−S=2.0198019802 →2.02다. 한편 본문에 제시된 연복리 식 K/(1+r)^tau에 연 유효4%를 넣으면 p=2.0485471485 →2.05다. 이는 반올림 차이가 아니라 이자율/할인 방식 차이다. 만화의2.02는 ‘교재 풀이의 단리 기간 할인 기준’이라고 명시하고, 일반식은 B=PV(K)로 표시한다.\n\n만기 A=콜+K지급채권, B=현물+풋은 모두 max(S_T,K)다. S_T≥K이면 양쪽S_T, S_T<K이면 양쪽K다. p=c+B−S, c=p+S−B, S=c+B−p, B=p+S−c를 검산한다. S=K라는 예제조건과 일반 이론조건을 혼동하지 않는다.\n\n그림·실제JPG·모바일 검토는 미완료이며 이 문서는 제작 준비다.\n",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "동일 만기 지급구조로 풋-콜 패리티를 설명하고 할인 기준을 구분해 풋값을 계산한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 11,
+  "scrollAssets": [
+    "scroll/06-13-001.png",
+    "scroll/06-13-002.png",
+    "scroll/06-13-003.png",
+    "scroll/06-13-004.png",
+    "scroll/06-13-005.png",
+    "scroll/06-13-006.png",
+    "scroll/06-13-007.png",
+    "scroll/06-13-008.png",
+    "scroll/06-13-009.png",
+    "scroll/06-13-010.png",
+    "scroll/06-13-011.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-13",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "actualJpgReviewedAt": "2026-11-19",
+  "actualJpgReviewedViewportWidthPx": 390,
+  "actualJpgCount": 11,
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 11,
+    "completedAt": "2026-11-19",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-19",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-19"
+  },
+  "sourcePrintedPages": "346–347",
+  "sourcePhysicalPages": "994–995"
+}

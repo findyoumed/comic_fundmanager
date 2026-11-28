@@ -1,0 +1,354 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "reviewed_at": "2026-11-20",
+  "review_basis": "All 12 master PNGs were reviewed at full size and as a 390px sequence. All 12 exported 690?1035 JPEGs were visually reviewed at 390px in source order. Formula, beta example and definitions were checked against the verified printed pp.376?378 source review and script.",
+  "per_cut": [
+    {
+      "cut": "07-04-001",
+      "status": "passed",
+      "note": "Separates absolute/relative risk and overall/downside/benchmark questions without invented risk values."
+    },
+    {
+      "cut": "07-04-002",
+      "status": "passed",
+      "note": "Shows standard deviation as overall variation; notes nonnormal distributions and limits on tail description."
+    },
+    {
+      "cut": "07-04-003",
+      "status": "passed",
+      "note": "Distinguishes normal skewness/kurtosis and states conditional annualization approximation with assumptions."
+    },
+    {
+      "cut": "07-04-004",
+      "status": "passed",
+      "note": "VaR is shown as a loss quantile boundary, not a worst-loss guarantee."
+    },
+    {
+      "cut": "07-04-005",
+      "status": "passed",
+      "note": "MAR, mean and zero are visually distinct; shortfall size differs from shortfall probability."
+    },
+    {
+      "cut": "07-04-006",
+      "status": "passed",
+      "note": "Downside deviation formula uses d_i=min(0,R_i?MAR), denominator n?1 and total observation count."
+    },
+    {
+      "cut": "07-04-007",
+      "status": "passed",
+      "note": "Beta contribution example under market +10% is identified as omitting alpha/residual effects; not a realized-return forecast."
+    },
+    {
+      "cut": "07-04-008",
+      "status": "passed",
+      "note": "Tracking error sd(Rp?Rb) is distinguished from regression residual standard deviation."
+    },
+    {
+      "cut": "07-04-009",
+      "status": "passed",
+      "note": "Relative VaR and TE are shown as related but not numerically identical; no fabricated confidence percentage."
+    },
+    {
+      "cut": "07-04-010",
+      "status": "passed",
+      "note": "Covariance is represented as a tendency, not a perfect relationship; covariance units differ from normalized correlation."
+    },
+    {
+      "cut": "07-04-011",
+      "status": "passed",
+      "note": "Overall, target-shortfall and benchmark-relative questions use different measures; no measure removes risk."
+    },
+    {
+      "cut": "07-04-012",
+      "status": "passed",
+      "note": "Period/unit/confidence/reference alignment closes the episode and transitions to benchmark selection; invented one-year label removed."
+    }
+  ],
+  "composition_notes": "Alternates overhead paths, intimate ribbon close-ups, clockwork transition, suspenseful VaR edge, stairwell, notebook formula, wind-and-kites beta scene, running-track TE scene, sail-and-fan relative VaR scene, ballroom covariance scene, branching cave, and quiet library handoff. Cut 009 first draft was too repetitive and is preserved in revisions; webtoon-02 was selected.",
+  "limitations": "Some formula/label areas are dense but were checked at full size and 390px. The title-tab draft for cut 012 included an unsupported one-year value and was corrected before export.",
+  "cuts_reviewed": {
+    "07-04-001": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-04-002": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-04-003": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-04-004": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-04-005": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-04-006": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-04-007": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-04-008": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-04-009": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-04-010": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-04-011": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-04-012": {
+      "script_and_labels": "visually checked against restored script and source scan",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    }
+  },
+  "noNewArtAudit": {
+    "mode": "frozen-art-reconciliation",
+    "status": "passed",
+    "artworkChanged": false,
+    "reviewedAt": "2026-11-28",
+    "sourceReviewBasis": "Directly viewed printed pp.376-378 and Topic 05 boundary scan plus all 12 existing PNGs; restored script and storyboard aligned to visible text. All 12 exported JPGs and 390px derivatives reviewed. Formula definitions, conditions, and textbook exercise numbers checked against the source scans. Existing PNG masters were not changed.",
+    "sourceImagePath": "책_투자자산운용사_p1476/1024.png",
+    "sourceImageSha256": "8beac5fbe39115ea3d40bc06f8d521abe7f99b26f01687e95f66556e29585cf5",
+    "additionalSourceImages": [
+      {
+        "path": "책_투자자산운용사_p1476/1025.png",
+        "sha256": "4e18888346315d75f38b313a4078de2495498e105a056d8f35351ca4b70103f6"
+      },
+      {
+        "path": "책_투자자산운용사_p1476/1026.png",
+        "sha256": "6d4bd971bad460fd72493264ae12b04956356cf0f2efaaefaa49580557a5f19a"
+      },
+      {
+        "path": "책_투자자산운용사_p1476/1027.png",
+        "sha256": "e6bd04e9dbcbfd0e240c4505c67d291caa129f35064de9efa9a0182de195e03e"
+      }
+    ],
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "perCut": {
+      "07-04-001": {
+        "sourcePage": "376",
+        "sourceClaims": "Textbook classifies absolute risk and relative risk; distinguish total, downside, and benchmark-relative risk.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "7ebacb283c33570f1192b2bde96ecb16ff7bcf3016e58a506781c0512362c1a3",
+        "jpgSha256": "ce84a16d1a70e5b8f9f0d5b652fae367e0f2366685b5f77105d777533401de3c",
+        "mobile390Sha256": "6e0ddb20c8afd4cb7aaa7e2d861d914db726afe48e58d503840b5946d33de2d1"
+      },
+      "07-04-002": {
+        "sourcePage": "376-377",
+        "sourceClaims": "Standard deviation measures dispersion of the full return series; non-normality does not prevent calculation but affects what it captures.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "2011040c0a805cbe4e54d06e997991c64d5d35c450ac687323d5b78b1211711e",
+        "jpgSha256": "180c7b86df54062f2beab7b45dccf60067460bdf40f9892f094157c784741638",
+        "mobile390Sha256": "677a3e7267b72ca5e08bd347c66b1e31028c8967f858733bc45c0799d920cf85"
+      },
+      "07-04-003": {
+        "sourcePage": "377",
+        "sourceClaims": "Square-root-of-time annualization is conditional; normal skewness is zero, kurtosis three, and excess kurtosis zero.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "4a8155b91cb3a3132f51ddb559482b238632039288f473e322d0e26e63f3c972",
+        "jpgSha256": "86125ae4a7dba8431d1d9416078cc67b40ea12d1f52502555596d87cdd9f73ae",
+        "mobile390Sha256": "325638be96dcb3c837531e25f9b3ecb4639ef8ec8b93dbf0194446298a1304b6"
+      },
+      "07-04-004": {
+        "sourcePage": "376",
+        "sourceClaims": "VaR is a loss quantile conditional on horizon, confidence level, and model; it is not a worst-loss guarantee.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "f6b2ef4a8e25ceaf590d0127a0f4634d734bde008fd8a0c7a61d947c68562811",
+        "jpgSha256": "8108be83ee1ab0124ab517dea6446a5426909b966f143aeac9d9398553c2063e",
+        "mobile390Sha256": "98c76abff87ab412868c73af9d39036cb33778a63a6509890fdfdaf0c49bb3a8"
+      },
+      "07-04-005": {
+        "sourcePage": "376",
+        "sourceClaims": "Downside deviation magnitude below MAR differs from the probability of falling short of a target.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "2df1dc9cfe3085615e7fcb7b9c4cf9e207d0cff25d41b3c56f3ef6f2f6bb69b7",
+        "jpgSha256": "9f143c548961a57ec0196c297066a9d2ee8669ee8903512eee36d7419d635c4e",
+        "mobile390Sha256": "45fc585d1ba7a62d6f13888f63b1b6c8f24b6ea929f31d1609b0b9505dba73c3"
+      },
+      "07-04-006": {
+        "sourcePage": "378",
+        "sourceClaims": "Downside deviation uses d_i=min(0,R_i-MAR), denominator n-1, and n as the total observation count in the textbook exercise.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "8fc1488f31a1dd7a44c25144c7dbdb1ad2225d2380ad01a569690147c5246f8e",
+        "jpgSha256": "de8dd0b1e5c50085923236c10e39d3b2f28a883e7fad407c3077cbf95cf5ebf3",
+        "mobile390Sha256": "1b5b6469fded80ce2465f095e7c5930218af2eea996a090ec641af91f0fa8485"
+      },
+      "07-04-007": {
+        "sourcePage": "377",
+        "sourceClaims": "With market return +10% and alpha/residual omitted, beta contributions are +15%, +10%, +5%, and -5%; they do not guarantee actual returns.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "f5b8f74a4eef7c3337317c472971864b26e35dfb5cbad532387f52ac09b98b53",
+        "jpgSha256": "e1b7290e4d8a2ee09ed74481af0d453f114680fd7bb2a7672d55cfa8ace338b7",
+        "mobile390Sha256": "33b217a78ad0914220e5e4adc13df010414bfb14b8499f4b455349ac5a0f1216"
+      },
+      "07-04-008": {
+        "sourcePage": "377",
+        "sourceClaims": "Tracking error is sd(Rp-Rb); regression residual epsilon=Rp-(alpha+beta*Rb) is a distinct statistic.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "c84343074e97f25e219d7c6768e39c88545124eb469858513713f7932c839c0f",
+        "jpgSha256": "c0fe331ffb0bdcd3f05a9ff96115c2ef535bfe70b571c821aed16c47ba9b6cbc",
+        "mobile390Sha256": "1a95563413fc2542e980d69a6579b68b23f77d7b9302e7eaf5dec32450913025"
+      },
+      "07-04-009": {
+        "sourcePage": "377",
+        "sourceClaims": "Relative VaR is benchmark-relative and depends on horizon, confidence, and distribution assumptions; TE is related but not identical.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "9168d271e5d8a479f7588d77bc24509710aee02a86e070b3b563940c756b8a8e",
+        "jpgSha256": "5c1a0f751dab1d494a39fc2023c666a209d556570d35165b810927fe14ad88c4",
+        "mobile390Sha256": "e42a2cd42b288bd1500a7a9ec5ed3bb1b444c34fe85f8317789fab2ef6a6a3ac"
+      },
+      "07-04-010": {
+        "sourcePage": "377",
+        "sourceClaims": "Covariance sign indicates a statistical co-movement tendency; covariance has units while normalized correlation is unitless.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "6b5b7676517772cd10fc9309462855ade80391aa32110507c84507d2fb876580",
+        "jpgSha256": "5b6a60348d75882d51c568affe0452bbb3409db4b17ad635db2504e34fb88a72",
+        "mobile390Sha256": "8c38c89772ba1a0f887c82cedbae13b03e529af6a6b69ebe9b2908779b9bed67"
+      },
+      "07-04-011": {
+        "sourcePage": "376-378",
+        "sourceClaims": "Choose total-volatility, target-shortfall, or benchmark-relative risk metrics for their respective purposes.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "990d6596a7973dc4c3ab8c4eb46546ad45043dae468ee3dc5524f0494495a467",
+        "jpgSha256": "a093492516452ea3b3d6bf07aacf9592607d745657bcfe8b6d88b740d89fdde8",
+        "mobile390Sha256": "aa86b6e7a924d02cd4febe1e59310a4cf9e0b9cb3e0507422cf8794357a13509"
+      },
+      "07-04-012": {
+        "sourcePage": "376-378",
+        "sourceClaims": "Comparable risk values require aligned horizons, units, confidence levels, and benchmarks; transition to benchmark selection.",
+        "narrativeProgression": "Panel order and transition to the next teaching point were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "c9c14d5f255a23a3317c5f7d34041207e5e5864d8acb834c476844127263cbd9",
+        "jpgSha256": "b32737aa77f973f3d90881ff2c1f2a60c5538f81ae4ae7e0da83ecaa9e06a715",
+        "mobile390Sha256": "ba14cd164f9363f9becb0494a0bb82e95c70b7b84ff39d82927cb46bd6f87f22"
+      }
+    }
+  }
+}

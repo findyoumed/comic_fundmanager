@@ -1,17 +1,76 @@
-﻿{
-    "format":  "naver-webtoon-vertical-scroll",
-    "episode":  "08-05",
-    "mobile_readability":  "passed",
-    "scroll_flow":  "passed",
-    "character_consistency":  "passed",
-    "source_accuracy":  "passed",
-    "naver_export_check":  "passed",
-    "notes":  [
-                  "대본과 새 세로 컷을 원전 인쇄 페이지와 PDF 물리 페이지에서 대조했다.",
-                  "375px 모바일 폭의 세로 미리보기를 확인했다.",
-                  "인물 외형을 승인 기준 이미지 chapters/14/014.png와 대조했다.",
-                  "회차 제목은 첫 컷에만 배치했다.",
-                  "네이버웹툰 업로드 규격 검증은 남아 있다.",
-                  "업로드용 JPG 가로 690px, 파일당 5MB 이하, 회차당 50MB 이하를 확인했다. 네이버웹툰 공식 도전만화 안내 기준."
-              ]
+{
+  "format": "naver-webtoon-vertical-scroll",
+  "episode": "08-05",
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": [
+    "대본과 새 세로 컷을 원전 인쇄 페이지와 PDF 물리 페이지에서 대조했다.",
+    "375px 모바일 폭의 세로 미리보기를 확인했다.",
+    "인물 외형을 승인 기준 이미지 chapters/14/014.png와 대조했다.",
+    "회차 제목은 첫 컷에만 배치했다.",
+    "업로드용 JPG 가로 690px, 파일당 5MB 이하, 회차당 50MB 이하를 확인했다. 네이버웹툰 공식 도전만화 안내 기준.",
+    "2026-11-27: Current 390px previews visually inspected; current PNG hashes bound to this review.",
+    "2026-11-27: Official Naver Challenge specs rechecked: 690px width; JPG/GIF; <=5MB each and <=50MB per episode."
+  ],
+  "status": "reviewed; frozen artwork aligned to scripts/storyboards; 390px and exported JPGs passed",
+  "noNewArtAudit": {
+    "reviewedAt": "2026-11-27",
+    "artworkChanged": false,
+    "pngSha256": {
+      "08-05-001": "2821352e0e625bffa3d73dc10462c08743fd2c18b1ef2dc8ef37708840745c24",
+      "08-05-002": "2b4960c44939055ed6ed56a0268621fddd6ff1e7b528698a785fa362a3f297f2",
+      "08-05-003": "3efd0d6f981b266f2bdc3fcf799d37920f1aea0442f1147059d080ee33ab5f33",
+      "08-05-004": "68e80a7b724d9a5ea61105cac3cbb7f2d6efc79387dc1e6f31dfa1a60c4ad8d7",
+      "08-05-005": "d29bd01913b9e71b5ff451020ae0aeae772ed0e07989f078aa3da96a2000b130"
+    },
+    "mobile390": {
+      "08-05-001": {
+        "path": "chapters/08-05/review_390/08-05-001.jpg",
+        "sha256": "64c66af0388aa173e7cae134c1ef3250625a02fc204fd6dac3fe1128e0973dce",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-05-002": {
+        "path": "chapters/08-05/review_390/08-05-002.jpg",
+        "sha256": "a459bfeb44bc5f23da28ba129bd3710da8c47ee2291d4b4069e84d820bc6c0d4",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-05-003": {
+        "path": "chapters/08-05/review_390/08-05-003.jpg",
+        "sha256": "d03d440a01f045907428587fa41ceb1714256e6fd407c6a426d0854365a051aa",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-05-004": {
+        "path": "chapters/08-05/review_390/08-05-004.jpg",
+        "sha256": "a429cb8be2424f74be6aea4be1964733370e4d9865130b7d4a4f3e1195561db8",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-05-005": {
+        "path": "chapters/08-05/review_390/08-05-005.jpg",
+        "sha256": "4686400d7232a6aa61935fb1ec417f8362972edf263ab9fd6b7cd2f84203f531",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      }
+    },
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true
+  },
+  "publicationStatus": {
+    "state": "passed",
+    "jpgCount": 5,
+    "manifestRows": 5,
+    "completedAt": "2026-11-27"
+  },
+  "scriptSyncNote": "For 08-05-002 and 08-05-004, script dialogue was transcribed to match frozen visible lettering; no PNG was edited."
 }

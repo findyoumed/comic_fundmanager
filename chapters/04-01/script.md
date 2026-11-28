@@ -1,4 +1,4 @@
-﻿# 04-01 자산운용조직의 변화
+# 04-01 자산운용조직의 변화
 
 ## 학습 목표
 
@@ -37,7 +37,7 @@
 ### 04-01-005.png — 액티브와 패시브
 
 여자 친구: 세 전략을 쓰는지에 따라 액티브와 패시브를 나누는 거야?
-누나: 교재에서는 세 전략을 반영하면 액티브, 반영하지 않으면 패시브로 설명해.
+누나: 이 분류에서는 세 전략을 반영하는지에 따라 액티브와 패시브를 구분해.
 
 화면: 패시브는 지수 추종, 액티브는 시장전략·스타일·종목선택을 반영하는 구분으로 나타낸다. 운용방식의 분류가 성과를 보장하지 않는다는 점도 표시한다.
 
@@ -58,3 +58,7 @@
 ## 원전 출처
 
 인쇄 pp.204–205 (PDF 물리 pp.1049–1050). 보충문제는 해당 Topic의 개념을 대조하는 데만 참고했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

@@ -23,5 +23,8 @@
     "scroll/09-06-009.png"
   ],
   "review": "webtoon_review.json",
-  "exportDirectory": "../../upload_ready/naver_challenge/09-06"
+  "exportDirectory": "../../upload_ready/naver_challenge/09-06",
+  "plannedCutCount": 9,
+  "sourcePrintedPages": "452–454",
+  "sourcePhysicalPages": "1360–1362"
 }

@@ -1,0 +1,524 @@
+[
+  {
+    "cut": "07-11-001",
+    "title": "GIPS는 성과를 일관되게 알리는 기준",
+    "sourcePage": "p.395",
+    "sourcePhysicalPage": "1043",
+    "claim": "GIPS는 운용자에게 유리한 정보만 공개하려는 문제를 줄이기 위해 성과를 측정·발표하는 표준 지침을 제시한다.",
+    "dialogue": [
+      [
+        "학생",
+        "GIPS는 왜 필요해?"
+      ],
+      [
+        "선생님",
+        "운용자가 자신에게 유리한 성과만 골라 알릴 수 있는 문제를 줄이기 위해서야. GIPS는 성과를 측정하고 발표하는 공통 기준을 제시해."
+      ],
+      [
+        "학생",
+        "그러니까 성과를 골라 알리는 문제를 줄이도록 공통 기준으로 발표하는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "세 패널. 학생이 발표 무대에서 왜 기준이 필요한지 묻는다. 선생님은 선택적 공개 문제를 설명하며 공통 기준을 펼친다. 학생이 목적을 요약한다.",
+    "generationPrompt": "Exact Korean dialogue in order: student “GIPS는 왜 필요해?”; teacher “운용자가 자신에게 유리한 성과만 골라 알릴 수 있는 문제를 줄이기 위해서야. GIPS는 성과를 측정하고 발표하는 공통 기준을 제시해.”; student restatement “그러니까 성과를 골라 알리는 문제를 줄이도록 공통 기준으로 발표하는 거구나.”. 세 패널. 학생이 발표 무대에서 왜 기준이 필요한지 묻는다. 선생님은 선택적 공개 문제를 설명하며 공통 기준을 펼친다. 학생이 목적을 요약한다. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; GIPS purpose and speech roles/order verified."
+  },
+  {
+    "cut": "07-11-002",
+    "title": "컴포지트는 비슷한 포트폴리오를 묶는다",
+    "sourcePage": "p.395",
+    "sourcePhysicalPage": "1043",
+    "claim": "컴포지트는 유사한 투자정책과 운용절차를 가진 하나 이상의 포트폴리오 집합체다.",
+    "dialogue": [
+      [
+        "학생",
+        "컴포지트가 뭐야?"
+      ],
+      [
+        "선생님",
+        "비슷한 투자정책과 운용절차를 가진 포트폴리오들을 묶은 집단이야. 보통 비슷한 유형끼리 묶은 동류그룹으로 이해하면 돼."
+      ],
+      [
+        "학생",
+        "투자정책과 운용절차가 비슷한 포트폴리오를 한 집단으로 묶는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "두 패널. 학생이 비슷한 포트폴리오 서류를 흩어 놓고 묻는다. 선생님이 유사한 정책·절차의 서류를 묶고, 학생이 정의를 요약한다.",
+    "generationPrompt": "Exact Korean dialogue in order: student “컴포지트가 뭐야?”; teacher “비슷한 투자정책과 운용절차를 가진 포트폴리오들을 묶은 집단이야. 보통 비슷한 유형끼리 묶은 동류그룹으로 이해하면 돼.”; student restatement “투자정책과 운용절차가 비슷한 포트폴리오를 한 집단으로 묶는 거구나.”. 두 패널. 학생이 비슷한 포트폴리오 서류를 흩어 놓고 묻는다. 선생님이 유사한 정책·절차의 서류를 묶고, 학생이 정의를 요약한다. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; composite definition accurately grouped, student asks and teacher answers."
+  },
+  {
+    "cut": "07-11-003",
+    "title": "컴포지트 수익률은 자산가중한다",
+    "sourcePage": "pp.395–396",
+    "sourcePhysicalPage": "1043–1044",
+    "claim": "컴포지트 수익률은 포함된 모든 포트폴리오 수익률을 자산가중해 반영한다.",
+    "dialogue": [
+      [
+        "학생",
+        "묶인 포트폴리오 수익률은 어떻게 합쳐?"
+      ],
+      [
+        "선생님",
+        "각 포트폴리오에 같은 비중을 주는 단순평균이 아니야. 포트폴리오의 자산 규모를 반영해 자산가중으로 계산해."
+      ],
+      [
+        "학생",
+        "자산 규모가 다른 만큼 단순평균이 아니라 자산가중으로 합치는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "세 패널. 학생이 크기가 다른 포트폴리오를 보고 묻는다. 크기별 자산 묶음이 저울에 반영되며 선생님이 설명하고, 학생이 자산가중 원칙을 요약한다. 수치 없음.",
+    "generationPrompt": "Exact Korean dialogue in order: student “묶인 포트폴리오 수익률은 어떻게 합쳐?”; teacher “각 포트폴리오에 같은 비중을 주는 단순평균이 아니야. 포트폴리오의 자산 규모를 반영해 자산가중으로 계산해.”; student restatement “자산 규모가 다른 만큼 단순평균이 아니라 자산가중으로 합치는 거구나.”. 세 패널. 학생이 크기가 다른 포트폴리오를 보고 묻는다. 크기별 자산 묶음이 저울에 반영되며 선생님이 설명하고, 학생이 자산가중 원칙을 요약한다. 수치 없음. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; asset weight distinguished from equal-weight simple average."
+  },
+  {
+    "cut": "07-11-004",
+    "title": "자산 규모가 수익률 반영 비중을 바꾼다",
+    "sourcePage": "p.395",
+    "sourcePhysicalPage": "1043",
+    "claim": "자산가중 방식에서는 규모가 작은 고수익 포트폴리오가 큰 저수익 포트폴리오보다 전체 컴포지트 수익률에 미치는 영향이 작을 수 있다.",
+    "dialogue": [
+      [
+        "학생",
+        "작은 펀드 수익률이 아주 높으면 전체 수익률도 크게 올라?"
+      ],
+      [
+        "선생님",
+        "꼭 그렇진 않아. 작은 펀드의 높은 수익률은 전체 자산 중 차지하는 비중이 작아, 큰 펀드의 결과보다 컴포지트에 덜 반영될 수 있어."
+      ],
+      [
+        "학생",
+        "자산 비중이 작으면 수익률이 높아도 전체 결과에는 덜 반영될 수 있구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "세 패널. 학생이 작은 고수익 자산을 보고 묻는다. 선생님이 전체에서 차지하는 작은 비중을 가리킨다. 학생이 전체 반영 정도를 요약한다. 수치나 그래프 없음.",
+    "generationPrompt": "Exact Korean dialogue in order: student “작은 펀드 수익률이 아주 높으면 전체 수익률도 크게 올라?”; teacher “꼭 그렇진 않아. 작은 펀드의 높은 수익률은 전체 자산 중 차지하는 비중이 작아, 큰 펀드의 결과보다 컴포지트에 덜 반영될 수 있어.”; student restatement “자산 비중이 작으면 수익률이 높아도 전체 결과에는 덜 반영될 수 있구나.”. 세 패널. 학생이 작은 고수익 자산을 보고 묻는다. 선생님이 전체에서 차지하는 작은 비중을 가리킨다. 학생이 전체 반영 정도를 요약한다. 수치나 그래프 없음. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; relative asset-weight effect legible with no values or invented numbers."
+  },
+  {
+    "cut": "07-11-005",
+    "title": "포트폴리오는 공정가치로 평가한다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "GIPS 회계기준은 평가원칙에 부합하도록 포트폴리오를 공정가치로 가치평가할 것을 요구한다.",
+    "dialogue": [
+      [
+        "학생",
+        "포트폴리오 가치는 어떤 기준으로 평가해?"
+      ],
+      [
+        "선생님",
+        "공정가치로 평가해야 해. 임의의 가격을 쓰는 게 아니라 GIPS의 평가원칙에 맞는 가치평가를 해야 한다는 뜻이야."
+      ],
+      [
+        "학생",
+        "임의의 가격이 아니라 공정가치와 평가원칙에 맞춰야 하는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "두 패널. 학생이 임의의 저울에 자산을 놓으려 한다. 선생님이 수평을 바로잡으며 공정가치 원칙을 말하고, 학생이 요약한다. 가격 없음.",
+    "generationPrompt": "Exact Korean dialogue in order: student “포트폴리오 가치는 어떤 기준으로 평가해?”; teacher “공정가치로 평가해야 해. 임의의 가격을 쓰는 게 아니라 GIPS의 평가원칙에 맞는 가치평가를 해야 한다는 뜻이야.”; student restatement “임의의 가격이 아니라 공정가치와 평가원칙에 맞춰야 하는구나.”. 두 패널. 학생이 임의의 저울에 자산을 놓으려 한다. 선생님이 수평을 바로잡으며 공정가치 원칙을 말하고, 학생이 요약한다. 가격 없음. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; fair value requirement accurate and no invented prices."
+  },
+  {
+    "cut": "07-11-006",
+    "title": "거래일 기준 회계를 사용한다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "GIPS 회계기준은 거래일 기준 회계를 사용하도록 한다.",
+    "dialogue": [
+      [
+        "학생",
+        "투자 거래는 어느 날을 기준으로 기록해?"
+      ],
+      [
+        "선생님",
+        "결제일이 아니라 거래가 이루어진 날을 기준으로 기록하는 거래일 기준 회계를 사용해."
+      ],
+      [
+        "학생",
+        "돈이 결제된 날이 아니라 거래한 날을 기준으로 기록하는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "두 패널. 학생이 거래 서류와 결제 서류를 들고 묻는다. 선생님은 거래 순간을 짚고, 학생은 거래일 기준을 요약한다. 날짜 숫자 없음.",
+    "generationPrompt": "Exact Korean dialogue in order: student “투자 거래는 어느 날을 기준으로 기록해?”; teacher “결제일이 아니라 거래가 이루어진 날을 기준으로 기록하는 거래일 기준 회계를 사용해.”; student restatement “돈이 결제된 날이 아니라 거래한 날을 기준으로 기록하는 거구나.”. 두 패널. 학생이 거래 서류와 결제 서류를 들고 묻는다. 선생님은 거래 순간을 짚고, 학생은 거래일 기준을 요약한다. 날짜 숫자 없음. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; transaction-date accounting stated without adding date values."
+  },
+  {
+    "cut": "07-11-007",
+    "title": "이자수입은 발생주의로 처리한다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "확정이자부 증권과 이자수입을 얻는 모든 투자상품에 발생주의 회계를 사용한다.",
+    "dialogue": [
+      [
+        "학생",
+        "이자수입은 언제 회계에 반영해?"
+      ],
+      [
+        "선생님",
+        "확정이자부 증권과 이자수입을 얻는 투자상품은 발생주의 회계를 써. 이자수입이 생긴 기간에 맞춰 반영하는 방식이야."
+      ],
+      [
+        "학생",
+        "현금이 들어온 날만 기다리는 게 아니라 이자가 생긴 기간에 맞춰 기록하는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "세 패널. 학생이 이자 장부를 언제 쓸지 묻는다. 선생님이 이자가 생긴 기간에 항목을 기록한다. 학생이 발생 기간 반영을 요약한다. 액수·날짜 없음.",
+    "generationPrompt": "Exact Korean dialogue in order: student “이자수입은 언제 회계에 반영해?”; teacher “확정이자부 증권과 이자수입을 얻는 투자상품은 발생주의 회계를 써. 이자수입이 생긴 기간에 맞춰 반영하는 방식이야.”; student restatement “현금이 들어온 날만 기다리는 게 아니라 이자가 생긴 기간에 맞춰 기록하는구나.”. 세 패널. 학생이 이자 장부를 언제 쓸지 묻는다. 선생님이 이자가 생긴 기간에 항목을 기록한다. 학생이 발생 기간 반영을 요약한다. 액수·날짜 없음. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; accrual definition bounded to interest-earning investments."
+  },
+  {
+    "cut": "07-11-008",
+    "title": "수익률은 시간가중으로 계산한다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "GIPS 회계기준은 시간가중수익률을 사용해 계산하도록 한다.",
+    "dialogue": [
+      [
+        "학생",
+        "개별 포트폴리오 수익률은 어떤 방식으로 계산해?"
+      ],
+      [
+        "선생님",
+        "개별 포트폴리오 수익률은 시간가중수익률로 계산해. 여러 포트폴리오를 묶은 컴포지트 수익률은 자산가중으로 계산하니 두 기준을 구분해야 해."
+      ],
+      [
+        "학생",
+        "개별 포트폴리오는 시간가중, 컴포지트는 자산가중으로 계산하는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "세 패널. 학생이 개별 기록과 묶음 기록을 들고 묻는다. 선생님이 시간 구간과 자산 규모를 각각 가리킨다. 학생이 두 가중 기준을 요약한다.",
+    "generationPrompt": "Exact Korean dialogue in order: student “개별 포트폴리오 수익률은 어떤 방식으로 계산해?”; teacher “개별 포트폴리오 수익률은 시간가중수익률로 계산해. 여러 포트폴리오를 묶은 컴포지트 수익률은 자산가중으로 계산하니 두 기준을 구분해야 해.”; student restatement “개별 포트폴리오는 시간가중, 컴포지트는 자산가중으로 계산하는구나.”. 세 패널. 학생이 개별 기록과 묶음 기록을 들고 묻는다. 선생님이 시간 구간과 자산 규모를 각각 가리킨다. 학생이 두 가중 기준을 요약한다. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims. No currency signs, won marks, currency names, money bags, numerals, or extra financial labels; use neutral unmarked asset blocks.",
+    "visualReview": "390px checked; time-weighted individual returns vs asset-weighted composite clearly separated."
+  },
+  {
+    "cut": "07-11-009",
+    "title": "실제 매매비용을 공제한다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "모든 수익률은 해당 기간 발생한 실제 매매비용을 공제한 후 계산하며 추정 매매비용을 사용하지 않는다.",
+    "dialogue": [
+      [
+        "학생",
+        "매매비용은 추정해서 빼도 돼?"
+      ],
+      [
+        "선생님",
+        "안 돼. 해당 기간에 실제로 발생한 매매비용을 공제해 수익률을 계산하고, 추정한 비용은 사용하지 않아."
+      ],
+      [
+        "학생",
+        "실제 발생한 비용은 공제하지만 추정 비용은 쓰지 않는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "두 패널. 학생이 추정 영수증을 내민다. 선생님이 실제 영수증만 기록하고, 학생이 실제 비용 공제 원칙을 요약한다. 숫자 없음.",
+    "generationPrompt": "Exact Korean dialogue in order: student “매매비용은 추정해서 빼도 돼?”; teacher “안 돼. 해당 기간에 실제로 발생한 매매비용을 공제해 수익률을 계산하고, 추정한 비용은 사용하지 않아.”; student restatement “실제 발생한 비용은 공제하지만 추정 비용은 쓰지 않는구나.”. 두 패널. 학생이 추정 영수증을 내민다. 선생님이 실제 영수증만 기록하고, 학생이 실제 비용 공제 원칙을 요약한다. 숫자 없음. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; actual trading cost deducted, estimated costs excluded; no numbers."
+  },
+  {
+    "cut": "07-11-010",
+    "title": "보수를 받는 재량 포트폴리오를 포함한다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "실재하며 보수를 지급하고 운용 재량권이 있는 포트폴리오는 컴포지트에 포함되어야 한다.",
+    "dialogue": [
+      [
+        "학생",
+        "회사 컴포지트에는 어떤 포트폴리오를 넣어?"
+      ],
+      [
+        "선생님",
+        "실제 운용 중이고 보수를 지급하며 운용 재량권이 있는 포트폴리오는 컴포지트에 포함해야 해."
+      ],
+      [
+        "학생",
+        "실제로 운용되고 보수를 내며 운용 재량권이 있는 포트폴리오를 넣는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "세 패널. 학생이 여러 파일을 보고 포함 기준을 묻는다. 선생님이 실제 운용·보수 지급·재량권 조건을 만족하는 파일을 고른다. 학생이 세 조건을 요약한다.",
+    "generationPrompt": "Exact Korean dialogue in order: student “회사 컴포지트에는 어떤 포트폴리오를 넣어?”; teacher “실제 운용 중이고 보수를 지급하며 운용 재량권이 있는 포트폴리오는 컴포지트에 포함해야 해.”; student restatement “실제로 운용되고 보수를 내며 운용 재량권이 있는 포트폴리오를 넣는 거구나.”. 세 패널. 학생이 여러 파일을 보고 포함 기준을 묻는다. 선생님이 실제 운용·보수 지급·재량권 조건을 만족하는 파일을 고른다. 학생이 세 조건을 요약한다. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; actual, fee-paying, discretionary portfolio inclusion stated from rule 7."
+  },
+  {
+    "cut": "07-11-011",
+    "title": "재량권 없는 포트폴리오는 제외한다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "운용 재량권이 없는 포트폴리오는 회사의 컴포지트에 포함하지 않는다.",
+    "dialogue": [
+      [
+        "학생",
+        "재량권이 없는 계정도 같이 넣어?"
+      ],
+      [
+        "선생님",
+        "아니. 운용 재량권이 없는 포트폴리오는 회사 컴포지트에 포함하지 않아야 해. 재량권이 있는 포트폴리오와 구분해야 해."
+      ],
+      [
+        "학생",
+        "재량권이 없는 포트폴리오는 제외하고, 재량권이 있는 포트폴리오와 구분하는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "두 패널. 학생이 재량권 없는 파일을 바인더에 넣으려 한다. 선생님이 멈추고 밖에 둔다. 학생이 제외 규칙을 요약한다.",
+    "generationPrompt": "Exact Korean dialogue in order: student “재량권이 없는 계정도 같이 넣어?”; teacher “아니. 운용 재량권이 없는 포트폴리오는 회사 컴포지트에 포함하지 않아야 해. 재량권이 있는 포트폴리오와 구분해야 해.”; student restatement “재량권이 없는 포트폴리오는 제외하고, 재량권이 있는 포트폴리오와 구분하는구나.”. 두 패널. 학생이 재량권 없는 파일을 바인더에 넣으려 한다. 선생님이 멈추고 밖에 둔다. 학생이 제외 규칙을 요약한다. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; non-discretionary portfolio is visibly outside composite group."
+  },
+  {
+    "cut": "07-11-012",
+    "title": "모의·모형 성과를 실제 성과와 잇지 않는다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "모의실험 또는 모형 포트폴리오의 성과를 실제 성과에 연결해서는 안 된다.",
+    "dialogue": [
+      [
+        "학생",
+        "모형 포트폴리오 기록도 실제 성과에 붙여도 돼?"
+      ],
+      [
+        "선생님",
+        "안 돼. 모의실험이나 모형 포트폴리오에서 나온 성과를 실제 포트폴리오 성과와 연결하면 안 돼."
+      ],
+      [
+        "학생",
+        "모형 결과와 실제 포트폴리오 성과를 이어 붙이면 안 되는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "두 패널. 학생이 모형 기록을 실제 파일에 붙이려 한다. 선생님이 두 기록을 분리하고, 학생이 연결 금지 원칙을 요약한다.",
+    "generationPrompt": "Exact Korean dialogue in order: student “모형 포트폴리오 기록도 실제 성과에 붙여도 돼?”; teacher “안 돼. 모의실험이나 모형 포트폴리오에서 나온 성과를 실제 포트폴리오 성과와 연결하면 안 돼.”; student restatement “모형 결과와 실제 포트폴리오 성과를 이어 붙이면 안 되는구나.”. 두 패널. 학생이 모형 기록을 실제 파일에 붙이려 한다. 선생님이 두 기록을 분리하고, 학생이 연결 금지 원칙을 요약한다. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; simulated/model performance visibly separated from actual; no labels."
+  },
+  {
+    "cut": "07-11-013",
+    "title": "컴포지트와 벤치마크의 개요를 공시한다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "회사는 컴포지트의 개요와 벤치마크의 개요를 공시해야 한다.",
+    "dialogue": [
+      [
+        "학생",
+        "보고할 때 무엇의 개요를 공개해야 해?"
+      ],
+      [
+        "선생님",
+        "회사의 컴포지트가 무엇인지, 비교하는 벤치마크가 무엇인지 그 개요를 공시해야 해."
+      ],
+      [
+        "학생",
+        "컴포지트와 벤치마크, 두 개의 개요를 공개하는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "세 패널. 학생이 빈 보고서 개요 칸을 본다. 선생님이 컴포지트와 벤치마크 설명을 펼친다. 학생이 두 항목을 요약한다.",
+    "generationPrompt": "Exact Korean dialogue in order: student “보고할 때 무엇의 개요를 공개해야 해?”; teacher “회사의 컴포지트가 무엇인지, 비교하는 벤치마크가 무엇인지 그 개요를 공시해야 해.”; student restatement “컴포지트와 벤치마크, 두 개의 개요를 공개하는구나.”. 세 패널. 학생이 빈 보고서 개요 칸을 본다. 선생님이 컴포지트와 벤치마크 설명을 펼친다. 학생이 두 항목을 요약한다. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; composite and benchmark overviews correctly shown."
+  },
+  {
+    "cut": "07-11-014",
+    "title": "성과를 표시한 통화를 밝힌다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "회사는 성과를 나타내기 위해 사용한 통화를 공시해야 한다.",
+    "dialogue": [
+      [
+        "학생",
+        "보고서에는 통화도 밝혀야 해?"
+      ],
+      [
+        "선생님",
+        "응. 성과를 어떤 통화로 표시했는지 공시해야 해. 읽는 사람이 수익률의 표시 기준을 알 수 있어."
+      ],
+      [
+        "학생",
+        "성과를 어떤 통화 기준으로 표시했는지도 공개하는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "두 패널. 학생이 통화 표기가 없는 보고서를 든다. 선생님이 표시 통화 공개를 설명하고, 학생이 요약한다. 통화기호 없음.",
+    "generationPrompt": "Exact Korean dialogue in order: student “보고서에는 통화도 밝혀야 해?”; teacher “응. 성과를 어떤 통화로 표시했는지 공시해야 해. 읽는 사람이 수익률의 표시 기준을 알 수 있어.”; student restatement “성과를 어떤 통화 기준으로 표시했는지도 공개하는구나.”. 두 패널. 학생이 통화 표기가 없는 보고서를 든다. 선생님이 표시 통화 공개를 설명하고, 학생이 요약한다. 통화기호 없음. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; currency disclosure is explicit; no invented currencies or symbols."
+  },
+  {
+    "cut": "07-11-015",
+    "title": "내부 분산 지표를 공시한다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "회사는 어떤 내부 분산도 지표를 제시했는지 공시해야 한다.",
+    "dialogue": [
+      [
+        "학생",
+        "컴포지트 안의 성과 차이도 알려야 해?"
+      ],
+      [
+        "선생님",
+        "어떤 내부 분산도 지표를 제시했는지 공시해야 해. 컴포지트 안에서 포트폴리오 성과가 얼마나 퍼져 있는지 보여주는 지표야."
+      ],
+      [
+        "학생",
+        "어떤 내부 분산도 지표를 썼는지 공개해 성과의 퍼짐을 보여 주는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "두 패널. 학생이 간격이 다른 빈 카드를 본다. 선생님이 내부 분산도 지표의 의미를 설명하고, 학생이 요약한다. 수치·축 없음.",
+    "generationPrompt": "Exact Korean dialogue in order: student “컴포지트 안의 성과 차이도 알려야 해?”; teacher “어떤 내부 분산도 지표를 제시했는지 공시해야 해. 컴포지트 안에서 포트폴리오 성과가 얼마나 퍼져 있는지 보여주는 지표야.”; student restatement “어떤 내부 분산도 지표를 썼는지 공개해 성과의 퍼짐을 보여 주는구나.”. 두 패널. 학생이 간격이 다른 빈 카드를 본다. 선생님이 내부 분산도 지표의 의미를 설명하고, 학생이 요약한다. 수치·축 없음. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; student question above teacher answer, correct balloon tails and source dialogue."
+  },
+  {
+    "cut": "07-11-016",
+    "title": "3년 뒤 표준편차를 함께 제시한다",
+    "sourcePage": "pp.395–396",
+    "sourcePhysicalPage": "1043–1044",
+    "claim": "회사는 컴포지트와 벤치마크 모두에 대해 3년 연환산 사후 표준편차를 제시해야 한다.",
+    "dialogue": [
+      [
+        "학생",
+        "표준편차는 언제부터 표시해?"
+      ],
+      [
+        "선생님",
+        "컴포지트와 벤치마크가 모두 3년 이상이면, 최근 3년의 연환산 사후 표준편차를 표시해야 해. 월별 수익률로 계산한 변동성 지표야."
+      ],
+      [
+        "학생",
+        "둘 다 3년 이상이면 최근 3년의 연환산 사후 표준편차를 함께 표시하는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "세 패널. 학생이 두 기록의 기간을 비교한다. 선생님이 모두 3년 이상이라는 조건과 최근 3년의 표준편차를 설명한다. 학생이 조건·기간·지표를 요약한다.",
+    "generationPrompt": "Exact Korean dialogue in order: student “표준편차는 언제부터 표시해?”; teacher “컴포지트와 벤치마크가 모두 3년 이상이면, 최근 3년의 연환산 사후 표준편차를 표시해야 해. 월별 수익률로 계산한 변동성 지표야.”; student restatement “둘 다 3년 이상이면 최근 3년의 연환산 사후 표준편차를 함께 표시하는구나.”. 세 패널. 학생이 두 기록의 기간을 비교한다. 선생님이 모두 3년 이상이라는 조건과 최근 3년의 표준편차를 설명한다. 학생이 조건·기간·지표를 요약한다. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; student question above teacher answer, correct balloon tails and source dialogue."
+  },
+  {
+    "cut": "07-11-017",
+    "title": "1년 미만 수익률은 연환산하지 않는다",
+    "sourcePage": "pp.395–396",
+    "sourcePhysicalPage": "1043–1044",
+    "claim": "GIPS는 1년 미만 기간 수익률의 연환산을 금지한다.",
+    "dialogue": [
+      [
+        "학생",
+        "짧은 기간 수익률을 1년 수익률처럼 바꿔도 돼?"
+      ],
+      [
+        "선생님",
+        "안 돼. 1년보다 짧은 기간의 수익률은 연환산하지 않아. 실제 관측 기간의 수익률 그대로 표시해야 해."
+      ],
+      [
+        "학생",
+        "1년 미만 수익률은 늘려 계산하지 않고 관측된 기간 그대로 표시하는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "두 패널. 학생이 짧은 기록을 1년치로 늘리려 한다. 선생님이 멈추게 하고, 학생이 연환산 금지와 관측 기간 유지 원칙을 요약한다.",
+    "generationPrompt": "Exact Korean dialogue in order: student “짧은 기간 수익률을 1년 수익률처럼 바꿔도 돼?”; teacher “안 돼. 1년보다 짧은 기간의 수익률은 연환산하지 않아. 실제 관측 기간의 수익률 그대로 표시해야 해.”; student restatement “1년 미만 수익률은 늘려 계산하지 않고 관측된 기간 그대로 표시하는구나.”. 두 패널. 학생이 짧은 기록을 1년치로 늘리려 한다. 선생님이 멈추게 하고, 학생이 연환산 금지와 관측 기간 유지 원칙을 요약한다. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; student question above teacher answer, correct balloon tails and source dialogue."
+  },
+  {
+    "cut": "07-11-018",
+    "title": "검증은 독립 제3자가 절차까지 확인한다",
+    "sourcePage": "p.396",
+    "sourcePhysicalPage": "1044",
+    "claim": "검증은 독립적인 제3자가 수행하며 GIPS 준수 여부는 성과뿐 아니라 절차도 평가대상이다.",
+    "dialogue": [
+      [
+        "학생",
+        "검증은 성과 숫자만 다시 보면 돼?"
+      ],
+      [
+        "선생님",
+        "아니야. 검증자는 독립적인 제3자여야 해. 성과 자체가 아니라 회사의 컴포지트 구성과 성과 계산 절차가 GIPS를 따르는지 확인해."
+      ],
+      [
+        "학생",
+        "독립된 제3자가 성과 숫자뿐 아니라 구성과 계산 절차도 확인하는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드티 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered integrated balloons",
+    "scene": "세 패널. 학생이 성과 숫자만 확대해 본다. 독립 검증자가 컴포지트 구성과 계산 절차를 살핀다. 학생이 검증 범위를 요약한다.",
+    "generationPrompt": "Exact Korean dialogue in order: student “검증은 성과 숫자만 다시 보면 돼?”; teacher “아니야. 검증자는 독립적인 제3자여야 해. 성과 자체가 아니라 회사의 컴포지트 구성과 성과 계산 절차가 GIPS를 따르는지 확인해.”; student restatement “독립된 제3자가 성과 숫자뿐 아니라 구성과 계산 절차도 확인하는구나.”. 세 패널. 학생이 성과 숫자만 확대해 본다. 독립 검증자가 컴포지트 구성과 계산 절차를 살핀다. 학생이 검증 범위를 요약한다. Canonical orange-hoodie male student and beige-blazer sister teacher; integrated balloons and accurate tails. No unsupported numbers, labels or claims.",
+    "visualReview": "390px checked; student question above teacher answer, correct balloon tails and source dialogue."
+  }
+]

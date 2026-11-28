@@ -1,0 +1,53 @@
+{
+  "id": "06-10",
+  "title": "옵션내재가치와 옵션가격",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 10 옵션내재가치와 옵션가격",
+  "sourcePage": "인쇄 pp.333–336 / p1195 PDF 물리 pp.981–984; 다음 Topic 11은 물리 p.985, 인쇄 p.337에서 시작",
+  "sourceDetails": "p1195 물리 981–984를 직접 시각 확인: Topic 10 본문 및 보충문제. 물리 985에서 Topic 11 옵션합성전략-(1) 방향성전략 시작 확인. 옵션 내재가치/시간가치 표와 계산, 등가격 시간가치 비교, 콜·풋 예제 및 손익분기점 설명을 원문과 대조. 별도 예제의 수치를 섞지 않으며, 내재가치와 만기 손익을 구분.",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "내재가치·시간가치·옵션가격과 만기 순손익을 구별하고 원전 수치로 검산한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 10,
+  "scrollAssets": [
+    "scroll/06-10-001.png",
+    "scroll/06-10-002.png",
+    "scroll/06-10-003.png",
+    "scroll/06-10-004.png",
+    "scroll/06-10-005.png",
+    "scroll/06-10-006.png",
+    "scroll/06-10-007.png",
+    "scroll/06-10-008.png",
+    "scroll/06-10-009.png",
+    "scroll/06-10-010.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-10",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "correctionAudit": "revisions/06-10-006-original.png; corrected candidate 06-10-006-candidate-1.png",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 10,
+    "completedAt": "2026-11-19",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-19",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-19"
+  },
+  "sourcePrintedPages": "333–336",
+  "sourcePhysicalPages": "981–984"
+}

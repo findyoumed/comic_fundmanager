@@ -1,0 +1,364 @@
+{
+  "episode": "07-10",
+  "status": "current-master-source-text-visual-mobile-review-passed; JPG export and manifest verified",
+  "sourceScanRoot": "p1476 scan PNGs cross-checked with alternate p1195 PDF physical pages 1037–1044",
+  "sourcePdf": "Requested p1476 PDF not found. Directly rendered and inspected alternate D:\\temp\\책\\책_투자자산운용사_p1195.pdf physical pp.1037–1044; printed pp.389–396 match the p1476 scan PNGs and Topic 08–11 source claims. p.390/physical 1038 confirms the squared-term TM equation and wrong choice ④. PDF SHA-256: b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd.",
+  "sourcePagesInspected": [
+    {
+      "printedPage": "p.389",
+      "physicalPage": 1037,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.390",
+      "physicalPage": 1038,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.391",
+      "physicalPage": 1039,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.392",
+      "physicalPage": 1040,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.393",
+      "physicalPage": 1041,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.394",
+      "physicalPage": 1042,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.395",
+      "physicalPage": 1043,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    },
+    {
+      "printedPage": "p.396",
+      "physicalPage": 1044,
+      "directPdfRendered": true,
+      "matchedScanPng": true
+    }
+  ],
+  "reviewStandard": "claim/source, script/storyboard/explanation, exact visible lettering, speaker/tail, narrative progression, canonical characters, 390px legibility, and current image SHA-256",
+  "cuts": [
+    {
+      "cut": "07-10-001",
+      "sourcePage": "p.394",
+      "sourcePhysicalPage": 1042,
+      "claim": "성과평가 6단계는 운용자의 운용능력을 질적으로 평가한다.",
+      "scriptTitle": "6단계 정성평가는 무엇을 볼까?",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "성과평가의 6단계에서는 무엇을 평가해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "운용자의 운용능력을 정성적으로 평가해. 앞으로도 성과를 이어갈 수 있을 만큼 운용자의 능력이 양호한지 살펴보는 단계야."
+        },
+        {
+          "speaker": "학생",
+          "text": "그러니까 한 번의 결과만 보는 게 아니라 운용자의 능력과 성과의 지속 가능성을 살피는 거구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student recap; tails checked at 390px",
+      "characterConsistency": "pass: canonical orange-hood student and beige-blazer teacher",
+      "narrativeProgression": "pass: sequential action/result and learner restatement; see webtoon_narrative_audit.json",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-10/scroll/07-10-001.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "1eb289104f5a7d70952111f430c6be1c42585567a527621fe186af851bede420"
+      },
+      "disposition": "corrected and re-reviewed",
+      "publicationArtifacts": {
+        "pngSha256": "1eb289104f5a7d70952111f430c6be1c42585567a527621fe186af851bede420",
+        "jpgSha256": "3b29619d2019f084643ac1f5ce63458ec8b8353bd0ef8b656f6e7325fe1cab7d",
+        "mobile390Sha256": "3fc88be2121310458b4ec43f1424853e000bce14ef2064bef0072bc3367061ba",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-10-002",
+      "sourcePage": "p.394",
+      "sourcePhysicalPage": 1042,
+      "claim": "정성평가는 운용자의 운용능력이 실제로 양호한지, 향후에도 성과가 이어질지 판단한다.",
+      "scriptTitle": "미래에도 이어질 성과인지 판단한다",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "운용능력은 왜 따로 평가해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "앞으로 성과가 이어질지 판단하려는 거야. 그러려면 운용자의 운용능력이 실제로 양호한지도 살펴봐야 해."
+        },
+        {
+          "speaker": "학생",
+          "text": "현재 성과가 좋다는 것만으로 끝내지 않고, 앞으로도 이어갈 능력이 있는지 확인하는 거네."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student recap; tails checked at 390px",
+      "characterConsistency": "pass: canonical orange-hood student and beige-blazer teacher",
+      "narrativeProgression": "pass: sequential action/result and learner restatement; see webtoon_narrative_audit.json",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-10/scroll/07-10-002.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "25d5869c49042f36c710ab3cf2afb73f4da5fdd8631090674210535d95212f6e"
+      },
+      "disposition": "corrected and re-reviewed",
+      "publicationArtifacts": {
+        "pngSha256": "25d5869c49042f36c710ab3cf2afb73f4da5fdd8631090674210535d95212f6e",
+        "jpgSha256": "8136c6c32f8faa1bd07293cc47fda10ec90d044a89aca2a0010817f420046f65",
+        "mobile390Sha256": "f6ea75dee2ca2890b03e865cacf3ec9f871dd2142be15921f7239167759239ad",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-10-003",
+      "sourcePage": "p.394",
+      "sourcePhysicalPage": 1042,
+      "claim": "조직·인력, 운용철학, 운용지원시스템 등이 양호하면 장기 성과를 달성한 것으로 본다.",
+      "scriptTitle": "운용 환경도 정성평가의 단서다",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "운용자 혼자 잘하면 충분해?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "아니. 조직과 인력뿐 아니라 운용철학과 운용지원시스템도 살펴봐. 이런 여건이 양호하면 장기적으로 좋은 성과를 달성한 것으로 본대."
+        },
+        {
+          "speaker": "학생",
+          "text": "그럼 개인의 능력만이 아니라 운용을 뒷받침하는 조직과 환경도 함께 평가하는 거구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student recap; tails checked at 390px",
+      "characterConsistency": "pass: canonical orange-hood student and beige-blazer teacher",
+      "narrativeProgression": "pass: sequential action/result and learner restatement; see webtoon_narrative_audit.json",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-10/scroll/07-10-003.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "1f83f16f5fa2c86eb4dca3c21e29fc97360d257302ee605b7f261a24e0b158e6"
+      },
+      "disposition": "corrected and re-reviewed",
+      "publicationArtifacts": {
+        "pngSha256": "1f83f16f5fa2c86eb4dca3c21e29fc97360d257302ee605b7f261a24e0b158e6",
+        "jpgSha256": "8bcef4de844dd7be3b8f118a15e335a70371b75d66b8507567740c53ed9fd7e8",
+        "mobile390Sha256": "3061c4a1cd36bdea8e670e8a48eb1ee3797e3b2eabc9e2a96760e18d323358f8",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-10-004",
+      "sourcePage": "p.394",
+      "sourcePhysicalPage": 1042,
+      "claim": "단기성과는 일시적이고 우연적일 수 있지만, 장기성과는 운용자의 질적 특성에 의해 나타날 확률이 크다고 본다.",
+      "scriptTitle": "짧은 성과와 긴 성과는 다르게 읽는다",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "짧은 기간 성과가 좋으면 운용 실력이 확실한 거야?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "그렇게 단정할 수는 없어. 단기성과는 일시적이거나 우연일 수 있어. 장기성과는 운용자의 질적 특성을 보여줄 가능성이 더 크다고 봐."
+        },
+        {
+          "speaker": "학생",
+          "text": "단기 성과는 우연일 수도 있고, 장기 성과가 운용자의 질을 반영할 가능성이 더 크다는 거구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student recap; tails checked at 390px",
+      "characterConsistency": "pass: canonical orange-hood student and beige-blazer teacher",
+      "narrativeProgression": "pass: sequential action/result and learner restatement; see webtoon_narrative_audit.json",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-10/scroll/07-10-004.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "32ebf726245f21f6bedd734f1d9f0df75d5dbfba80bb3496ceb0b38d047e7172"
+      },
+      "disposition": "corrected and re-reviewed",
+      "publicationArtifacts": {
+        "pngSha256": "32ebf726245f21f6bedd734f1d9f0df75d5dbfba80bb3496ceb0b38d047e7172",
+        "jpgSha256": "aceb7e412adec7cf073e750818f87e1d109500f2e52d4bbd9341fa560186f60d",
+        "mobile390Sha256": "04d3ca16d5490111ddc1cd9c0473e941f6d7cc5b7007f7796e99f57df827fe18",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-10-005",
+      "sourcePage": "p.394",
+      "sourcePhysicalPage": 1042,
+      "claim": "Long-term performance is more likely to reflect qualitative characteristics, not a guarantee.",
+      "scriptTitle": "장기성과가 능력을 보장하는 것은 아니다",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "장기성과가 좋으면 운용능력이 반드시 좋다는 뜻이야?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "반드시라고 단정하진 않아. 운용자의 질적 특성이 장기성과에 반영될 가능성이 더 크다는 뜻이야."
+        },
+        {
+          "speaker": "학생",
+          "text": "확률이 더 크다는 뜻이지, 장기 성과가 능력을 보장한다는 뜻은 아니구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student recap; tails checked at 390px",
+      "characterConsistency": "pass: canonical orange-hood student and beige-blazer teacher",
+      "narrativeProgression": "pass: sequential action/result and learner restatement; see webtoon_narrative_audit.json",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-10/scroll/07-10-005.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "417be48cef1bd2201ae61aeff470f61722e8f90df6023b8aed2e083aab3283a0"
+      },
+      "disposition": "corrected and re-reviewed",
+      "publicationArtifacts": {
+        "pngSha256": "417be48cef1bd2201ae61aeff470f61722e8f90df6023b8aed2e083aab3283a0",
+        "jpgSha256": "04f9d5c3abea446948ae721a8959f06b833a185192ee0564f90903c1ce8ffe0f",
+        "mobile390Sha256": "c90c352d7ded7fb52a7a81f0e8a5063fc69c864f634295e26edb18ea8be48ed2",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-10-006",
+      "sourcePage": "p.394",
+      "sourcePhysicalPage": 1042,
+      "claim": "스타일 분석은 성과평가 5단계인 성과특성 분석에 속하며 6단계 운용능력 평가와 다르다.",
+      "scriptTitle": "스타일 분석은 5단계에 속한다",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "스타일 분석도 6단계에서 같이 하는 거야?"
+        },
+        {
+          "speaker": "선생님",
+          "text": "아니야. 스타일 분석은 5단계 성과특성 분석에 속해. 6단계 정성평가는 운용자의 운용능력을 평가하는 단계라 구분해야 해."
+        },
+        {
+          "speaker": "학생",
+          "text": "스타일 분석은 5단계, 운용자의 운용능력 평가는 6단계로 나뉘는구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student recap; tails checked at 390px",
+      "characterConsistency": "pass: canonical orange-hood student and beige-blazer teacher",
+      "narrativeProgression": "pass: sequential action/result and learner restatement; see webtoon_narrative_audit.json",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-10/scroll/07-10-006.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "f79b5c9fe75daabd79046657c20e6e424144214d3033d2c1ae642c97acbb644a"
+      },
+      "disposition": "corrected and re-reviewed",
+      "publicationArtifacts": {
+        "pngSha256": "f79b5c9fe75daabd79046657c20e6e424144214d3033d2c1ae642c97acbb644a",
+        "jpgSha256": "d9f6742f8d2ff4631592ced3a91c2f18ca72c152267235359e3e086be1147e87",
+        "mobile390Sha256": "5a132012f35eedad0b874f2db8c7207c7ed5aa79bc2e5d8c2171b1c9702e3ab2",
+        "mobile390Width": 390
+      }
+    },
+    {
+      "cut": "07-10-007",
+      "sourcePage": "p.394",
+      "sourcePhysicalPage": 1042,
+      "claim": "5단계는 성과요인·포트폴리오 및 스타일 분석, 6단계는 운용자의 운용능력 평가, 7단계는 성과발표 및 보고다.",
+      "scriptTitle": "5단계 분석과 6단계 평가를 구분한다",
+      "exactVisibleDialogue": [
+        {
+          "speaker": "학생",
+          "text": "5·6·7단계를 한 번에 정리해줘."
+        },
+        {
+          "speaker": "선생님",
+          "text": "5단계는 성과특성 분석으로 성과요인과 포트폴리오·스타일을 보고, 6단계는 운용능력을 정성평가해. 7단계는 성과를 발표하고 보고하는 순서야."
+        },
+        {
+          "speaker": "학생",
+          "text": "5단계는 특성 분석, 6단계는 운용능력 평가, 7단계는 성과 발표와 보고구나."
+        }
+      ],
+      "speakerTailOrder": "student question → teacher explanation → student recap; tails checked at 390px",
+      "characterConsistency": "pass: canonical orange-hood student and beige-blazer teacher",
+      "narrativeProgression": "pass: sequential action/result and learner restatement; see webtoon_narrative_audit.json",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "image": {
+        "path": "chapters/07-10/scroll/07-10-007.png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "15e8f62453e1d9fc7d2b938b580d0b6ab8a6f007742a699f975b2e82409cc16a"
+      },
+      "disposition": "corrected and re-reviewed",
+      "publicationArtifacts": {
+        "pngSha256": "15e8f62453e1d9fc7d2b938b580d0b6ab8a6f007742a699f975b2e82409cc16a",
+        "jpgSha256": "a90ba993767ac48452b38d1175476aa4e27d09d3ca513ea307c076a52888b092",
+        "mobile390Sha256": "020e101b747c3ce275001945462556c77175c35d5f7597436673b7a4bc4706ef",
+        "mobile390Width": 390
+      }
+    }
+  ],
+  "publicationStatus": {
+    "state": "passed",
+    "exportedJpgCount": 7,
+    "manifestRows": 7,
+    "completedAt": "2026-11-27"
+  },
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed"
+}

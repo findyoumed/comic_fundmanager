@@ -7,10 +7,72 @@
   "source_accuracy": "passed",
   "naver_export_check": "passed",
   "notes": [
-    "?? ?? pp.424?426(PDF ?? pp.1325?1327)? ??????? ?? ??? ?? ????.",
-    "?? ? 08-10-006?? DI 0?100(50 ???), BSI?CSI 0?200(100 ???), CI? ????? ??? ????.",
-    "?? 6? ?? ??? ??? 375px ??? ????? ????.",
-    "???? ?? ?? ??? chapters/14/014.png? ????.",
-    "???? 08-10 JPG 6?? ?? 690px, ??? 5MB ??, ??? 50MB ??? ????."
-  ]
+    "2026-11-27: Current 390px previews visually inspected; current PNG hashes bound to this review.",
+    "2026-11-27: Official Naver Challenge specs rechecked: 690px width; JPG/GIF; <=5MB each and <=50MB per episode."
+  ],
+  "status": "reviewed; frozen artwork aligned to scripts/storyboards; 390px and exported JPGs passed",
+  "noNewArtAudit": {
+    "reviewedAt": "2026-11-27",
+    "artworkChanged": false,
+    "pngSha256": {
+      "08-10-001": "c78ff8dc3617990e9a2311aeeca6cf608d09db108fd30cb80f9d4b7f38f4d615",
+      "08-10-002": "1e5a4142656c0b4abc9539203b6c440dce825f4e730ce19c845dd9b128866a0f",
+      "08-10-003": "7f60bc506b001038172272e0f5d9358b16d05c209537877fdef1df6a733b40a6",
+      "08-10-004": "815dcb0486b303fd969f763ada846f1dd0a831d78686c9f8965cc600ba0ee399",
+      "08-10-005": "22b003410bdfb59ff3e5ecef773bf1455d9e1bd1e97682fb5f9385f22468d1aa",
+      "08-10-006": "ee228f9cbc32048779b37f2b8450b6cc5218e4ae6c90c14c3ff828bffd6991a3"
+    },
+    "mobile390": {
+      "08-10-001": {
+        "path": "chapters/08-10/review_390/08-10-001.jpg",
+        "sha256": "9f3fff9ab72fa2d3ae1e43b2ec016b0d18b5792312c4059dbf6133a3348eb427",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-10-002": {
+        "path": "chapters/08-10/review_390/08-10-002.jpg",
+        "sha256": "cc95e107f72b8f0e94bab809c6476bea41c0d0ae98f3a28f75dcdd31b45d1e1e",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-10-003": {
+        "path": "chapters/08-10/review_390/08-10-003.jpg",
+        "sha256": "aad2dfd3ff3f1377bae1f2709dd3e3956288b0b4d69ab5049c06ae1d549eb6f9",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-10-004": {
+        "path": "chapters/08-10/review_390/08-10-004.jpg",
+        "sha256": "0d8dc1e2546bf4649ad587a5f300710d1a07ac6d660faa10f8006722d1506a22",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-10-005": {
+        "path": "chapters/08-10/review_390/08-10-005.jpg",
+        "sha256": "28bd6bee6184ce26eb5c93266f6a165d049d6945adf2ce62849bc29e60716d40",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-10-006": {
+        "path": "chapters/08-10/review_390/08-10-006.jpg",
+        "sha256": "3baffb75c9b0a4404a95961b23b41cc0c685a638ef5eff7eb09a3373b73ef76d",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      }
+    },
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true
+  },
+  "publicationStatus": {
+    "state": "passed",
+    "jpgCount": 6,
+    "manifestRows": 6,
+    "completedAt": "2026-11-27"
+  }
 }

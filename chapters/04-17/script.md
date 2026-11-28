@@ -57,7 +57,7 @@
 ### 04-17-007.png — 저가주 효과와 수익률 역전
 
 남자 친구: 저PER·저PBR 효과도 이상현상에 들어가?
-누나: 교재에서는 상대적 저가주 효과 그룹으로 분류해.
+누나: 이 분류에서 상대적 저가주 효과 그룹에 해당해.
 여자 친구: 승자-패자 효과나 저베타 효과 등은 수익률 역전 그룹이고.
 
 화면: 세 그룹을 나눈다. ① 정보비효율: 수익예상 수정·추세, 무시된 기업, 소형주, 1월 효과 ② 상대적 저가주: 저PER·저PBR ③ 수익률 역전: 승자-패자, 저베타, 잔차수익률 역전, 고수익률 역전. 지난 3년 급등 종목의 향후 하락 가능성은 교재 예시로만 제시하고 매매 조언처럼 쓰지 않는다.
@@ -73,3 +73,7 @@
 ## 출처
 
 인쇄 pp.238–239 (PDF 물리 pp.1094–1095). Topic 17 표제, 포트폴리오 구성 유의사항·단계·하향식/상향식 및 이상현상 분류와 보충문제 해설을 대조했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

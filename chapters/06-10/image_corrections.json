@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-17",
+  "tool": "built-in image_gen",
+  "initialPrompts": "image_prompts.json",
+  "instructionsSummary": [
+    {
+      "cut": "003",
+      "reason": "원전에 없는 C5/P4를 교재 예제로 표시한 추가 내용을 삭제",
+      "original": "revisions/06-10-003-before-invented-example-fix.png",
+      "state": "corrected PNG inspected"
+    },
+    {
+      "cut": "004",
+      "reason": "원전에 없는 S102/C5 교재 예제와 불필요한 손익 그래프를 삭제",
+      "original": "revisions/06-10-004-before-invented-example-fix.png",
+      "state": "corrected PNG inspected"
+    },
+    {
+      "cut": "005",
+      "reason": "프리미엄 차감 후 손익 표시에 내재가치 그래프를 사용한 부분 삭제; 원전 표로 집중",
+      "original": "revisions/06-10-005-before-unrequested-graph-fix.png",
+      "state": "corrected PNG inspected"
+    },
+    {
+      "cut": "008",
+      "reason": "잘못된 프리미엄 차감 그래프와 다른 주제 삭제; IV0/TV1 계산에 집중",
+      "original": "revisions/06-10-008-before-unrequested-graph-fix.png",
+      "state": "corrected PNG inspected"
+    },
+    {
+      "cut": "009",
+      "reason": "손익분기점 아래 구간을0으로 그린 그래프 삭제; 정확한 식·계산 카드로 교체",
+      "original": "revisions/06-10-009-before-profit-graph-fix.png",
+      "state": "corrected PNG inspected"
+    },
+    {
+      "cut": "006",
+      "reason": "요청 외 유럽형/미국형 가격 동일 주장 등 추가 내용을 삭제해야 함",
+      "state": "correction pending; built-in imagegen quota reset2026-11-17T15:23:56+09:00"
+    }
+  ],
+  "actualJpgReview": "not yet performed"
+}

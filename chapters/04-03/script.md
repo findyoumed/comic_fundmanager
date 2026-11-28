@@ -1,4 +1,4 @@
-﻿# 04-03 자산배분의 개념
+# 04-03 자산배분의 개념
 
 ## 학습 목표
 
@@ -37,3 +37,7 @@
 ## 원전 출처
 
 인쇄 pp.208–209 (PDF 물리 pp.1053–1055). p.208의 자산배분 개념과 광의·협의 구분, p.209의 전략적·전술적 자산배분 관련 표와 보충문제를 대조했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

@@ -1,0 +1,56 @@
+{
+  "id": "06-12",
+  "title": "옵션합성전략-(2) 변동성전략",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 12 옵션합성전략-(2) 변동성전략",
+  "sourcePage": "인쇄 pp.343–345 / 현재 p1195 PDF 물리 pp.991–993; 다음 Topic13 물리994/인쇄346",
+  "sourceDetails": "# 06-12 변동성전략 원전 사전 검토\n\n2026-11-17 캡처0991~0993의 인쇄343~345 전체와0994의 Topic13 인쇄346 시작을 시각 확인했다. 현재 p1195 PDF 물리991~994의 캡처 대응은 sources/chapter06-topic12-map.json에 기록했다. 본문은 물리991~993/인쇄343~345다.\n\n원전 순서:343 변동성 매수 네 구조와 그림 →344 스트래들/스트랭글 정의, 버터플라이·콘도르의 구성, 반대 포지션, 스트래들 매도 수익구간 →345 매수 구조 구별 보충문제. 선택지나 시험 메모는 만화에 그대로 복제하지 않는다.\n\n## 정확성 보완\n\n- 344의 스트랭글 매수 영문괄호 Long Straddle은 문맥상 오기다. Long Strangle로 쓴다. 스트래들은 동일 기초자산·만기·행사가 콜/풋, 스트랭글은 같은 기초자산·만기에서 낮은 행사가 풋과 높은 행사가 콜이다.\n- 변동성 매수는 ‘실현 가격이 조금 움직이면 언제나 이익’이 아니다. 만기손익에는 지급 프리미엄이 차감되고, 만기 전 평가에는 내재변동성·시간 경과·가격 등의 영향이 함께 있다. 높은 내재변동성에 비싸게 매수한 경우를 무시한 수익 보장으로 쓰지 않는다.\n- 스트랭글의 상대적으로 낮은 구축 비용은 교재의 다른 조건을 맞춘 외가격 구조 비교다. 모든 시점의 기대수익률이나 실제 거래 비용 순위를 고정하지 않는다.\n- 스트래들/스트랭글 매도는 수입 프리미엄이 최대이익을 제한하지만 콜 쪽의 상승 손실은 이론상 무제한이다. 비음수 기초자산의 풋 쪽 하락 손실은 유한하다. 양 방향 모두 무한 손실이라는 그림을 그리지 않는다.\n- 숏 버터플라이와 숏 콘도르는 매도 다리를 포함한 포지션이지만 변동성 확대를 기대하는 구조다. ‘매도’라는 단어만으로 변동성 매도라고 분류하지 않는다. 교재의 2019년 시험범위 메모는 과거 판본의 안내이므로 현재 시험범위로 주장하지 않는다.\n- 순손익 그림은 세로축을 만기 순손익(프리미엄 차감 후)으로 표시한다. 프리미엄 정보 없는 그림에는 정량적 손익분기점이나 이익 높이를 만들지 않는다.\n\nOCC/OIC 공식 보완 (2026-11-17 확인):\n\n- https://www.optionseducation.org/strategies/all-strategies/long-strangle-long-combination\n- https://www.optionseducation.org/referencelibrary/faq/strategies\n- https://prd-web.optionseducation.org/strategies/all-strategies/long-straddle\n\n이 자료들은 만기·행사가 조건과 프리미엄, 시간 감소, 내재변동성 영향을 구별하는 데 사용했다. 교재 사실과 보완 설명을 구분한다.\n\n## 숫자 검산\n\n인쇄344 별도 예제는 동일 행사가100의 콜·풋을 각각6·4포인트에 매도한다. 총 프리미엄10. 만기 순손익은10−max(S_T−100,0)−max(100−S_T,0)=10−|S_T−100|이다. 손익분기는90과110, 이익은90<S_T<110, 경계에서는0이다. 이 예제의100/6/4를 다른 구조의 예시90행사가나80/100스트랭글과 혼용하지 않는다.\n\n본 문서는 제작 준비다. 그림·실제JPG·모바일 검토는 미완료이며 회차를 완료로 표시하지 않는다.\n",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "변동성 전략의 구성과 프리미엄을 구분하고 스트래들 매도의 만기 손익구간을 계산한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 11,
+  "scrollAssets": [
+    "scroll/06-12-001.png",
+    "scroll/06-12-002.png",
+    "scroll/06-12-003.png",
+    "scroll/06-12-004.png",
+    "scroll/06-12-005.png",
+    "scroll/06-12-006.png",
+    "scroll/06-12-007.png",
+    "scroll/06-12-008.png",
+    "scroll/06-12-009.png",
+    "scroll/06-12-010.png",
+    "scroll/06-12-011.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-12",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "actualJpgReviewedAt": "2026-11-19",
+  "actualJpgReviewedViewportWidthPx": 390,
+  "actualJpgCount": 11,
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 11,
+    "completedAt": "2026-11-19",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-19",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-19"
+  },
+  "sourcePrintedPages": "343–345",
+  "sourcePhysicalPages": "991–993"
+}

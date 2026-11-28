@@ -1,0 +1,205 @@
+[
+  {
+    "cut": "07-10-001",
+    "title": "· 6단계 정성평가는 무엇을 볼까?",
+    "sourcePage": "p.394",
+    "sourcePhysicalPage": 1042,
+    "claim": "성과평가 6단계는 운용자의 운용능력을 질적으로 평가한다.",
+    "dialogue": [
+      [
+        "학생",
+        "성과평가의 6단계에서는 무엇을 평가해?"
+      ],
+      [
+        "선생님",
+        "운용자의 운용능력을 정성적으로 평가해. 앞으로도 성과를 이어갈 수 있을 만큼 운용자의 능력이 양호한지 살펴보는 단계야."
+      ],
+      [
+        "학생",
+        "그러니까 한 번의 결과만 보는 게 아니라 운용자의 능력과 성과의 지속 가능성을 살피는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "orange hoodie male student",
+      "teacher": "beige blazer sister teacher"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered speech balloons",
+    "scene": "두 패널. 1패널: 학생이 계단을 오르다 6단계 표지를 보고 멈춰 묻는다. 2패널: 선생님이 운용능력 평가를 설명하고, 학생이 핵심을 자기 말로 요약한다. 단계 표지는 배경 소품으로만 둔다.",
+    "generationPrompt": "Exact approved dialogue: 학생: “성과평가의 6단계에서는 무엇을 평가해?” / 선생님: “운용자의 운용능력을 정성적으로 평가해. 앞으로도 성과를 이어갈 수 있을 만큼 운용자의 능력이 양호한지 살펴보는 단계야.” / 학생: “그러니까 한 번의 결과만 보는 게 아니라 운용자의 능력과 성과의 지속 가능성을 살피는 거구나.”. Show the specified sequential panels and visible action/result. Use canonical student/teacher roles, integrated legible Korean speech balloons, correct tails, and no unsupported figures or claims.",
+    "visualReview": "390px checked; exact question then answer, speaker roles and tails align."
+  },
+  {
+    "cut": "07-10-002",
+    "title": "· 미래에도 이어질 성과인지 판단한다",
+    "sourcePage": "p.394",
+    "sourcePhysicalPage": 1042,
+    "claim": "정성평가는 운용자의 운용능력이 실제로 양호한지, 향후에도 성과가 이어질지 판단한다.",
+    "dialogue": [
+      [
+        "학생",
+        "운용능력은 왜 따로 평가해?"
+      ],
+      [
+        "선생님",
+        "앞으로 성과가 이어질지 판단하려는 거야. 그러려면 운용자의 운용능력이 실제로 양호한지도 살펴봐야 해."
+      ],
+      [
+        "학생",
+        "현재 성과가 좋다는 것만으로 끝내지 않고, 앞으로도 이어갈 능력이 있는지 확인하는 거네."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "orange hoodie male student",
+      "teacher": "beige blazer sister teacher"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered speech balloons",
+    "scene": "두 패널. 1패널: 학생이 짧은 과거 기록만 들고 긴 길 앞에서 묻는다. 2패널: 선생님이 길의 이어짐과 운용능력 확인을 설명하고 학생이 요약한다. 수익률이나 보장 표시는 그리지 않는다.",
+    "generationPrompt": "Exact approved dialogue: 학생: “운용능력은 왜 따로 평가해?” / 선생님: “앞으로 성과가 이어질지 판단하려는 거야. 그러려면 운용자의 운용능력이 실제로 양호한지도 살펴봐야 해.” / 학생: “현재 성과가 좋다는 것만으로 끝내지 않고, 앞으로도 이어갈 능력이 있는지 확인하는 거네.”. Show the specified sequential panels and visible action/result. Use canonical student/teacher roles, integrated legible Korean speech balloons, correct tails, and no unsupported figures or claims.",
+    "visualReview": "390px checked; clear uninterrupted path metaphor, exact dialogue, student asks and teacher explains."
+  },
+  {
+    "cut": "07-10-003",
+    "title": "· 운용 환경도 정성평가의 단서다",
+    "sourcePage": "p.394",
+    "sourcePhysicalPage": 1042,
+    "claim": "조직·인력, 운용철학, 운용지원시스템 등이 양호하면 장기 성과를 달성한 것으로 본다.",
+    "dialogue": [
+      [
+        "학생",
+        "운용자 혼자 잘하면 충분해?"
+      ],
+      [
+        "선생님",
+        "아니. 조직과 인력뿐 아니라 운용철학과 운용지원시스템도 살펴봐. 이런 여건이 양호하면 장기적으로 좋은 성과를 달성한 것으로 본대."
+      ],
+      [
+        "학생",
+        "그럼 개인의 능력만이 아니라 운용을 뒷받침하는 조직과 환경도 함께 평가하는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "orange hoodie male student",
+      "teacher": "beige blazer sister teacher"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered speech balloons",
+    "scene": "세 패널. 1패널: 학생이 운용자 한 명만 가리키며 묻는다. 2패널: 선생님이 조직·인력·운용철학·운용지원시스템을 보여 주며 설명한다. 3패널: 학생이 개인 외의 운용 여건도 본다고 요약하고, 선생님이 고개를 끄덕인다.",
+    "generationPrompt": "Exact approved dialogue: 학생: “운용자 혼자 잘하면 충분해?” / 선생님: “아니. 조직과 인력뿐 아니라 운용철학과 운용지원시스템도 살펴봐. 이런 여건이 양호하면 장기적으로 좋은 성과를 달성한 것으로 본대.” / 학생: “그럼 개인의 능력만이 아니라 운용을 뒷받침하는 조직과 환경도 함께 평가하는 거구나.”. Show the specified sequential panels and visible action/result. Use canonical student/teacher roles, integrated legible Korean speech balloons, correct tails, and no unsupported figures or claims.",
+    "visualReview": "390px checked; source terms only and no guaranteed-return implication."
+  },
+  {
+    "cut": "07-10-004",
+    "title": "· 짧은 성과와 긴 성과는 다르게 읽는다",
+    "sourcePage": "p.394",
+    "sourcePhysicalPage": 1042,
+    "claim": "단기성과는 일시적이고 우연적일 수 있지만, 장기성과는 운용자의 질적 특성에 의해 나타날 확률이 크다고 본다.",
+    "dialogue": [
+      [
+        "학생",
+        "짧은 기간 성과가 좋으면 운용 실력이 확실한 거야?"
+      ],
+      [
+        "선생님",
+        "그렇게 단정할 수는 없어. 단기성과는 일시적이거나 우연일 수 있어. 장기성과는 운용자의 질적 특성을 보여줄 가능성이 더 크다고 봐."
+      ],
+      [
+        "학생",
+        "단기 성과는 우연일 수도 있고, 장기 성과가 운용자의 질을 반영할 가능성이 더 크다는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "orange hoodie male student",
+      "teacher": "beige blazer sister teacher"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered speech balloons",
+    "scene": "Three sequential panels: student holds a short performance snapshot, teacher weaves a long pattern representing qualitative characteristics without a rising chart, and student restates the distinction.",
+    "generationPrompt": "Exact approved dialogue: 학생: “짧은 기간 성과가 좋으면 운용 실력이 확실한 거야?” / 선생님: “그렇게 단정할 수는 없어. 단기성과는 일시적이거나 우연일 수 있어. 장기성과는 운용자의 질적 특성을 보여줄 가능성이 더 크다고 봐.” / 학생: “단기 성과는 우연일 수도 있고, 장기 성과가 운용자의 질을 반영할 가능성이 더 크다는 거구나.”. Show the specified sequential panels and visible action/result. Use canonical student/teacher roles, integrated legible Korean speech balloons, correct tails, and no unsupported figures or claims.",
+    "visualReview": "390px checked; short-term coincidence and long-term qualitative characteristics, without certainty/guarantee."
+  },
+  {
+    "cut": "07-10-005",
+    "title": "· 장기성과가 능력을 보장하는 것은 아니다",
+    "sourcePage": "p.394",
+    "sourcePhysicalPage": 1042,
+    "claim": "Long-term performance is more likely to reflect qualitative characteristics, not a guarantee.",
+    "dialogue": [
+      [
+        "학생",
+        "장기성과가 좋으면 운용능력이 반드시 좋다는 뜻이야?"
+      ],
+      [
+        "선생님",
+        "반드시라고 단정하진 않아. 운용자의 질적 특성이 장기성과에 반영될 가능성이 더 크다는 뜻이야."
+      ],
+      [
+        "학생",
+        "확률이 더 크다는 뜻이지, 장기 성과가 능력을 보장한다는 뜻은 아니구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "orange hoodie male student",
+      "teacher": "beige blazer sister teacher"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered speech balloons",
+    "scene": "두 패널. 1패널: 학생이 긴 기록을 보여 주며 반드시 능력이 좋다는 뜻인지 묻는다. 2패널: 선생님이 확률과 보장을 구분하고, 학생이 “보장은 아니구나”라고 요약한다. 동전·확률 수치 등 원전에 없는 비유는 넣지 않는다.",
+    "generationPrompt": "Exact approved dialogue: 학생: “장기성과가 좋으면 운용능력이 반드시 좋다는 뜻이야?” / 선생님: “반드시라고 단정하진 않아. 운용자의 질적 특성이 장기성과에 반영될 가능성이 더 크다는 뜻이야.” / 학생: “확률이 더 크다는 뜻이지, 장기 성과가 능력을 보장한다는 뜻은 아니구나.”. Show the specified sequential panels and visible action/result. Use canonical student/teacher roles, integrated legible Korean speech balloons, correct tails, and no unsupported figures or claims.",
+    "visualReview": "390px checked; exact script wording, student-first question, teacher answer, tails and margins verified."
+  },
+  {
+    "cut": "07-10-006",
+    "title": "· 스타일 분석은 5단계에 속한다",
+    "sourcePage": "p.394",
+    "sourcePhysicalPage": 1042,
+    "claim": "스타일 분석은 성과평가 5단계인 성과특성 분석에 속하며 6단계 운용능력 평가와 다르다.",
+    "dialogue": [
+      [
+        "학생",
+        "스타일 분석도 6단계에서 같이 하는 거야?"
+      ],
+      [
+        "선생님",
+        "아니야. 스타일 분석은 5단계 성과특성 분석에 속해. 6단계 정성평가는 운용자의 운용능력을 평가하는 단계라 구분해야 해."
+      ],
+      [
+        "학생",
+        "스타일 분석은 5단계, 운용자의 운용능력 평가는 6단계로 나뉘는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "orange hoodie male student",
+      "teacher": "beige blazer sister teacher"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered speech balloons",
+    "scene": "두 패널. 1패널: 학생이 6단계 표지 앞에서 스타일 분석을 함께 하는지 묻는다. 2패널: 선생님이 5단계와 6단계의 서로 다른 장면을 가리키고, 학생이 구분을 요약한다. 글자 표지는 대사보다 작게 둔다.",
+    "generationPrompt": "Exact approved dialogue: 학생: “스타일 분석도 6단계에서 같이 하는 거야?” / 선생님: “아니야. 스타일 분석은 5단계 성과특성 분석에 속해. 6단계 정성평가는 운용자의 운용능력을 평가하는 단계라 구분해야 해.” / 학생: “스타일 분석은 5단계, 운용자의 운용능력 평가는 6단계로 나뉘는구나.”. Show the specified sequential panels and visible action/result. Use canonical student/teacher roles, integrated legible Korean speech balloons, correct tails, and no unsupported figures or claims.",
+    "visualReview": "390px checked; step 5 style-analysis and step 6 manager-evaluation distinction clear."
+  },
+  {
+    "cut": "07-10-007",
+    "title": "· 5단계 분석과 6단계 평가를 구분한다",
+    "sourcePage": "p.394",
+    "sourcePhysicalPage": 1042,
+    "claim": "5단계는 성과요인·포트폴리오 및 스타일 분석, 6단계는 운용자의 운용능력 평가, 7단계는 성과발표 및 보고다.",
+    "dialogue": [
+      [
+        "학생",
+        "5·6·7단계를 한 번에 정리해줘."
+      ],
+      [
+        "선생님",
+        "5단계는 성과특성 분석으로 성과요인과 포트폴리오·스타일을 보고, 6단계는 운용능력을 정성평가해. 7단계는 성과를 발표하고 보고하는 순서야."
+      ],
+      [
+        "학생",
+        "5단계는 특성 분석, 6단계는 운용능력 평가, 7단계는 성과 발표와 보고구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "orange hoodie male student",
+      "teacher": "beige blazer sister teacher"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in vertically ordered speech balloons",
+    "scene": "세 패널. 1패널: 학생이 세 단계의 순서를 묻는다. 2패널: 선생님이 5단계 분석과 6단계 정성평가를 구분해 설명한다. 3패널: 7단계 발표·보고로 장면이 이어지고 학생이 세 순서를 요약한다. 단계 번호는 소품으로만, 대사는 말풍선으로 둔다.",
+    "generationPrompt": "Exact approved dialogue: 학생: “5·6·7단계를 한 번에 정리해줘.” / 선생님: “5단계는 성과특성 분석으로 성과요인과 포트폴리오·스타일을 보고, 6단계는 운용능력을 정성평가해. 7단계는 성과를 발표하고 보고하는 순서야.” / 학생: “5단계는 특성 분석, 6단계는 운용능력 평가, 7단계는 성과 발표와 보고구나.”. Show the specified sequential panels and visible action/result. Use canonical student/teacher roles, integrated legible Korean speech balloons, correct tails, and no unsupported figures or claims.",
+    "visualReview": "390px checked; source table stages 5→6→7 and student/teacher roles verified."
+  }
+]

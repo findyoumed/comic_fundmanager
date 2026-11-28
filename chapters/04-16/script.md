@@ -65,3 +65,7 @@
 ## 출처
 
 인쇄 pp.236–237 (PDF 물리 pp.1091–1093; p.237 중복 스캔 포함). Topic 16 표제, 준액티브 운용 개요, 인핸스드 인덱스, 계량분석방법 및 보충문제 해설을 대조했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

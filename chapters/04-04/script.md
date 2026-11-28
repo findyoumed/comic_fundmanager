@@ -1,4 +1,4 @@
-﻿# 04-04 자산운용의 기본준비-(1) 자산집단의 요건
+# 04-04 자산운용의 기본준비-(1) 자산집단의 요건
 
 ## 학습 목표
 
@@ -40,3 +40,7 @@
 ## 원전 출처
 
 인쇄 pp.210–211 (PDF 물리 pp.1056–1057). p.210의 다섯 요건과 공식, p.211 보충문제의 샤프비율 예제를 확인했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

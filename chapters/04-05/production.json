@@ -3,8 +3,8 @@
   "title": "기대수익률을 추정하는 네 가지 길",
   "sourceChapter": "?3?? ?4? ??????/????",
   "sourceTopic": "Topic 05 자산운용의 기본준비-(2) 기대수익률의 추정",
-  "sourcePage": "?? pp.212?213 / p1192 PDF ?? pp.859?860",
-  "sourceDetails": "p1192 물리 p.859 인쇄 p.212에서 Topic 05와 핵심문제를 확인했다. 기대수익률 추정 방법은 추세분석법, 시나리오 분석법, 근본적 분석법, 시장공통예측치 사용법의 네 가지다. 추세분석법은 과거 장기간 수익률을 분석(회귀분석)해 미래수익률로 사용한다. 시나리오 분석법은 상황별 변수를 고려해 추정하나 시나리오 발생확률을 주관적으로 정하는 단점이 있다. 근본적 분석법은 무위험수익률에 자산별 위험프리미엄을 더하는 Building Block 방식이다. 시장공통예측치 사용법은 현재 가격에 반영된 수익률로 추정하며 채권은 수익률곡선, 주식은 배당할인모형·PER 역수를 사용한다. p.212 예제: 실질금리 1.5%, 물가상승률 2.5%, 채권 위험프리미엄 1.0%이면 채권 기대수익률 5.0%이며 근본적 분석법이다. p.213 보충문제의 순서는 추세분석법 다음 시나리오 분석법이다. 교재는 GARCH를 위험 추정법으로 구별한다.",
+  "sourcePage": "Printed pp.212-213 / p1195 PDF physical pp.859-860",
+  "sourceDetails": "p1192 물리 p.859 인쇄 p.212에서 Topic 05와 핵심문제를 확인했다. 기대수익률 추정 방법은 추세분석법, 시나리오 분석법, 근본적 분석법, 시장공통예측치 사용법의 네 가지다. 추세분석법은 과거 장기간 수익률을 분석(회귀분석)해 미래수익률로 사용한다. 시나리오 분석법은 상황별 변수를 고려해 추정하나 시나리오 발생확률을 주관적으로 정하는 단점이 있다. 근본적 분석법은 무위험수익률에 자산별 위험프리미엄을 더하는 Building Block 방식이다. 시장공통예측치 사용법은 현재 가격에 반영된 수익률로 추정하며 채권은 수익률곡선, 주식은 배당할인모형·PER 역수를 사용한다. p.212 예제: 실질금리 1.5%, 물가상승률 2.5%, 채권 위험프리미엄 1.0%이면 채권 기대수익률 5.0%이며 근본적 분석법이다. p.213 보충문제의 순서는 추세분석법 다음 시나리오 분석법이다. 교재는 GARCH를 위험 추정법으로 구별한다.\n\n2026-11-28 crosswalk: selected available PDF 책_투자자산운용사_p1195.pdf (SHA-256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd); printed pp.212-213 match physical pp.859-860. Pages 851-890 were rendered in four visual contact sheets and the printed footer/topic sequence checked. Corresponding scan PNG filenames are 0859-0860.png.\n\nChapter 4 crosswalk verified 2026-11-28: available PDF 책_투자자산운용사_p1195.pdf, SHA-256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd; printed pages 212-213 match physical pages 859-860. Physical pages 851-890 were rendered in four visual contact sheets and footer/topic order checked. Corresponding scan filenames are 0859-0860.png.",
   "goal": "기대수익률의 네 가지 추정법을 구별하고 교재의 채권 예제를 근본적 분석법으로 계산할 수 있다.",
   "conflict": "초보가 과거 수익률을 그대로 미래에 옮기거나 기대수익률과 위험 추정법을 혼동한다. 네 방법의 입력과 예제 계산으로 차이를 이해한다.",
   "explanation": "## 기대수익률 추정 4가지 방법\n\n1. 추세분석법: 과거 장기간 수익률 자료를 분석해 미래 수익률로 사용한다.\n2. 시나리오 분석법: 여러 상황과 변수를 고려한다. 시나리오 확률 설정이 주관적일 수 있다.\n3. 근본적 분석법: 무위험수익률 + 자산별 위험프리미엄(Building Block).\n4. 시장공통예측치 사용법: 현재 가격에 반영된 수익률을 이용한다. 채권은 수익률곡선, 주식은 배당할인모형 또는 PER 역수를 든다.\n\n교재 채권 예제: 1.5% + 2.5% + 1.0% = 5.0%, 근본적 분석법. 이 수치는 예제 가정이다. GARCH는 위험 추정 방식으로 구별한다.",
@@ -174,5 +174,9 @@
       ],
       "constraints": "교재 구분만 제시하고 새 공식을 추가하지 않는다."
     }
-  ]
+  ],
+  "sourcePdf": "../../책_투자자산운용사_p1195.pdf",
+  "sourcePrintedPages": "212–213",
+  "sourcePhysicalPages": "859–860",
+  "currentPdfMappingVerifiedAt": "2026-11-28"
 }

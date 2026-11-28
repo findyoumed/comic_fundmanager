@@ -1,143 +1,932 @@
 {
-  "goal": "D:/temp/책/투자만화책에서 기존 05-01~16 완료본과 05-17 잠정 그림 9컷을 보존하고 중복 생성하지 않는다. p1476 원전 제3과목 제5장 미완료 Topic 17~18을 마친 뒤 제6장 파생상품투자운용/투자전략과 제7장 투자운용결과분석을 원전 Topic 순서대로 완성한다. 먼저 제5장 인쇄 pp.301~302를 확보·시각 확인하며, 확보 전에는 미확인 내용을 지어내거나 두 회차를 완료 처리하지 않는다. 원전 확보 후 05-17에 필요한 부분만 보완하고 05-18, 제6장, 제7장을 차례로 제작한다. 각 회차의 원전 인쇄/물리 페이지 시각 대조, 대본·콘티·해설·승인 캐릭터 그림, 모바일/원전 검토, 공식 규격 JPG·manifest·독자 화면 갱신과 해당 장 scoped hook 통과까지 진행한다. 기존 hook·skill을 재사용하고 임시 자료는 OS 임시 경로에만 둔다.",
-  "status": "active",
-  "currentEpisode": "06-01",
-  "stage": "06-01-image-generation-running",
-  "expectedCuts": 8,
-  "liveExecCellId": "43",
-  "liveExecDescription": "Eight built-in imagegen calls for06-01; outputs copied immediately; preserveexistingart.",
-  "resumeInstruction": "Poll functions.wait cell43. Do not restart ontimeout. Inspectall8 PNGs andactual690px JPGs; correctonlydefects keepingoriginal. Export06-01, recordtruthfulpassedreview, finalize06-01 using generalizedfinalizer. Reader06 willbecreated thencheckbrowsermobile. Continue06-02through19 and07-01through11 in sourceorder. Remaining06preparation11–19 andall07 fullsource checks stillrequired.",
-  "sourceRenderDirectory": "C:/Users/new01/AppData/Local/Temp/codex-comic-ch05-source",
-  "characterReference": "chapters/14/014.png",
-  "sourcePdf": "../책_투자자산운용사_p1195.pdf",
-  "plan": "AUTO_PRODUCTION_PLAN.md",
-  "sourceCaveat": "08: 1129-1130 identical duplicate p270. YTM is discount rate. Discount example recalculated 9876.88/9406.55 differs from textbook whole-won approximations. Coupon example component-rounded sum 10555.01 versus exact-final-rounded 10555.02; explicitly distinguish.",
-  "visuallyReviewedCuts": [
-    "06-01-003"
+  "goal": "Complete the planned investment-comic project for Chapters 4-9 only. Reconcile source evidence, text, artwork, review records, exports, manifest, readers and scoped hooks; preserve archived originals for all corrected replacement cuts. Git remains user-managed.",
+  "status": "complete-chapter4to9-scope",
+  "currentEpisode": "Chapters 4-9 are complete: 86/86 Topics pass release evidence (100%).",
+  "currentCut": "All 742 active PNG cuts have matching current JPGs and unique manifest entries. Seven Chapter 6 source-wording replacement cuts are reviewed; originals are archived with hashes.",
+  "stage": "complete",
+  "nextEpisode": "No remaining in-scope production or packaging task is known. Git remains user-managed.",
+  "resumeInstruction": "Scope is complete for Chapters 4-9. Seven Chapter 6 replacement PNGs are active; their original masters and replacement artifacts remain archived with hashes. All 86 episodes pass release evidence. Do not alter unrelated chapters or commit Git changes.",
+  "projectRoot": "D:/temp/책/투자만화책",
+  "requestedSourcePdf": "p1476 PDF (not present in workspace)",
+  "availableSourcePdf": "책_투자자산운용사_p1195.pdf",
+  "sourceEditionStatus": "Requested p1476 PDF is absent. Available p1195 PDF was directly rendered and used for source verification. Chapter 4 printed pp.204-243 map to physical pp.851-890; Chapter 6 Topics 08-09 map printed pp.327-332 to physical pp.975-980. Chapter 4 and Chapter 6 mappings are backed by matching scan files; historical values are retained where noted.",
+  "characterReference": "assets/canonical_character_reference.png",
+  "sequence": [
+    "07-08",
+    "07-09",
+    "07-10",
+    "07-11"
   ],
-  "missingPageAudit": "Historical PDFs lacked301-302; user suppliedverifiedPNG301/302 andnew1195PDF. Sources/supplements andcurrent_pdf_manifest preserveupdatedmapping.",
-  "pendingCorrectionCells": {},
-  "pendingCorrectionCuts": [],
-  "savedCutCount": 2,
-  "pushHelperFix": "push_github.bat delegates to scripts/push_github.ps1. Real --check passed; mocked Success, NoChanges, AuthFailure and Diverged passed. No real commit or push executed.",
-  "sourceCorrection": "05-06 physical 1123-1124 are identical duplicate scans of printed 265, confirmed pixel-for-pixel. Metadata, script, source map, plan and reader corrected.",
-  "lastCompletedEpisode": "05-18",
-  "pdfEquivalenceAudit": "p1476 contains 1192 unique embedded image payload hashes; p1192 contains exactly those 1192 images in first-occurrence order. No additional scans in p1192.",
-  "appGoalStatus": "active",
-  "updatedAt": "2026-11-16",
-  "futureChapters": [
-    {
-      "chapter": "06",
-      "topics": 19,
-      "stage": "toc-visually-verified"
+  "chapter5Deferred": "Resolved 2026-11-28. Printed pp.301-302 are verified against p1195 physical pp.949-950 and direct scans 0949.png/0950.png. Existing frozen art exported/reviewed; no PNG changed.",
+  "lastCompletedEpisode": "09-09",
+  "partialJpgPreviewCount": 0,
+  "verifiedSourceProgress": {
+    "chapter06": "All 53 cuts in Topics 15-19 have current source/visual/narrative/speaker-tail/390px/hash review records. Seven corrected replacement images remove reader-facing source wording in 06-15-004/007, 06-16-011, 06-18-004/005/007, and 06-19-011; original PNGs and replacement artifacts are archived with SHA256. Chapter 6 Topics 15-19 are complete and the full-scope hook passes.",
+    "chapter07": "Chapter 7 has 11 complete episodes. Whole-chapter hook passes for all 11 episodes (133 cuts); the 07-07 through 07-11 release batch passes. Reader check reports 11 complete. Existing Chapter 7 artwork was not changed by the Chapter 6 replacement work.",
+    "chapter05": "All 18 Topics complete; Topics 17-18 use p1195 physical pp.949-951 plus direct scan evidence. 22 frozen cuts exported and reconciled to 690px/390px artifacts; Chapter 5 hook and reader check pass."
+  },
+  "lastPreviewReview": {
+    "date": "2026-11-17",
+    "cuts": [
+      "002",
+      "006",
+      "007",
+      "009"
+    ],
+    "finding": "Reopened actual 690px JPGs and reconfirmed queued errors; contact sheet saved at chapters/06-10/review_690/queued-corrections-contact.jpg."
+  },
+  "imageGenerationCapability": {
+    "builtInAvailable": true,
+    "status": "quota-limited-until-reset",
+    "resetAtUTC": "2026-11-23T04:38:26Z",
+    "fallbackConfiguredKey": false,
+    "userRouteChoice": "built-in image generation after quota reset"
+  },
+  "sourceAuditProgress": "Resolved: 06-16-011 exact arithmetic is c=13.63636..., standard rounding 13.64; the replacement keeps the 13.63 approximation label while removing reader-facing source wording. The replacement image and current script/production/prompt/review records match; Chapter 6 release hook passes.",
+  "currentReviewStatus": {
+    "scope": "integrated correction document only",
+    "status": "candidate inventory reconciled from actual markers; first candidate reviewed, image-level edit pending",
+    "sourceDocument": "????_?_????_????.txt",
+    "partAEntries": 40,
+    "partAUniqueMappedCuts": 33,
+    "partBPathMentions": 192,
+    "partBUniqueCuts": 177,
+    "partBUniqueEpisodeDirs": 63,
+    "unionUniqueCuts": 200,
+    "documentSummaryDiscrepancy": "Document says Part B 179 cuts / 66 folders; actual marked PNG paths yield 192 mentions / 177 unique cuts / 63 episode folders. Part A maps to 33 unique cuts; combined scope 200 unique cuts. All referenced PNGs currently exist.",
+    "reviewedCuts": 2,
+    "reviewedDisposition": "pending-image-correction",
+    "progressPercent": 1.0,
+    "officialJpgExport": "deferred-by-user",
+    "readerManifestHook": "deferred-by-user",
+    "nextAction": "04-11 candidate in document order; validate the source-page mapping directly.",
+    "lastDisposition": "04-10-002 corrected-and-reviewed; 04-01-005 pending image edit"
+  },
+  "lastSourceAudit": {
+    "date": "2026-11-27",
+    "episodes": [
+      "04-01",
+      "04-10",
+      "04-11",
+      "04-15",
+      "04-19"
+    ],
+    "result": "Found source-edition page mapping discrepancy. Folder scan indices 851/869/871/880/889 correspond to printed 204/222/224/233/242; legacy metadata includes p1476 physical mappings such as printed204 at1049. Restored original physical-page values because authoritative PDF/version crosswalk is unresolved.",
+    "verificationMethod": "Directly viewed scan files 0851,0869,0871,0880,0889,1049 and matched printed footers/topic titles."
+  },
+  "lastCapabilityCheck": {
+    "date": "2026-11-22",
+    "builtInImageGenToolPresent": true,
+    "quotaStatus": "usage_limit_reached",
+    "retryAfterUTC": "2026-11-23T04:38:26Z",
+    "configuredApiKeyPresent": false,
+    "userSelectedRoute": "native generator quota reset wait",
+    "fallbackUsed": false
+  },
+  "chapter1SourceProgress": "PART 01 contents at p1195 physical p.122 lists 13 Topics. Topic 01 body printed pp.4-6 / physical pp.123-125 directly checked; Topic 02 boundary starts printed p.7 / physical p.126. Remaining Topic body boundaries are not yet verified.",
+  "lastReconfiguredAt": "2026-11-22",
+  "lastReconfiguredReason": "User clarified the design order: exact dialogue and its typeset block come first, then balloon dimensions/shape fit the text; integrated lettering, balloons, tails, character action, and scene render together. All pending 06-16-011..06-19 prompts were aligned.",
+  "auditedCuts": 1,
+  "storyNarrativeGateVersion": 3,
+  "lastImageGenerationSuccess": {
+    "date": "2026-11-26",
+    "cuts": [
+      "07-09-003",
+      "07-09-004"
+    ],
+    "builtIn": true,
+    "latestFinalAsset": "chapters/07-09/scroll/07-09-004.png",
+    "speakerRoleOrder": "student asks; teacher explains",
+    "390pxReviewed": true,
+    "sourceClaimChecked": true
+  },
+  "chapter17Preparation": {
+    "status": "historical source/integrated-prompt preparation; 10 existing PNG masters are present and preserved; current full review evidence is pending",
+    "source": "책_투자자산운용사_p1195.pdf",
+    "sourcePages": [
+      1002,
+      1003
+    ],
+    "plannedCuts": 10,
+    "legacyPrepArchived": "chapters/06-17/revisions/not-for-reuse-legacy-external-source-prep-2026-11-22",
+    "externalSourceClaimsUsed": false,
+    "promptPolicy": "Dialogue-first single-pass; balloon geometry, exact Korean lettering, characters, and scene generated together; whole cut redone on lettering failure.",
+    "promptCuts": 10,
+    "artStarted": true,
+    "existingPngCount": 10
+  },
+  "integratedBalloonDialoguePolicy": {
+    "mode": "lock dialogue lettering block first; shape balloons around text; render together in one image pass",
+    "order": [
+      "lock each speaker?s exact dialogue",
+      "set exact line breaks, font size, line spacing, and text width as a lettering block",
+      "shape and size each balloon around its locked text block with generous inner margins",
+      "compose characters, action, props, and panel progression around the lettering and balloon layout",
+      "generate final lettering, balloons, tails, and scene together in one image pass",
+      "visually compare all lettering, speaker tails, and reading order to the approved script"
+    ],
+    "rejectAndRedo": "Never draw a blank or fixed balloon first and force text into it. If lettering is inaccurate, cramped, or poorly composed, adjust the text block and surrounding composition and regenerate the entire cut. Do not preserve scene art while separately adding balloons or lettering.",
+    "requiredAuditFields": [
+      "dialogueFirstLayout",
+      "balloonsIntegratedWithScene",
+      "balloonTextSpeakerTailVerified"
+    ],
+    "appliesFrom": "06-16-011 and every subsequent pending cut in scope 06-16..06-19"
+  },
+  "chapter18Preparation": {
+    "status": "Current prompt and artwork inventory reconciled: 8 active cuts; source, visual, mobile, export, and hook review pass. Earlier source-only cut-count note is historical.",
+    "source": "책_투자자산운용사_p1195.pdf",
+    "printedPages": [
+      356,
+      357
+    ],
+    "physicalPages": [
+      1004,
+      1005
+    ],
+    "nextTopicBoundary": "printed p.358 / physical p.1006",
+    "plannedCuts": 8,
+    "externalSourcesUsed": false,
+    "legacyArchive": "chapters/06-18/revisions/not-for-reuse-external-source-prep-2026-11-22",
+    "integratedPromptsPrepared": true,
+    "productionSpec": "chapters/06-18/production.json",
+    "existingPngCount": 8,
+    "reviewedAt": "2026-11-28"
+  },
+  "chapter19Preparation": {
+    "status": "Current prompt and artwork inventory reconciled: 14 active cuts; source, visual, mobile, export, and hook review pass. Earlier source-only cut-count note is historical.",
+    "source": "책_투자자산운용사_p1195.pdf",
+    "printedPages": [
+      358,
+      359,
+      360,
+      361,
+      362
+    ],
+    "physicalPages": [
+      1006,
+      1007,
+      1008,
+      1009,
+      1010
+    ],
+    "nextBoundary": "printed p.363 / physical p.1011: Chapter 6 supplementary problems",
+    "plannedCuts": 14,
+    "externalSourcesUsed": false,
+    "legacyArchive": "chapters/06-19/revisions/not-for-reuse-external-source-prep-2026-11-22",
+    "integratedPromptsPrepared": true,
+    "productionSpec": "chapters/06-19/production.json",
+    "existingPngCount": 14,
+    "reviewedAt": "2026-11-28"
+  },
+  "nextAction": "No known in-scope production work remains. Git is user-managed.",
+  "chapter07": "Chapter 7 has 11 complete episodes. Source, current review, JPG exports, manifest, reader, whole-chapter hook, and 07-07 through 07-11 release batch pass. No Chapter 7 artwork was changed by the Chapter 6 replacements.",
+  "compositionAuditNote": "Prior 58 PNG masters moved outside the repository to OS temp archive investment-comic-restart-2026-11-26. Do not restore or reuse. Require distinct webtoon composition and explicit speaker/tail audit per cut.",
+  "chapter7": "Chapter 7 Topics 01-11 reconciled and full scoped hook passes; 07-07..11 release batch passes for 70 cuts; no PNG was generated or modified in this reconciliation.",
+  "previousGoalIncident": {
+    "replacedCuts": [
+      "07-08-001",
+      "07-08-002",
+      "07-08-003",
+      "07-08-004",
+      "07-08-005",
+      "07-08-006",
+      "07-08-007",
+      "07-08-008",
+      "07-10-003"
+    ],
+    "status": "restored",
+    "backupRoot": "%TEMP%/investment-comic-restart-2026-11-26/chapters",
+    "verification": "SHA-256 matches for all nine restored PNG masters."
+  },
+  "candidateAudit": {
+    "scope": "PART A only; current script.md, production.json, image_prompts.json",
+    "uniqueCandidates": 39,
+    "documentEntries": 40,
+    "duplicate": "09-03 Line 29 occurs twice in Part A; count once.",
+    "reviewed": 39,
+    "progressPercent": 100,
+    "status": "39/39 unique candidates dispositioned. Target PART A checkboxes are all checked. Text audit log complete; 5 image handoffs pending later visual stage.",
+    "report": ".codex/part_a_text_recheck.md",
+    "dispositions": [
+      "수정",
+      "이미 수정됨",
+      "수정 불필요",
+      "보류(사유)"
+    ],
+    "jsonValidation": "13 existing candidate production/prompt JSON files parsed successfully; no JSON edits in this pass.",
+    "sourceEvidence": "OCR/candidate/proposal are clues only; open source PDF only for a real numerical or formula concern",
+    "formulas": "Preserve as production visual text such as labels",
+    "sourceMetadata": "Preserve sourcePage, sourceDetails, and internal source records",
+    "outOfScopeText": "Record matching storyboard/explanation/other text locations only; do not edit",
+    "imageHandoff": [
+      "04-11-003",
+      "04-11-004",
+      "04-12-003",
+      "04-12-004",
+      "04-18-005"
+    ],
+    "restorationReadOnlyCheck": "Pending read-only hash/restoration check for 07-08-001..008 and 07-10-003",
+    "priorImagePhase": "21/21 complete; preserve .codex/part_a_audit.md and existing artAlignment",
+    "export": "deferred",
+    "manifestReader": "deferred",
+    "mobile390": "deferred",
+    "pngEdits": "deferred",
+    "finalHook": "deferred",
+    "readOnlyRestorationCuts": [
+      "07-08-001",
+      "07-08-002",
+      "07-08-003",
+      "07-08-004",
+      "07-08-005",
+      "07-08-006",
+      "07-08-007",
+      "07-08-008",
+      "07-10-003"
+    ],
+    "scopeRules": [
+      "Only existing script.md, production.json, image_prompts.json.",
+      "Mark [x] for 수정/이미 수정됨/수정 불필요; [ ] for 보류.",
+      "Parse JSON after each edit.",
+      "Preserve sourcePage/sourceDetails/internal source records.",
+      "Do not modify PNG or out-of-scope text; record discrepancies.",
+      "Open PDF only for concrete numerical/formula concerns."
+    ],
+    "lastDisposition": "PART A text recheck complete; reader-facing example badges normalized; 9 restoration PNG hashes match backups.",
+    "readOnlyRestorationResult": "SHA-256 matches for all nine specified PNGs.",
+    "outOfScopeMatches": "Internal explanation/storyboard locations recorded in the text audit log; not edited."
+  },
+  "imageHandoffStage": {
+    "scope": "PART A image handoffs only",
+    "status": "4 PNGs corrected and reviewed; 04-12-003 already aligned and preserved.",
+    "report": ".codex/part_a_text_recheck.md",
+    "reviewed": [
+      "04-11-003",
+      "04-11-004",
+      "04-12-003",
+      "04-12-004",
+      "04-18-005"
+    ],
+    "edited": [
+      "04-11-003",
+      "04-11-004",
+      "04-12-004",
+      "04-18-005"
+    ],
+    "preserved": [
+      "04-12-003"
+    ],
+    "nativeResolution": "1024x1536 RGB verified",
+    "mobile390": "Reviewed; temporary previews only",
+    "backupRoot": "%TEMP%/part_a_image_handoff_20261127",
+    "export": "deferred",
+    "manifestReader": "deferred",
+    "finalHook": "deferred"
+  },
+  "targetedPublication": {
+    "scope": [
+      "04-11",
+      "04-12",
+      "04-18"
+    ],
+    "exportStatus": "completed",
+    "jpgCount": 22,
+    "manifest": "upload_ready/NAVER_EXPORT_MANIFEST.csv",
+    "manifestRows": 22,
+    "reader": "book_reader_04.html",
+    "readerAction": "Verified all 113 relative image references resolve; 7/7, 8/8, and 7/7 target episode PNG references are current. Reader directly loads PNGs; no HTML rewrite required.",
+    "exportedJpgReview": "690px and 390px review completed for changed cuts 04-11-003, 04-11-004, 04-12-004, 04-18-005",
+    "hook": "python .codex/hooks/book_hooks.py --scope 04-",
+    "hookExitCode": 1,
+    "hookErrors": 148,
+    "webtoonReady": false,
+    "hookBlockers": [
+      "Missing CHARACTER_SHEET.md",
+      "Missing SOURCE_TOC_MAP.md",
+      "Missing CHAPTER_04_PLAN.md",
+      "Chapter manifests not sequential; duplicate 04-01 variants",
+      "130 missing JPG errors for unrelated cuts",
+      "5 manifest-row errors for pre-existing exports outside target scope"
+    ],
+    "chapterComplete": false,
+    "unrelatedEpisodesExported": 0
+  },
+  "chapter04RepairStage": {
+    "scope": "Chapter 04 export/manifest/metadata repair; Git excluded",
+    "exportedEpisodes": [
+      "04-05",
+      "04-06",
+      "04-07",
+      "04-08",
+      "04-09",
+      "04-10",
+      "04-13",
+      "04-14",
+      "04-15",
+      "04-16",
+      "04-17",
+      "04-19"
+    ],
+    "newJpgs": 73,
+    "verifiedExportEpisodes": [
+      "04-05",
+      "04-06",
+      "04-07",
+      "04-08",
+      "04-09",
+      "04-10",
+      "04-11",
+      "04-12",
+      "04-13",
+      "04-14",
+      "04-15",
+      "04-16",
+      "04-17",
+      "04-18",
+      "04-19"
+    ],
+    "manifest": "upload_ready/NAVER_EXPORT_MANIFEST.csv",
+    "manifestRowsForVerifiedChapter04Episodes": 95,
+    "chapterJsonAssetsAligned": [
+      "04-01",
+      "04-02",
+      "04-03",
+      "04-04"
+    ],
+    "backups": "%TEMP%/chapter04-metadata-backup-20261127/",
+    "hook": {
+      "command": "python .codex/hooks/book_hooks.py --scope 04-",
+      "exitCode": 1,
+      "errors": 67,
+      "webtoonReady": false
     },
-    {
-      "chapter": "07",
-      "topics": 11,
-      "stage": "toc-visually-verified"
-    }
-  ],
-  "nextAction": "Preparechapter06scriptswhileimagequotaresets; retryonlysixmissingcutsafterreset.",
-  "scopeCheckPreparation": {
-    "06-": {
-      "plannedTopics": 19,
-      "episodes": 0,
-      "result": "expected missing manifests: production not started"
+    "unresolved": [
+      "Missing CHARACTER_SHEET.md",
+      "Missing SOURCE_TOC_MAP.md",
+      "Missing CHAPTER_04_PLAN.md",
+      "04-01..04-04 and corresponding b folders duplicate IDs/export destinations; canonical upload variant unresolved",
+      "Chapter 04 sequential manifest and completed-prefix checks remain blocked"
+    ],
+    "notChanged": [
+      "PNG masters",
+      "reader HTML",
+      "episode/chapter completion statuses",
+      "Git state"
+    ],
+    "report": ".codex/part_a_export_audit.md"
+  },
+  "chapter7FreshReview": {
+    "scope": [
+      "07-08",
+      "07-09",
+      "07-10",
+      "07-11"
+    ],
+    "goalDeclaredPngs": 57,
+    "actualExistingPngs": 58,
+    "perEpisodeCounts": {
+      "07-08": 18,
+      "07-09": 15,
+      "07-10": 7,
+      "07-11": 18
     },
-    "07-": {
-      "plannedTopics": 11,
-      "episodes": 0,
-      "result": "expected missing manifests: production not started"
+    "sourceScansInspected": [
+      "1037",
+      "1038",
+      "1039",
+      "1040",
+      "1041",
+      "1042",
+      "1043",
+      "1044"
+    ],
+    "sourcePdfPresent": false,
+    "canonicalCharacterSheetPresent": false,
+    "canonicalCharacterReferencePresent": false,
+    "mobile390PreviewsGeneratedAndViewed": 58,
+    "status": "Historical 2026-11-27 snapshot superseded by 2026-11-28 reconciliation: all 11 Chapter 7 topics and 133 cuts now pass the whole-chapter hook.",
+    "correctedCuts": [
+      "07-08-001",
+      "07-08-002",
+      "07-08-003",
+      "07-08-004",
+      "07-08-005",
+      "07-08-006",
+      "07-08-007",
+      "07-08-008",
+      "07-08-009",
+      "07-08-010",
+      "07-08-011",
+      "07-08-012",
+      "07-08-013",
+      "07-08-014",
+      "07-08-015",
+      "07-08-016",
+      "07-08-017",
+      "07-08-018"
+    ],
+    "openCut": [
+      "07-08-019: present in script and source gate but absent from planned count, prompt list, and PNG masters"
+    ],
+    "confirmedVisibleTextMismatches": [],
+    "auditReport": ".codex/chapter7_prepublication_review.md",
+    "exportReaderHook": "deferred until review gates pass",
+    "synchronizedTextCuts": [
+      "07-08-001",
+      "07-08-002",
+      "07-08-003",
+      "07-08-004",
+      "07-08-005",
+      "07-08-006",
+      "07-08-007",
+      "07-08-008",
+      "07-08-009",
+      "07-08-010",
+      "07-08-011",
+      "07-08-012",
+      "07-08-013",
+      "07-08-014",
+      "07-08-015",
+      "07-08-016",
+      "07-08-017",
+      "07-08-018",
+      "07-09-001",
+      "07-09-002",
+      "07-09-003",
+      "07-09-004",
+      "07-09-005",
+      "07-09-006",
+      "07-09-007",
+      "07-09-008",
+      "07-09-009",
+      "07-09-010",
+      "07-09-011",
+      "07-09-012",
+      "07-09-013",
+      "07-09-014",
+      "07-09-015",
+      "07-10-001",
+      "07-10-002",
+      "07-10-003",
+      "07-10-004",
+      "07-10-005",
+      "07-10-006",
+      "07-10-007"
+    ],
+    "latestAuditDate": "2026-11-27",
+    "latest390CheckedCuts": [
+      "07-08-001",
+      "07-08-002",
+      "07-08-003",
+      "07-08-004",
+      "07-08-005",
+      "07-08-006",
+      "07-08-007",
+      "07-08-008",
+      "07-08-009",
+      "07-08-010",
+      "07-08-011",
+      "07-08-012",
+      "07-08-013",
+      "07-08-014",
+      "07-08-015",
+      "07-08-016",
+      "07-08-017",
+      "07-08-018",
+      "07-09-001",
+      "07-09-002",
+      "07-09-003",
+      "07-09-004",
+      "07-09-005",
+      "07-09-006",
+      "07-09-007",
+      "07-09-008",
+      "07-09-009",
+      "07-09-010",
+      "07-09-011",
+      "07-09-012",
+      "07-09-013",
+      "07-09-014",
+      "07-09-015",
+      "07-10-001",
+      "07-10-002",
+      "07-10-003",
+      "07-10-004",
+      "07-10-005",
+      "07-10-006",
+      "07-10-007"
+    ],
+    "artStageHandoff": [
+      "07-08-001",
+      "07-08-002",
+      "07-08-003",
+      "07-08-004",
+      "07-08-005",
+      "07-08-006",
+      "07-08-007",
+      "07-08-008",
+      "07-08-009",
+      "07-08-010",
+      "07-08-011",
+      "07-08-012",
+      "07-08-013",
+      "07-08-014",
+      "07-08-015",
+      "07-08-016",
+      "07-08-017",
+      "07-08-018"
+    ],
+    "perEpisodeReviewedPngs": {
+      "07-08": "18/18",
+      "07-09": "15/15 source/text/tail/mobile/hash audited; storytelling gate open",
+      "07-10": "7/7 source/narrative/text/tail/mobile/hash audited"
+    },
+    "currentReviewedCuts": 40,
+    "narrativeGatePassedCuts": 25,
+    "narrativeGateOpenCuts": [
+      "07-09-001",
+      "07-09-002",
+      "07-09-003",
+      "07-09-004",
+      "07-09-005",
+      "07-09-006",
+      "07-09-007",
+      "07-09-008",
+      "07-09-009",
+      "07-09-010",
+      "07-09-011",
+      "07-09-012",
+      "07-09-013",
+      "07-09-014",
+      "07-09-015"
+    ],
+    "progressPercent": 69
+  },
+  "chapter7ReviewProgress": {
+    "inventory": "All 11 Chapter 7 episodes and 133 existing cuts are reconciled; whole-chapter hook passes. The 07-07..11 release batch passes for 70 cuts.",
+    "sourceAndMobile": "All 133 cuts have current source, script/text, 390px, and asset-hash records; 07-08..11 source reviews cite alternate p1195 PDF pages cross-matched to p1476 scan PNGs.",
+    "narrativeGate": "Chapter 7 whole-chapter narrative/source review passes; frozen-art reconciliation used for 07-07 and no PNG changed.",
+    "publication": "Chapter 7 full hook passes; 07-07..11 release batch passes for 70 cuts; Chapter 7 reader --check passes.",
+    "sourcePdf": "Requested p1476 PDF absent; available p1476 scan PNGs and alternate p1195 PDF pages were used and cross-matched for Topics 08-11.",
+    "status": "Chapter 7 complete under current whole-chapter hook and reader check."
+  },
+  "chapter7PrepublicationReview": {
+    "currentPngCount": 70,
+    "plannedCutCounts": {
+      "07-08": 19,
+      "07-09": 15,
+      "07-10": 7,
+      "07-11": 18
+    },
+    "mobile390PreviewsGeneratedAndViewed": 59,
+    "status": "07-07..11 batch reviewed and exported (70 cuts); full Chapter 7 hook and reader check pass.",
+    "correctedCuts": [
+      "07-08-019",
+      "07-09-002",
+      "07-09-007",
+      "07-09-009",
+      "07-09-010",
+      "07-09-012",
+      "07-09-014"
+    ],
+    "openCut": [],
+    "sourcePdfPresent": false,
+    "alternatePdfUsed": "D:\\temp\\책\\책_투자자산운용사_p1195.pdf",
+    "alternatePdfPhysicalPagesInspected": [
+      1037,
+      1038,
+      1039,
+      1040,
+      1041,
+      1042,
+      1043,
+      1044
+    ],
+    "alternatePdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "exportReaderHook": "passed: python .codex/hooks/book_hooks.py --scope 07-; reader --check passed",
+    "scope": [
+      "07-07",
+      "07-08",
+      "07-09",
+      "07-10",
+      "07-11"
+    ],
+    "perEpisodeReviewedPngs": {
+      "07-07": "11/11",
+      "07-08": "19/19",
+      "07-09": "15/15",
+      "07-10": "7/7",
+      "07-11": "18/18"
     }
   },
-  "sourcePreparation": {
-    "06-01": {
-      "printedPages": "310-311",
-      "physicalPages": "958-959",
-      "status": "source-and-script-reviewed;8 PNGgenerations running",
-      "document": "chapters/06-01/production.json",
-      "sourcePdf": "../책_투자자산운용사_p1195.pdf"
+  "activePublication": {
+    "scope": [
+      "07-07",
+      "07-08",
+      "07-09",
+      "07-10",
+      "07-11"
+    ],
+    "reviewedPngCount": 70,
+    "exportedJpgCount": 70,
+    "progressPercent": 100,
+    "compositionVarietyRequired": false,
+    "gitUserManaged": true,
+    "status": "passed",
+    "finalHook": "passed: --scope 07- and 07-07..07-11 release batch (70 cuts)",
+    "reader": "book_reader_07.html validated: 11 complete Topics; --check passed"
+  },
+  "currentReleaseScope": {
+    "episode": "07-11",
+    "plannedCuts": 18,
+    "reviewedCuts": 18,
+    "progressPercent": 100,
+    "status": "complete",
+    "sourcePrintedPages": "395-396",
+    "sourcePhysicalPages": "1043-1044",
+    "exportedJpgCount": 18,
+    "finalHook": "passed: --scope 07- --release-episodes 07-08,07-09,07-10,07-11"
+  },
+  "finishAudit": {
+    "date": "2026-11-28",
+    "newDrawingsGenerated": true,
+    "activeEpisodes": 86,
+    "currentlyCompleteEpisodes": 86,
+    "exportedCuts": 742,
+    "missingJpgCuts": 0,
+    "missingJpgEpisodes": [],
+    "missingJpgReason": null,
+    "readerChecks": {
+      "04": "19 complete; validated",
+      "05": "18 complete; validated",
+      "06": "19 complete; regenerated and --check passed",
+      "07": "11 complete; validated",
+      "08": "10 complete; validated",
+      "09": "9 complete; validated"
     },
-    "06-02": {
-      "printedPages": "312-313",
-      "physicalPages": "1188-1189",
-      "status": "source-verified;8-cut script/storyboard/explanation prepared;noart",
-      "document": "planning/06-02/production.json"
+    "scopedHooks": {
+      "04-": {
+        "passed": true,
+        "episodes": 19
+      },
+      "05-": {
+        "passed": true,
+        "episodes": 18,
+        "complete": 18,
+        "errors": 0,
+        "warnings": 0
+      },
+      "06-": {
+        "passed": true,
+        "episodes": 19,
+        "complete": 19,
+        "errors": 0,
+        "warnings": 0,
+        "replacementCuts": [
+          "06-15-004",
+          "06-15-007",
+          "06-16-011",
+          "06-18-004",
+          "06-18-005",
+          "06-18-007",
+          "06-19-011"
+        ]
+      },
+      "07-": {
+        "passed": true,
+        "episodes": 11,
+        "errors": 0,
+        "warnings": 0,
+        "cuts": 133
+      },
+      "07-07..07-11 release batch": {
+        "passed": true,
+        "reviewedCuts": 70,
+        "episodes": 5
+      },
+      "08-": {
+        "passed": true,
+        "episodes": 10,
+        "cuts": 39,
+        "preservedLegacyDraftWarnings": 10
+      },
+      "09-": {
+        "passed": true,
+        "episodes": 9
+      },
+      "07-08..07-11 release batch": {
+        "passed": true,
+        "reviewedCuts": 59,
+        "episodes": 4
+      }
     },
-    "06-03": {
-      "printedPages": "314-316",
-      "physicalPages": "1190-1193;1192/1193duplicate",
-      "status": "source-verified;10-cut script/storyboard/explanation prepared;noart",
-      "document": "planning/06-03/production.json"
-    },
-    "06-04": {
-      "printedPages": "317-318",
-      "physicalPages": "1194-1195",
-      "status": "source-verified;8-cut package;official accounting supplement;noart",
-      "document": "planning/06-04/production.json"
-    },
-    "06-05": {
-      "printedPages": "319-320",
-      "physicalPages": "1196-1200;1196through1199duplicate",
-      "status": "source-verified;10-cut package;approximation/cashflowchecked;noart",
-      "document": "planning/06-05/production.json"
-    },
-    "06-06": {
-      "printedPages": "321-324",
-      "sourcePdf": "../책_투자자산운용사_p1195.pdf",
-      "physicalPages": "969-972",
-      "status": "source-verified;12-cut package;payoff/hedgeratiounitschecked;noart",
-      "document": "planning/06-06/production.json"
-    },
-    "06-07": {
-      "printedPages": "325-326",
-      "sourcePdf": "../책_투자자산운용사_p1195.pdf",
-      "physicalPages": "973-974",
-      "status": "source-verified;9-cut package;noart",
-      "document": "planning/06-07/production.json"
-    },
-    "06-08": {
-      "printedPages": "327-329",
-      "sourcePdf": "../책_투자자산운용사_p1195.pdf",
-      "physicalPages": "975-977",
-      "status": "source-verified;10-cut package;noart",
-      "document": "planning/06-08/production.json"
-    },
-    "06-09": {
-      "printedPages": "330-332",
-      "sourcePdf": "../책_투자자산운용사_p1195.pdf",
-      "physicalPages": "978-980",
-      "status": "source-verified;9-cut package;noart",
-      "document": "planning/06-09/production.json"
-    },
-    "06-10": {
-      "printedPages": "333-336",
-      "sourcePdf": "../책_투자자산운용사_p1195.pdf",
-      "physicalPages": "981-984",
-      "status": "source-verified;10-cut package;noart",
-      "document": "planning/06-10/production.json"
+    "remainingWork": [],
+    "overallProjectFinished": true,
+    "packagingOfCurrentEligibleAssets": "complete",
+    "historicalExportsForPendingEpisodes": [],
+    "manifestRows": 742,
+    "uniqueManifestRows": 742,
+    "manifestDuplicateRows": 0,
+    "finalLiveVerification": {
+      "readers": {
+        "04": 19,
+        "05": 18,
+        "06": 19,
+        "07": 11,
+        "08": 10,
+        "09": 9
+      },
+      "scopedHooks": {
+        "04-": "pass",
+        "05-": "pass",
+        "06-": "pass, 19/19 complete, 0 errors",
+        "07-": "pass",
+        "08-": "pass; 10 preserved legacy page-draft notices",
+        "09-": "pass"
+      },
+      "activePngs": 742,
+      "matchingJpgs": 742,
+      "manifestRows": 742,
+      "uniqueManifestRows": 742,
+      "missingJpgs": 0,
+      "chapterJsonFilesValid": 277,
+      "replacementCuts": 7,
+      "originalPngsArchived": 7
     }
   },
-  "userProvidedSourceFolderAudit": {
-    "path": "D:/temp/책/책_투자자산운용사_p1476",
-    "files": 1192,
-    "adjacentVerified": {
-      "0947.png": "printed300",
-      "0948.png": "printed303"
-    },
-    "missingPagesStillUnverified": false,
-    "evidence": "SOURCE_VARIANT_NOTE.md",
-    "resolvedBy": "User manual0949=301,0950=302, projectsourcecopiesmanifest"
+  "wholeProjectAudit": {
+    "scope": "Chapters 4-9 only",
+    "plannedTopics": 86,
+    "releaseEvidencePassing": 86,
+    "releaseEvidencePercent": 100.0,
+    "activeEpisodes": 86,
+    "existingPngCuts": 742,
+    "completeStatusEpisodes": 86,
+    "exportedEpisodes": 86,
+    "exportedJpgCuts": 742,
+    "sourcePendingEpisodes": [],
+    "unverifiedCompleteEpisodes": [],
+    "chapters1to3": "out of scope; no new plans should be created",
+    "chapter4SourcePageCrosswalk": "resolved against available p1195 PDF: printed pp.204-243 = physical pp.851-890 (printed +647); prior values retained as historical and marked superseded.",
+    "overallProjectFinished": true,
+    "noNewDrawingsGenerated": false,
+    "auditFile": "PROJECT_COMPLETION_AUDIT.md",
+    "lastReconciledEpisodes": [
+      "04-01",
+      "04-02",
+      "04-03",
+      "04-04",
+      "04-05",
+      "04-06",
+      "04-07",
+      "04-08",
+      "04-09",
+      "04-10",
+      "04-11",
+      "04-12",
+      "04-13",
+      "04-14",
+      "04-15",
+      "04-16",
+      "04-17",
+      "04-18",
+      "04-19",
+      "05-01",
+      "05-02",
+      "05-03",
+      "05-04",
+      "05-05",
+      "05-06",
+      "05-07",
+      "05-08",
+      "05-09",
+      "05-10",
+      "05-11",
+      "05-12",
+      "05-13",
+      "05-14",
+      "05-15",
+      "05-16",
+      "05-17",
+      "05-18",
+      "06-01",
+      "06-02",
+      "06-03",
+      "06-04",
+      "06-05",
+      "06-06",
+      "06-07",
+      "06-08",
+      "06-09",
+      "06-10",
+      "06-11",
+      "06-12",
+      "06-13",
+      "06-14",
+      "06-15",
+      "06-16",
+      "06-17",
+      "06-18",
+      "06-19",
+      "07-01",
+      "07-02",
+      "07-03",
+      "07-04",
+      "07-05",
+      "07-06",
+      "07-07",
+      "07-08",
+      "07-09",
+      "07-10",
+      "07-11",
+      "08-01",
+      "08-02",
+      "08-03",
+      "08-04",
+      "08-05",
+      "08-06",
+      "08-07",
+      "08-08",
+      "08-09",
+      "08-10",
+      "09-01",
+      "09-02",
+      "09-03",
+      "09-04",
+      "09-05",
+      "09-06",
+      "09-07",
+      "09-08",
+      "09-09"
+    ],
+    "lastReconciliationEvidence": "All 86 scoped episodes pass current release evidence. Chapter 6 full-scope hook passes after seven source-wording replacement images; original PNGs are archived with hashes. All 742 current PNGs have matching JPGs and unique manifest entries; readers 04-09 validate. Release evidence 86/86 (100%).",
+    "fullChapterHookOpenEpisodes": [],
+    "releaseBatchVerifiedEpisodes": [
+      "07-07",
+      "07-08",
+      "07-09",
+      "07-10",
+      "07-11"
+    ],
+    "lastReconciliationDate": "2026-11-28",
+    "historicalExportsForPendingEpisodes": [],
+    "reviewPendingEpisodes": [],
+    "newReplacementImagesGenerated": 7,
+    "unrelatedArtworkChanged": false
   },
-  "sourceBlockerResolved": "2026-11-16 user supplied printed301 and302, preserved with hashes in sources/supplements/chapter05",
-  "visualReviewScope": "PNG only for06-01-003; otherPNGandallJPGreviews pending",
-  "missingCuts": [],
-  "imageQuotaResetAt": "2026-11-16T12:45:08+09:00",
-  "lastQuotaCheckAt": "2026-11-16T15:22:16+09:00",
-  "historicalSourcePdf": "../책_투자자산운용사_p1476.pdf",
-  "sourcePdfManifest": "sources/current_pdf_manifest.json",
-  "executionPlan": "EXECUTION_PLAN.md",
-  "chapter05Audit": "reviews/chapter05-completion-20261116.json",
-  "readerPreviewSession": null,
-  "readerPreviewStatus": "chapter5mobileverified; previewHTTPserver stopped; temporaryscreenshots moved toOS temp"
+  "sourceScanDirectory": "책_투자자산운용사_p1476",
+  "chapter6ReviewProgress": {
+    "existingCuts": {
+      "06-15": 9,
+      "06-16": 12,
+      "06-17": 10,
+      "06-18": 8,
+      "06-19": 14,
+      "total": 53
+    },
+    "fullScopeHook": {
+      "passed": true,
+      "errors": 0,
+      "warnings": 0,
+      "episodes": 19
+    },
+    "visibleSourceWordingCuts": [],
+    "resolution": "All 53 cuts in Topics 15-19 have current review records. Seven source-wording replacement images were source-checked, text/character/tail reviewed full-size and at 390px, exported and reconciled. Original PNGs are archived with hashes. Topics 15-19 are complete and the full-scope hook passes.",
+    "inventoryDiscrepancies": {},
+    "currentPerCutAudits": {
+      "auditedCuts": 53,
+      "current390pxPreviews": 53,
+      "sourceScanPagesInspected": "p1195 physical pp.997-1010 / printed pp.349-362",
+      "allPngJpgPreviewHashesBound": true,
+      "newDrawingsGenerated": true,
+      "newReplacementImages": 7,
+      "originalPngsArchived": 7,
+      "replacementArtReviewedAt": "2026-11-28"
+    },
+    "sourceMapping08_09": {
+      "06-08": {
+        "printedPages": "327-329",
+        "physicalPages": "975-977",
+        "verifiedAgainst": "p1195 direct render and matching scans",
+        "pdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd"
+      },
+      "06-09": {
+        "printedPages": "330-332",
+        "physicalPages": "978-980",
+        "verifiedAgainst": "p1195 direct render and matching scans",
+        "pdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd"
+      }
+    },
+    "resolvedSourceWordingCuts": [
+      "06-15-004",
+      "06-15-007",
+      "06-16-011",
+      "06-18-004",
+      "06-18-005",
+      "06-18-007",
+      "06-19-011"
+    ]
+  },
+  "newDrawingsGenerated": true,
+  "noNewDrawingsGenerated": false
 }

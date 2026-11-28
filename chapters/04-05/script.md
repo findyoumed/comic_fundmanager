@@ -1,4 +1,4 @@
-﻿# 04-05 자산운용의 기본준비-(2) 기대수익률의 추정
+# 04-05 자산운용의 기본준비-(2) 기대수익률의 추정
 
 ## 학습 목표
 
@@ -47,3 +47,7 @@
 ## 원전 출처
 
 인쇄 pp.212–213 (PDF 물리 pp.1058–1060). p.212의 네 가지 기대수익률 추정방법과 근본적 분석 계산 예제, p.213의 추정방법 구분 보충문제를 대조했다. PDF 물리 p.1059는 인쇄 p.212의 중복 스캔이며, p.1060은 p.213 보충문제다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

@@ -1,0 +1,284 @@
+{
+  "episode": "07-08",
+  "sourcePdf": "책_투자자산운용사_p1476.pdf",
+  "sourcePrintedPages": "389–390",
+  "sourcePhysicalPages": [
+    1037,
+    1038
+  ],
+  "status": "approved-source-map; artwork review pending",
+  "sourceReviewMethod": "Direct visual reading of source scan physical 1037 and 1038, printed 389 and 390. Every listed claim is mapped to a source passage before final illustration approval.",
+  "cuts": [
+    {
+      "cut": "07-08-001",
+      "printedPage": "인쇄 p.389 / 물리 1037",
+      "sourceClaim": "P는 포트폴리오 수익률, B는 기준지표 수익률, M은 시장지수 수익률이다. S=B−M은 스타일 효과, A=P−B는 종목선택 효과이며 P−M=S+A다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "아니야. 포트폴리오와 시장의 전체 차이는 P−M이야.",
+        "이 차이는 스타일 효과 S=B−M과 종목선택 효과 A=P−B를 더한 값이야."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-002",
+      "printedPage": "인쇄 p.389 / 물리 1037",
+      "sourceClaim": "성과분해식은 P=M+(B−M)+(P−B)=M+S+A다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "시장수익 M에서 시작해 기준지표와 시장의 차이 B−M을 더하고 이것을 스타일 효과 S라고 부른다.",
+        "포트폴리오와 기준지표의 차이 P−B를 A로 더하면 전체식 P=M+S+A가 된다."
+      ],
+      "learnerRestatement": true,
+      "sourcePage": "인쇄 p.389 / 물리 1037",
+      "learningPurpose": "식의 각 항이 어떤 비교 차이를 나타내는지 순서대로 풀어 말한다."
+    },
+    {
+      "cut": "07-08-003",
+      "printedPage": "인쇄 p.389 / 물리 1037",
+      "sourceClaim": "스타일 효과 S는 기준지표 수익률 B에서 시장지수 수익률 M을 뺀 B−M이다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "맞아. 기준지표 수익률 B에서 시장지수 수익률 M을 빼.",
+        "그래서 S=B−M이야. B가 M보다 낮으면 S는 음수도 될 수 있어.",
+        "학생이 차감 순서를 다시 말한다."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-004",
+      "printedPage": "인쇄 p.389 / 물리 1037",
+      "sourceClaim": "종목선택 효과 A는 포트폴리오 수익률 P에서 기준지표 수익률 B를 뺀 P−B다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "종목선택 효과 A는 포트폴리오 P와 기준지표 B의 차이다.",
+        "차감 순서는 P−B이며, B−P가 아니다."
+      ],
+      "learnerRestatement": true,
+      "sourcePage": "인쇄 p.389 / 물리 1037",
+      "learningPurpose": "A의 비교 대상과 빼는 방향을 설명한다."
+    },
+    {
+      "cut": "07-08-005",
+      "printedPage": "인쇄 p.389 / 물리 1037",
+      "sourceClaim": "B=M이면 S=B−M=0이다. 이는 기준지표의 시장 대비 차이가 없다는 뜻이다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "S=B−M이고 B=M이면 같은 두 수익률을 빼므로 S=0이다.",
+        "종목선택 효과는 A=P−B로 별도로 계산하므로 B=M만으로 A가 0이라고 할 수 없다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-08-006",
+      "printedPage": "인쇄 p.389 / 물리 1037",
+      "sourceClaim": "인덱스펀드는 시장지수를 따라가므로 기준지표 B가 시장지수 M과 같아 S=0이다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "인덱스펀드는 따라가는 시장지수를 기준지표로 삼는다.",
+        "따라서 B=M이고 S=B−M=0이다."
+      ],
+      "learnerRestatement": true,
+      "sourcePage": "인쇄 p.389 / 물리 1037",
+      "learningPurpose": "인덱스 운용의 기준지표와 스타일 효과를 연결한다."
+    },
+    {
+      "cut": "07-08-007",
+      "printedPage": "인쇄 p.389 / 물리 1037",
+      "sourceClaim": "인덱스펀드의 P는 B와 같으므로 A=P−B=0이다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "인덱스펀드의 포트폴리오 수익률 P는 기준지표 B와 같다.",
+        "기준지표보다 더한 종목선택 성과는 없다.",
+        "P와 B가 같으므로 A=P−B=0이라고 학습자가 정리한다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-08-008",
+      "printedPage": "인쇄 p.389 / 물리 1037",
+      "sourceClaim": "An active fund can have S=0 when its benchmark equals the market; this fact alone does not establish passive management.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "기준지표 B와 시장 M이 같으면 S=B−M=0이다.",
+        "스타일 효과가 0이라는 사실만으로 액티브 운용 여부를 판정할 수 없다.",
+        "학습자가 스타일 효과와 액티브/패시브 운용을 구별해 정리한다."
+      ],
+      "learnerRestatement": true,
+      "claimVerifiedAgainstPhysicalPage": 1037
+    },
+    {
+      "cut": "07-08-009",
+      "printedPage": "인쇄 p.389 / 물리 1037",
+      "sourceClaim": "포트폴리오의 시장 대비 초과수익은 P−M=S+A다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "가능해. 전체 초과수익 P−M은 스타일 효과 S와 종목선택 효과 A를 더한 값이야.",
+        "S가 충분히 크면, A가 음수여도 P−M은 양수일 수 있어."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-010",
+      "printedPage": "인쇄 p.389 / 물리 1037",
+      "sourceClaim": "P=M이면 P−M=0이므로 S+A=0이다. 각각의 효과가 반드시 0이라는 뜻은 아니다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "P와 M이 같으면 전체 차이가 없어.",
+        "S와 A는 서로 상쇄될 수 있어. 합이 같다고 두 효과가 각각 없는 건 아니야."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-011",
+      "printedPage": "인쇄 p.389 / 물리 1037",
+      "sourceClaim": "핵심문제 정답은 ②다. 인덱스펀드에서는 P=B여서 A=P−B=0이므로 A가 양수라는 진술이 틀리다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "지수를 따라가면 포트폴리오 P와 기준지표 B가 같아.",
+        "그러니 종목선택 효과는 남지 않아. 그 선택지는 틀렸어."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-012",
+      "printedPage": "인쇄 p.390 / 물리 1038",
+      "sourceClaim": "Jensen 알파 αp가 클수록 종목선택 능력이 크다고 본다. 하지만 시장예측능력을 따로 구분하지 못한다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "종목선택 능력이 크다고 볼 수 있어.",
+        "하지만 시장예측 능력까지 따로 가려내진 못해."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-013",
+      "printedPage": "인쇄 p.390 / 물리 1038",
+      "sourceClaim": "RP는 펀드수익률, Rf는 무위험수익률, RB는 기준지표수익률이다. RB−Rf는 기준지표의 무위험 초과수익이다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "RP는 펀드수익률, Rf는 무위험수익률, RB는 기준지표수익률이야.",
+        "RB−Rf는 기준지표의 무위험 초과수익이야."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-014",
+      "printedPage": "인쇄 p.390 / 물리 1038",
+      "sourceClaim": "Treynor–Mazuy 모형은 기준지표 초과수익의 제곱항을 사용해 시장예측능력을 설명한다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "제곱항은 기준지표 초과수익의 곡선 변화를 담아.",
+        "그래서 시장예측 능력은 설명하지만, 성과 기여도까지는 측정하지 못해."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-015",
+      "printedPage": "인쇄 p.390 / 물리 1038",
+      "sourceClaim": "Henriksson–Merton 모형은 Max(0,RB−Rf) 항을 사용해 시장예측능력을 옵션형으로 설명한다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "0과 x 중 큰 값을 골라.",
+        "x가 음수면 0, 양수면 x가 돼. 상승 구간만 옵션처럼 반영하는 항이야."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-016",
+      "printedPage": "인쇄 p.390 / 물리 1038",
+      "sourceClaim": "Treynor–Mazuy와 Henriksson–Merton은 시장예측능력의 존재를 설명하지만 그 기여도는 측정할 수 없다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "TM·HM 모형은 능력이 있는지를 설명할 수 있어.",
+        "하지만 그 능력이 성과에 보탠 기여도까지 측정하진 못해."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-017",
+      "printedPage": "인쇄 p.390 / 물리 1038",
+      "sourceClaim": "두 모형 모두 종목선택 능력이 있으면 αp>0, 시장예측능력이 있으면 γp>0으로 본다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "αp는 종목선택 능력을 뜻해.",
+        "γp는 시장예측 능력을 뜻해."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-018",
+      "printedPage": "인쇄 p.390 / 물리 1038",
+      "sourceClaim": "가상 포트폴리오 방식은 종목선택능력과 시장예측능력의 존재 및 그 기여도까지 구체적으로 측정할 수 있다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "가상 포트폴리오로 종목선택·시장예측 능력이 있는지 살펴볼 수 있어.",
+        "성과에 보탠 정도까지 따로 측정할 수 있어."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    },
+    {
+      "cut": "07-08-019",
+      "printedPage": "인쇄 p.390 / 물리 1038",
+      "sourceClaim": "보충문제의 식에서 γp(RB−Rf)^2 제곱항을 쓰는 모형은 Treynor–Mazuy다. 설명 중 HM이라고 한 진술이 틀려 정답은 ④다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "식에 기준지표 초과수익의 제곱항이 있는지 확인한다.",
+        "제곱항은 Treynor–Mazuy 모형의 특징이다.",
+        "따라서 이 식을 HM 모형이라고 부른 ④가 잘못됐다."
+      ],
+      "learnerRestatement": true,
+      "narrativeBeats": 2
+    }
+  ]
+}

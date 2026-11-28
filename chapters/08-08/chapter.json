@@ -1,20 +1,42 @@
-﻿{
-    "id":  "08-08",
-    "sourceChapter":  "제8장 거시경제",
-    "sourceTopic":  "Topic 08 주요경제변수",
-    "sourcePage":  "인쇄 pp.419–421 (PDF 물리 pp.1319–1321)",
-    "title":  "주요경제변수",
-    "episodeGoal":  "GDP·GDI·GNI 연결, 국민소득 3면 등가, 노동지표의 분모를 구분한다.",
-    "sourceStatus":  "source-reviewed-art-in-progress",
-    "format":  "naver-webtoon-vertical-scroll",
-    "status":  "scroll-draft-in-progress",
-    "script":  "script.md",
-    "storyboard":  "storyboard.md",
-    "explanation":  "explanation.md",
-    "scrollAssets":  [
-                         "scroll/08-08-001.png",
-                         "scroll/08-08-002.png",
-                         "scroll/08-08-003.png",
-                         "scroll/08-08-004.png"
-                     ]
+{
+  "id": "08-08",
+  "sourceChapter": "제8장 거시경제",
+  "sourceTopic": "Topic 08 주요경제변수",
+  "sourcePage": "인쇄 pp.419–421 (PDF 물리 pp.1319–1321)",
+  "title": "주요경제변수",
+  "episodeGoal": "GDP·GDI·GNI 연결, 국민소득 3면 등가, 노동지표의 분모를 구분한다.",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "status": "complete",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "scrollAssets": [
+    "scroll/08-08-001.png",
+    "scroll/08-08-002.png",
+    "scroll/08-08-003.png",
+    "scroll/08-08-004.png"
+  ],
+  "plannedCutCount": 4,
+  "sourcePrintedPages": "419?421",
+  "sourcePhysicalPages": "1319?1321",
+  "exportDirectory": "../../upload_ready/naver_challenge/08-08",
+  "reviewStatus": "4/4 current PNGs, source/script/storyboard, character, flow, 390px preview and Naver export gates passed; no artwork changed",
+  "artworkReviewStatus": {
+    "state": "passed",
+    "assetCount": 4,
+    "completedAt": "2026-11-27"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-27",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-27",
+    "source": "https://help.naver.com/service/5635/bookmark/18779"
+  }
 }

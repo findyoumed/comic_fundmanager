@@ -1,0 +1,29 @@
+{
+  "id": "07-01",
+  "title": "성과평가 7단계 개요",
+  "sourceChapter": "제3과목 제7장 투자운용결과분석",
+  "sourceTopic": "Topic 01 성과평가 7단계 개요",
+  "sourcePage": "인쇄 pp.370 / 현재 p1195 PDF 물리 pp.1018; 다음 Topic 경계1019/인쇄371",
+  "sourceDetails": "# 07-01 성과평가 개요 원전 사전 검토\n\n2026-11-17 캡처1016의 제3과목/제7장 표기,1017의11개Topic 목차,1018의 인쇄370 전체와1019의 다음 Topic02 인쇄371 시작을 직접 시각 확인했다. 현재 p1195 PDF 물리1016~1021의 캡처 대응은 sources/chapter07-topics01-02-map.json에 있다. PDF 물리1018의 인쇄370 하단도 렌더해 시각 대조했다.\n\n성과평가의 목적은 성과 크기만 나열하는 것이 아니라 효율성과 운용능력, 결과의 원인·특성을 살펴 운과 운용과정을 구별하는 데 있다. 한 기간 결과만으로 운용능력이 입증됐다고 쓰지 않는다.\n\n원전 일곱 단계는1회계처리,2수익률,3위험,4성과비교,5성과특성,6정성평가,7성과보고다. 도식에서 회계처리 뒤 수익률과 위험을 측정하고 비교·특성·정성평가로 분석해 보고로 연결한다. 단순히 모든 단계가 하나씩 완전히 종료된 뒤에만 다음 일을 시작한다는 경직된 절차로 그리지 않는다.\n\n교재의 분류는1~4 정량평가,5~7 정성평가다. 그러나5단계 성과요인분석에도 뒤 Topic의 수치 계산이 포함되므로 ‘정성평가에는 숫자가 없다’는 뜻으로 확대하지 않는다.4단계 벤치마크/동류그룹 비교는 교재 기준 정량평가다.7단계와11개Topic 번호를 혼동하지 않는다.\n\n시험 선택지와 출제중요도·시험문항수는 복제하지 않는다. 임의 수익률이나 운용자 순위는 만들지 않는다. 제작 준비이며 그림·실제JPG·모바일 검토는 미완료다.\n",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "성과평가의 일곱 단계와 데이터·비교·과정 분석의 역할을 설명한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "../../planning/07-01/image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 7,
+  "scrollAssets": [
+    "scroll/07-01-001.png",
+    "scroll/07-01-002.png",
+    "scroll/07-01-003.png",
+    "scroll/07-01-004.png",
+    "scroll/07-01-005.png",
+    "scroll/07-01-006.png",
+    "scroll/07-01-007.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/07-01",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv"
+}

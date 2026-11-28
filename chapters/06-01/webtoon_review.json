@@ -1,8 +1,12 @@
 {
-  "mobile_readability": "pending",
-  "scroll_flow": "pending",
-  "character_consistency": "pending",
-  "source_accuracy": "pending",
-  "naver_export_check": "pending",
-  "notes": "원전 시각 대조와 대본·콘티 확정. 그림 검토 전."
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "reviewedAt": "2026-11-17",
+  "notes": "기존 8컷 PNG와 실제 690px JPG 8개를 전부 직접 열어 검토했다. 현재 원전 캡처0958·0959의 인쇄310·311 본문과0960의 다음 Topic 경계를 대조했다. 네 분류기준, 장외 통화 계약, 선도/선물/옵션/스왑, 투기/헤지 목적 및 차익/스프레드 잔여위험, 대사 귀속과 승인 캐릭터를 확인했다. 기존 그림과 JPG는 재생성하지 않았다. 공식 가로690px·JPG/GIF·파일5MB/회차50MB 기준을 당일 다시 확인하고 실측 manifest를 등록했다.",
+  "sourceEvidence": "source_review.md",
+  "visualReview": {"pngCuts": 8, "jpgCuts": 8, "allActualJpgsOpened": true},
+  "naverOfficialGuide": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS"
 }

@@ -1,0 +1,52 @@
+{
+  "id": "06-08",
+  "title": "선물거래전략-(3) 스프레드거래",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 08 선물거래전략-(3) 스프레드거래",
+  "sourcePage": "인쇄 pp.327–329 / p1195 물리 pp.975–977",
+  "sourceDetails": "2026-11-17에 p1195 물리 pp.975–977의 Topic 08 전체를 시각 대조했다. 물리 p.978에서 인쇄 p.330 Topic 09 옵션기초가 시작한다. 이 회차의 수치와 개념은 인쇄 pp.327–329에서 확인한 내용만 사용한다. Verified 2026-11-28 by direct render of available p1195 PDF (SHA256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd), printed footer/topic boundaries, and matching project scan files: 0975.png sha256=e10a0587eff68fb99535579c9c1849430d491c1dd473b7c9c30b1dfbd29ecd1e, 0976.png sha256=4aeeed450299816539b29cb980ef296e83d2896bd1093a529c85371588a93cc2, 0977.png sha256=6ec7c2b071522214d6f0176d2fcd2540e4ddf2698944aa7305cde9d00b584e1d.",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "원월물 가격에서 근월물 가격을 뺀 스프레드 정의를 고정하고, 확대·축소 예상에 맞는 두 포지션과 손익을 교재 예제로 계산한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 10,
+  "scrollAssets": [
+    "scroll/06-08-001.png",
+    "scroll/06-08-002.png",
+    "scroll/06-08-003.png",
+    "scroll/06-08-004.png",
+    "scroll/06-08-005.png",
+    "scroll/06-08-006.png",
+    "scroll/06-08-007.png",
+    "scroll/06-08-008.png",
+    "scroll/06-08-009.png",
+    "scroll/06-08-010.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-08",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 10,
+    "completedAt": "2026-11-17",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-17",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-17"
+  },
+  "sourcePrintedPages": "327–329",
+  "sourcePhysicalPages": "975–977"
+}

@@ -1,0 +1,435 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "reviewedAt": "2026-11-28",
+  "notes": "Reviewed all 12 ordered source PNGs and actual 690x1035 JPGs at 390px mobile width; additionally opened 008 and 011 at full export size to inspect calculation text. Source is printed pp.351-353/current PDF physical pp.999-1001, next Topic17 boundary physical1002/printed354. Rechecked the two-state tree, call payoffs, delta 0.5 hedge, equal maturity values 300, present/maturity discount equation, c?227.27, risk-neutral q=0.625 vs actual probability, independent delta 0.6 example, and independent 100/120/80 example with exact rounding 13.64 vs textbook approximation 13.63. Verified 690px JPG and file/episode size limits; no added forecast probabilities or investment guarantees. Applied color correction to 001?006 at original scroll paths after preserving originals in revisions/style-correction-20261119; checked corrected 690x1035 JPGs at 390px mobile width. Formulas/payoffs checked: 001 tree values; 002 call payoffs 400/0; 003 ?=0.5; 004 both hedge-state values 300; 005 current/maturity distinction and discount equation; 006 c?227.27, not 200. Corrected set has warmer midtones and stronger legibility; no text, math, or diagram structure changed materially. Color correction was also applied directly to original scroll paths 007?012 after original backups; checked regenerated 690x1035 JPGs at 390px mobile width. Independently rechecked 007 q=0.625; 008 expected payoff 250 discounted to c?227.27; 009 distinguishes model weighting from real forecast probability; 010 separate example ?=0.6; 011 c=13.636? rounded 13.64 vs textbook approximation 13.63; 012 modeling assumptions and next-topic transition. All 12 corrected cuts retain legible text and source-consistent calculations. 2026-11-28: source-wording replacement artwork reviewed. Originals archived under revisions/source-wording-replacement-2026-11-28; replacements synced to scripts, storyboards, production metadata and image prompts; current 690px exports regenerated. 2026-11-28: corrected source-wording art was reviewed; original PNGs and replacement artifacts are preserved in revisions/source-wording-replacement-2026-11-28; scripts/storyboards/production/image prompts and 690px exports are synchronized.",
+  "currentReviewStatus": "passed",
+  "currentReviewReason": "Corrected replacement art was inspected against the canonical character reference, source claims, exact dialogue, speaker tails, and 390px previews. Original PNGs are archived with hashes; reader-facing source wording has been removed from all identified blocked art.",
+  "noNewArtAudit": {
+    "mode": "replacement-art-reconciliation",
+    "status": "passed",
+    "artworkChanged": true,
+    "reviewedAt": "2026-11-28",
+    "sourceReviewBasis": "Post-hoc review of current frozen PNGs against p1195 source PDF physical pages and matching project page scans. All ordered mobile 390px previews, JPG exports, visible lettering, dialogue attribution/tails, character identity, and storyboard progression were visually inspected. This is a current-state audit, not preproduction approval.",
+    "sourcePdf": "../../책_투자자산운용사_p1195.pdf",
+    "sourcePdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "sourceImagePath": "책_투자자산운용사_p1476/0997.png",
+    "sourceImageSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+    "sourceScanSha256ByPhysicalPage": {
+      "997": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+      "998": "2545d97bc5c4506a79c58ff42e8b9e6d475b92afa38e2109af923f73701b6678",
+      "999": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+      "1000": "bd3e5118b67108e700d406154493a728ca10cc9f65fa70ed9585ba0c6c4f7390",
+      "1001": "adf7d98c73ba69f08ed5b133c33671156f5913a6cfc39531e4284ba2de150851",
+      "1002": "95d134cbd670009b5e355b037cf90acbf680f5eb3725ee3dec85a441058b2f3a",
+      "1003": "78d28c00534beb58a99af13a94bd276f6d07654237c25ce21d95e694334deffa",
+      "1004": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+      "1005": "249ddee90d5472aa8af5cbda9803d13c73eba144353f963a7eacb43edcfc2845",
+      "1006": "d9a07f9231db039d5863910f79399b03a3cc08745c39106f1b4ea5063908fa7e",
+      "1007": "e8b283f970e2c88ed3d162ac50b1fa97779a1562250b4b27d444c7000a44f995",
+      "1008": "a6cc561f224ef0033d465b36bc4b44eb3ff4730f564848a9f0f22fa9a635ae1b",
+      "1009": "c76cdca766888cf7cbb385fc9dd6499bc8e535331cddf696d7b8a6ef3b993a52",
+      "1010": "9b63773a020df327ae44efba6a92851c7d37a4d87350098084123c0074146e78"
+    },
+    "printedPages": "351–353",
+    "physicalPages": "999–1001",
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "pngSha256": {
+      "06-16-001": "b3589f52c4b2fec0af24f8a44463f1f092c09288d614a12fd4ed29b20a3f928e",
+      "06-16-002": "1930ca5146d4119095717896883c1f4deb6332a8b84e140cb40dbdba78f3a9fc",
+      "06-16-003": "ece073039e33549479730fe6e431d274c9164159a470e3abb8c91baed54e43ed",
+      "06-16-004": "784febbbf8a6c59345a10410c92d898a2f5e17d8a454860611d79d0d0d550722",
+      "06-16-005": "d67e41066eb294535f53d07dc15f1945b36eb71839eef0a34583cc86823a692e",
+      "06-16-006": "5f49eab0b7e2925ded5d9706991587937916abc9443e7d054666ef01f0b49086",
+      "06-16-007": "f63ff15c9f41680f37b3ae35bc75c3bc52086c04f30b7d1d527cfaa76057b654",
+      "06-16-008": "55d8a6e01d7e3e780f5634240cebb2a0d846baee55ccc5d671a1d5a09f6cdac9",
+      "06-16-009": "35ba93f8e6a6d46ebd4f281cbcc321b4868c7708e95281f200e458c11cfad041",
+      "06-16-010": "5897e17db7216aac78b3ecff4979b9731108d84444674d5152c14c178480d50e",
+      "06-16-011": "7fa87c90c33bf1cea1adffa71cbe413d03030e4401b34ce03978522833c7e90a",
+      "06-16-012": "8fa8f268c4b7bd0cab4b49506ab7779b067f6dc8ef1c79b7a5fff918045ca3cf"
+    },
+    "mobile390": {
+      "06-16-001": {
+        "sha256": "657a8074b080bf5d500f91190a30a655df5847542d3b4b451f630cf7e029db6a",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-16-002": {
+        "sha256": "7086152de2749e1a6a510bd94f280120bd9c2b6ce8c58745abd3dbd284255a1c",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-16-003": {
+        "sha256": "d600c781706dbf8c199bd83008ac2cad8dc3743e430e3797ac419306e21575a0",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-16-004": {
+        "sha256": "bd9bd4924198946e33c5fe8af679d3ecb5c7f0dfd94abd8655a5681ec2a5eeda",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-16-005": {
+        "sha256": "d3153ef2391dd79b62ffc67abaf282c68b4dc48062873cabf706442c47a7bdeb",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-16-006": {
+        "sha256": "60735d005e7aea907de4b4ca7f7dbedc977e96debd19d545a087dc549cf6fcd4",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-16-007": {
+        "sha256": "eb5bc487b8130f71de759b49c106d678152544f2628f1646dfc39e6157e2c3a0",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-16-008": {
+        "sha256": "0e89f528674344a930bc4e3c0abe3d19aa7a10df993a62b60728b734324094bc",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-16-009": {
+        "sha256": "948ae9ea744e21476ca4d86e118c5a20d9cd0f745983ec790e0d01ca0d25be7b",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-16-010": {
+        "sha256": "33e6f562e1170e4ad6449498833c8a1f4a5cfeff29bd7a5dff375198e4886a55",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-16-011": {
+        "sha256": "ed86779dfbea2464b6eca74edf4b93246fe55fd0909da038d7dede36a556beb6",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-16-012": {
+        "sha256": "12a1a281cf286626dc37845d380e2adfdc6cdbfd3fc3403173d96f942cff2321",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      }
+    },
+    "perCut": {
+      "06-16-001": {
+        "sourcePage": "printed p.351 / p1195 PDF physical p.999",
+        "sourceClaims": [
+          "두 갈래로 보는 이항모형",
+          "교재 예제: S0=1000 / K=1000",
+          "1년 후: 상승1400 / 하락600",
+          "한 기간 무위험수익률10%·무배당"
+        ],
+        "narrativeProgression": "교재 주식1000이1년후1400또는600이되는두갈래만그린다.확률숫자는아직그리지않는다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "남자 친구: 미래가 두 상태라는 모형을 놓고 가격을 계산하는 거구나.",
+        "sourceScanSha256": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+        "pngSha256": "b3589f52c4b2fec0af24f8a44463f1f092c09288d614a12fd4ed29b20a3f928e",
+        "jpgSha256": "3eb001f2d85adc7995888936eb389e74c404c792396693781a25452682e33dc9",
+        "mobile390Sha256": "657a8074b080bf5d500f91190a30a655df5847542d3b4b451f630cf7e029db6a"
+      },
+      "06-16-002": {
+        "sourcePage": "printed p.351 / p1195 PDF physical p.999",
+        "sourceClaims": [
+          "콜의 만기 지급액",
+          "상승: max(1400−1000,0)=400",
+          "하락: max(600−1000,0)=0",
+          "만기 지급액·프리미엄 차감 전"
+        ],
+        "narrativeProgression": "같은주식두가지끝점에콜지급액400과0을붙인다.현재프리미엄칸은비워둔다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "누나: 먼저 만기 지급액을 구하자. 현재 프리미엄을 뺀 순손익과는 달라.",
+        "sourceScanSha256": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+        "pngSha256": "1930ca5146d4119095717896883c1f4deb6332a8b84e140cb40dbdba78f3a9fc",
+        "jpgSha256": "002e8b914877f7e191172b9a2db0819a29537073acf6205696e22b2fb978a27c",
+        "mobile390Sha256": "7086152de2749e1a6a510bd94f280120bd9c2b6ce8c58745abd3dbd284255a1c"
+      },
+      "06-16-003": {
+        "sourcePage": "printed p.351 / p1195 PDF physical p.999",
+        "sourceClaims": [
+          "헤지비율 구하기",
+          "Δ=(400−0)/(1400−600)=0.5",
+          "교재 헤지 구성: 콜1매도+주식Δ매수"
+        ],
+        "narrativeProgression": "주식변화800과콜지급액변화400을비교해Δ를구한다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "여자 친구: 주식 한 단위가 아니라0.5단위를 맞추는 거네.",
+        "sourceScanSha256": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+        "pngSha256": "ece073039e33549479730fe6e431d274c9164159a470e3abb8c91baed54e43ed",
+        "jpgSha256": "0eda9377f9dcfdf2910239c4077d0896267d33beb8c367bfed77fea4185d9139",
+        "mobile390Sha256": "d600c781706dbf8c199bd83008ac2cad8dc3743e430e3797ac419306e21575a0"
+      },
+      "06-16-004": {
+        "sourcePage": "printed p.351 / p1195 PDF physical p.999",
+        "sourceClaims": [
+          "두 상태의 합계를 같게",
+          "상승: 0.5×1400−400=300",
+          "하락: 0.5×600−0=300",
+          "한 기간 두 상태 모형의 헤지"
+        ],
+        "narrativeProgression": "헤지구성의만기자산가치를상승/하락두줄로계산한다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "누나: 이 두 상태에서는 콜을 판 의무와 주식가치를 합쳐 모두300이 돼.",
+        "sourceScanSha256": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+        "pngSha256": "784febbbf8a6c59345a10410c92d898a2f5e17d8a454860611d79d0d0d550722",
+        "jpgSha256": "6573da02ce8c876914e4897356709464ddc21ac7711c97acbb83f60808e6075a",
+        "mobile390Sha256": "bd9bd4924198946e33c5fe8af679d3ecb5c7f0dfd94abd8655a5681ec2a5eeda"
+      },
+      "06-16-005": {
+        "sourcePage": "printed p.351 / p1195 PDF physical p.999",
+        "sourceClaims": [
+          "현재 비용과 만기 금액",
+          "현재 헤지비용=0.5×1000−c=500−c",
+          "만기 헤지가치=300",
+          "500−c=300/1.1"
+        ],
+        "narrativeProgression": "현재500−c와만기300을달력양끝에놓고할인을명확히표시한다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "남자 친구: 현재의500−c와 미래300을 그대로 같다고 놓으면 안 되네.",
+        "sourceScanSha256": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+        "pngSha256": "d67e41066eb294535f53d07dc15f1945b36eb71839eef0a34583cc86823a692e",
+        "jpgSha256": "04e4397476cc51fa2b338f88e434361c331bd3610f00a1b5d3cea864180878da",
+        "mobile390Sha256": "d3153ef2391dd79b62ffc67abaf282c68b4dc48062873cabf706442c47a7bdeb"
+      },
+      "06-16-006": {
+        "sourcePage": "printed p.351 / p1195 PDF physical p.999",
+        "sourceClaims": [
+          "현재 콜 가격227.27",
+          "c=500−300/1.1≈227.27",
+          "할인을 생략해 얻은200을 현재가격으로 쓰지 않기",
+          "교재 중간 설명의 시점 구분"
+        ],
+        "narrativeProgression": "직전할인식에서c를분리한다.200에는현재가격아님표지를붙이고실제미래콜가격이라는설명은넣지않는다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "여자 친구: 할인하고 나면 현재 콜 가격은 약227.27이야.",
+        "sourceScanSha256": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+        "pngSha256": "5f49eab0b7e2925ded5d9706991587937916abc9443e7d054666ef01f0b49086",
+        "jpgSha256": "479e37b568f001e4961bc07c7e7ede9ec15f66abb610933e735f3e09d7468db9",
+        "mobile390Sha256": "60735d005e7aea907de4b4ca7f7dbedc977e96debd19d545a087dc549cf6fcd4"
+      },
+      "06-16-007": {
+        "sourcePage": "printed p.352 / p1195 PDF physical p.1000",
+        "sourceClaims": [
+          "위험중립 확률 구하기",
+          "1000=[1400q+600(1−q)]/1.1",
+          "q=0.625",
+          "만화 기호q: 위험중립 상승 가중치"
+        ],
+        "narrativeProgression": "다른풋가격p기호와헷갈리지않게q기호로주식현재가치식을쓴다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "누나: 같은 모형을 위험중립 가중치로도 계산할 수 있어.",
+        "sourceScanSha256": "bd3e5118b67108e700d406154493a728ca10cc9f65fa70ed9585ba0c6c4f7390",
+        "pngSha256": "f63ff15c9f41680f37b3ae35bc75c3bc52086c04f30b7d1d527cfaa76057b654",
+        "jpgSha256": "1b8a6292b79e0cab2d1c943b04e28ce60d2081a06f53884f5a7247407fa1681b",
+        "mobile390Sha256": "eb5bc487b8130f71de759b49c106d678152544f2628f1646dfc39e6157e2c3a0"
+      },
+      "06-16-008": {
+        "sourcePage": "printed p.352 / p1195 PDF physical p.1000",
+        "sourceClaims": [
+          "두 방법이 같은 값으로",
+          "위험중립 기대지급액=400×0.625=250",
+          "c=250/1.1≈227.27",
+          "같은 모형·같은 할인 기준"
+        ],
+        "narrativeProgression": "q로가중한만기콜지급액250을현재로할인한다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "여자 친구: 복제 포트폴리오와 위험중립 계산이 같은 가격을 주네.",
+        "sourceScanSha256": "bd3e5118b67108e700d406154493a728ca10cc9f65fa70ed9585ba0c6c4f7390",
+        "pngSha256": "55d8a6e01d7e3e780f5634240cebb2a0d846baee55ccc5d671a1d5a09f6cdac9",
+        "jpgSha256": "21624ab6c2bfaa0b5f3d9aca1f707bc6ea055c461e404040a988294f5dc55506",
+        "mobile390Sha256": "0e89f528674344a930bc4e3c0abe3d19aa7a10df993a62b60728b734324094bc"
+      },
+      "06-16-009": {
+        "sourcePage": "printed p.352 / p1195 PDF physical p.1000",
+        "sourceClaims": [
+          "실제 상승 확률과 구별",
+          "위험중립 확률은 모형의 가격 계산 가중치",
+          "실제 전망 확률·수익 보장과 구별"
+        ],
+        "narrativeProgression": "모형계산q카드와실제전망확률카드를분리한다.주가상승보장아이콘은그리지않는다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "남자 친구: q가0.625라고 실제로62.5% 확률로 오른다는 뜻은 아니구나.",
+        "sourceScanSha256": "bd3e5118b67108e700d406154493a728ca10cc9f65fa70ed9585ba0c6c4f7390",
+        "pngSha256": "35ba93f8e6a6d46ebd4f281cbcc321b4868c7708e95281f200e458c11cfad041",
+        "jpgSha256": "e328b37bad62d9215e83d26c28445274062d187c0a3a3b2bb33f1f2569488c57",
+        "mobile390Sha256": "948ae9ea744e21476ca4d86e118c5a20d9cd0f745983ec790e0d01ca0d25be7b"
+      },
+      "06-16-010": {
+        "sourcePage": "printed p.352 / p1195 PDF physical p.1000",
+        "sourceClaims": [
+          "별도 예제의 헤지비율",
+          "별도 교재 예제: S0=1000 / K=1000",
+          "만기1300 또는800 / 콜 지급액300 또는0",
+          "Δ=(300−0)/(1300−800)=0.6"
+        ],
+        "narrativeProgression": "앞예제와다른1300/800조건카드를새로펼친다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "누나: 이번 문제의 상승·하락 값을 다시 읽어야 해. 앞의 숫자를 섞지 말자.",
+        "sourceScanSha256": "bd3e5118b67108e700d406154493a728ca10cc9f65fa70ed9585ba0c6c4f7390",
+        "pngSha256": "5897e17db7216aac78b3ecff4979b9731108d84444674d5152c14c178480d50e",
+        "jpgSha256": "c67fbc6d6f36b5c3f23e3a9e180783a8d6b435d9357f7207212f50c9d0dce8ad",
+        "mobile390Sha256": "33e6f562e1170e4ad6449498833c8a1f4a5cfeff29bd7a5dff375198e4886a55"
+      },
+      "06-16-011": {
+        "sourcePage": "printed p.353 / p1195 PDF physical p.1001",
+        "sourceClaims": [
+          "다른 규모의 가격 예제",
+          "별도 교재 예제: S0=100 / K=100",
+          "만기120 또는80 / q=0.75 / r=10%",
+          "c=20×0.75/1.1=13.63636…",
+          "반올림13.64 / 교재 근사 표기13.63"
+        ],
+        "narrativeProgression": "현재 100, 만기 120 또는 80, K=100, q=0.75, r=10%인 별도 예제의 콜옵션 값을 다시 계산한다. c=20×0.75/1.1=13.63636…을 보이고, 13.64 표준 반올림과 13.63 근사 표기를 분리한다. Replacement art visually inspected at full size and 390px. Source claim, teaching/action/response sequence, and panel order were checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "dialogueChecked": "누나: 이번에는 다른 규모의 가격을 사용하는 별도 예제로 콜옵션 가격을 계산해 볼게요! / 누나: 13.63이라는 근사 표기와 정확한 계산값의 반올림을 구분하자.",
+        "sourceScanSha256": "adf7d98c73ba69f08ed5b133c33671156f5913a6cfc39531e4284ba2de150851",
+        "pngSha256": "7fa87c90c33bf1cea1adffa71cbe413d03030e4401b34ce03978522833c7e90a",
+        "jpgSha256": "108d9c160d795c8296a96f73e034856d0fc158c39d4f4af7fe937fe3b85ca2e6",
+        "mobile390Sha256": "ed86779dfbea2464b6eca74edf4b93246fe55fd0909da038d7dede36a556beb6"
+      },
+      "06-16-012": {
+        "sourcePage": "printed p.351 / p1195 PDF physical p.999",
+        "sourceClaims": [
+          "계산과 모형의 범위",
+          "현재가격·만기지급액·확률의 의미 구별",
+          "무차익·무배당·두 상태 등 모형 조건",
+          "다음: 블랙-숄즈모형"
+        ],
+        "narrativeProgression": "현재가격·만기지급액·위험중립가중치카드를정리하고다음연속모형으로이어간다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "누나: 시점과 조건을 맞춰야 해. 두 상태의 계산을 실제 시장의 모든 경로로 확대하지 말자.",
+        "sourceScanSha256": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+        "pngSha256": "8fa8f268c4b7bd0cab4b49506ab7779b067f6dc8ef1c79b7a5fff918045ca3cf",
+        "jpgSha256": "71011edefb9321fbf0aede024be12357e1612974368a51c10a2480d4d56458c2",
+        "mobile390Sha256": "12a1a281cf286626dc37845d380e2adfdc6cdbfd3fc3403173d96f942cff2321"
+      }
+    },
+    "releaseBlockers": [],
+    "replacementCuts": {
+      "06-16-011": {
+        "originalArchive": "chapters/06-16/revisions/source-wording-replacement-2026-11-28/06-16-011-original.png",
+        "replacementArtifact": "chapters/06-16/revisions/source-wording-replacement-2026-11-28/06-16-011-replacement.png",
+        "originalPngSha256": "9911e12300e0c54ffac1222d5f1ee8bb764147f6f78b0113bccbc6252f91f2f2",
+        "replacementPngSha256": "7fa87c90c33bf1cea1adffa71cbe413d03030e4401b34ce03978522833c7e90a",
+        "generatedBy": "built-in image_gen",
+        "sourceClaimPreserved": true,
+        "exactTextVerified": true,
+        "characterConsistency": true,
+        "speakerTailVerified": true,
+        "mobile390Inspected": true,
+        "reviewedAt": "2026-11-28"
+      }
+    }
+  },
+  "sourceReviewBasis2026-11-28": {
+    "pdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "scanPhysicalPages": [
+      999,
+      1000,
+      1001
+    ],
+    "scanSha256ByPhysicalPage": {
+      "997": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+      "998": "2545d97bc5c4506a79c58ff42e8b9e6d475b92afa38e2109af923f73701b6678",
+      "999": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+      "1000": "bd3e5118b67108e700d406154493a728ca10cc9f65fa70ed9585ba0c6c4f7390",
+      "1001": "adf7d98c73ba69f08ed5b133c33671156f5913a6cfc39531e4284ba2de150851",
+      "1002": "95d134cbd670009b5e355b037cf90acbf680f5eb3725ee3dec85a441058b2f3a",
+      "1003": "78d28c00534beb58a99af13a94bd276f6d07654237c25ce21d95e694334deffa",
+      "1004": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+      "1005": "249ddee90d5472aa8af5cbda9803d13c73eba144353f963a7eacb43edcfc2845",
+      "1006": "d9a07f9231db039d5863910f79399b03a3cc08745c39106f1b4ea5063908fa7e",
+      "1007": "e8b283f970e2c88ed3d162ac50b1fa97779a1562250b4b27d444c7000a44f995",
+      "1008": "a6cc561f224ef0033d465b36bc4b44eb3ff4730f564848a9f0f22fa9a635ae1b",
+      "1009": "c76cdca766888cf7cbb385fc9dd6499bc8e535331cddf696d7b8a6ef3b993a52",
+      "1010": "9b63773a020df327ae44efba6a92851c7d37a4d87350098084123c0074146e78"
+    }
+  }
+}

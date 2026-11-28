@@ -1,0 +1,446 @@
+{
+  "source": "p1476 printed pp.395-396 / physical 1043-1044",
+  "artworkApproved": false,
+  "cuts": [
+    {
+      "cut": "07-11-001",
+      "sourcePage": "printed p.395",
+      "sourcePhysicalPage": "1043",
+      "claim": "GIPS는 운용자에게 유리한 정보만 공개하려는 문제를 줄이기 위해 성과를 측정·발표하는 표준 지침을 제시한다.",
+      "plannedVisual": "Two contrasting theatre spotlights point to a consistent blank report stage; student upper, teacher lower.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1043
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1043.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1043.png"
+      ],
+      "sourceClaims": [
+        "GIPS는 운용자에게 유리한 정보만 공개하려는 문제를 줄이기 위해 성과를 측정·발표하는 표준 지침을 제시한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "4746df07d71914726bcc9334c509a9c8e1c07f14d0f66fafd7f6bdbf326333bd",
+      "jpgSha256": "8536dea68f3b37102d1d76845810e105865c4cd97125b8f1170c736c706b9bd3",
+      "mobile390Sha256": "53a2f58a251a18ca31e4e5433c5b43780d3b11c7f4f27698a56da45e755ee039",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-002",
+      "sourcePage": "printed p.395",
+      "sourcePhysicalPage": "1043",
+      "claim": "컴포지트는 유사한 투자정책과 운용절차를 가진 하나 이상의 포트폴리오 집합체다.",
+      "plannedVisual": "Overhead view of similar blank portfolio folders joining into one group; avoid labels.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1043
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1043.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1043.png"
+      ],
+      "sourceClaims": [
+        "컴포지트는 유사한 투자정책과 운용절차를 가진 하나 이상의 포트폴리오 집합체다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "6e36ff4cf7b1f068e61218fa96f3763afac78e2824e8e6f928ce6a3f21b782e6",
+      "jpgSha256": "2301da8261273ed72a81ee49d64cfa19b0db39ab7953dd70ccc1aa830000f263",
+      "mobile390Sha256": "a5a49170d45afa90797aeeb320cdcfe9d0ad696c2650c53ebceb5fa7c32b3c05",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-003",
+      "sourcePage": "printed pp.395–396",
+      "sourcePhysicalPage": "1043–1044",
+      "claim": "컴포지트 수익률은 포함된 모든 포트폴리오 수익률을 자산가중해 반영한다.",
+      "plannedVisual": "A balance beam where larger blank portfolio stacks carry more weight, no numerals.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1043,
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1043.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1043.png",
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "컴포지트 수익률은 포함된 모든 포트폴리오 수익률을 자산가중해 반영한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "1d30271f0fc4a864f0b58d68ac8c6442158ab2f18f693c45cb9bc103f00ac577",
+      "jpgSha256": "468362e79c15739e3243b9b6b1383793189488c6c4731ece42a1e049e9478a8f",
+      "mobile390Sha256": "e332260bcd3578cff6de9131dd11aac826afcc273c184a075f6b2a2c92b071e9",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-004",
+      "sourcePage": "printed p.395",
+      "sourcePhysicalPage": "1043",
+      "claim": "자산가중 방식에서는 규모가 작은 고수익 포트폴리오가 큰 저수익 포트폴리오보다 전체 컴포지트 수익률에 미치는 영향이 작을 수 있다.",
+      "plannedVisual": "A tiny bright portfolio tile beside a broad heavy tile on a weighted floor; no percentages.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1043
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1043.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1043.png"
+      ],
+      "sourceClaims": [
+        "자산가중 방식에서는 규모가 작은 고수익 포트폴리오가 큰 저수익 포트폴리오보다 전체 컴포지트 수익률에 미치는 영향이 작을 수 있다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "897911e463ef1e7a56be0e0f04ca881813071684670fd51ab94f8c34fcdf9130",
+      "jpgSha256": "8f08e561543053cc5c73409579ca7f6721e29f17bc0ddee08acfe57f3cfb4125",
+      "mobile390Sha256": "84f75bc94044fe74a39e96037ffea3cfb9f8a8d3221253184bcef87a43444157",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-005",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "GIPS 회계기준은 평가원칙에 부합하도록 포트폴리오를 공정가치로 가치평가할 것을 요구한다.",
+      "plannedVisual": "A neutral portfolio sculpture sits on a fair, level platform; avoid market-price labels or values.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "GIPS 회계기준은 평가원칙에 부합하도록 포트폴리오를 공정가치로 가치평가할 것을 요구한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "ac13a313bbeb8171e298bc3896ee92339164036ee1a1e46c55d902adf78cc0d3",
+      "jpgSha256": "d1bf688932d193bee4f94582f9124720ef1b916905150459b8a6637dc51586f7",
+      "mobile390Sha256": "c24a1212dab44504d1203bc13baebe056564269cf91a3abe3c9d07dea4595249",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-006",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "GIPS 회계기준은 거래일 기준 회계를 사용하도록 한다.",
+      "plannedVisual": "A close-up calendar page with one date highlighted but no numerals; receipt and trade handshake.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "GIPS 회계기준은 거래일 기준 회계를 사용하도록 한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "45d649d42a878ae026f8612196c8b3cbdffad11933c26a10ddfe52af0f8e72e9",
+      "jpgSha256": "c5bd8a819b99f1b5b386251230437cd4cb74070a6340cb43757953b76a25ab56",
+      "mobile390Sha256": "29a91bbfc46730ca901aeaf90ba0c330dc23c0890dd5c0ddc307c2ebfa90c231",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-007",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "확정이자부 증권과 이자수입을 얻는 모든 투자상품에 발생주의 회계를 사용한다.",
+      "plannedVisual": "A sealed coupon envelope beside an accrual ledger; no amounts or dates.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "확정이자부 증권과 이자수입을 얻는 모든 투자상품에 발생주의 회계를 사용한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "d2b343b2bf05e973b4e7ccd8fe76c8d68eef28616cd21edb8d9585806b3c8494",
+      "jpgSha256": "068c32749c8c4cc57a673f7aba99a110894d9fef23d8eaef1bb4b2a12ad3a36d",
+      "mobile390Sha256": "5287291ebb798b28cb604c0bec78b782eab448e35338481a829dc42c6f862898",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-008",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "GIPS 회계기준은 시간가중수익률을 사용해 계산하도록 한다.",
+      "plannedVisual": "A ribbon passes through successive neutral time frames; no formula or scale.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "GIPS 회계기준은 시간가중수익률을 사용해 계산하도록 한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "b419515066d74151524b30ac4915220752dc4a2e141e0ec8dff56895d6302e9e",
+      "jpgSha256": "7972071fd399493edf2c9335d1deb1cdb8ae1252b77eecf599bb14769ce547fe",
+      "mobile390Sha256": "d3dac66bfddcb4db31dea331d4d663ca389a6676291c86f2989d84d93baa1e8f",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-009",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "모든 수익률은 해당 기간 발생한 실제 매매비용을 공제한 후 계산하며 추정 매매비용을 사용하지 않는다.",
+      "plannedVisual": "Actual simple transaction receipt is applied to a return sheet; no numbers or invented fees.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "모든 수익률은 해당 기간 발생한 실제 매매비용을 공제한 후 계산하며 추정 매매비용을 사용하지 않는다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "19cdf7887cbcabad914b5aec6c1a49f4b53768fbadeb5bcca8f5fbdfd73ff583",
+      "jpgSha256": "e9712e1cf20315587dc13fe3bc9270a77436fbb43080d167cec934a1e21db2ae",
+      "mobile390Sha256": "32c8d0f9d26a39fafe2d9ac5ec5ac2af2b2b838a3d66a6ce8a6431288743c89f",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-010",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "실재하며 보수를 지급하고 운용 재량권이 있는 포트폴리오는 컴포지트에 포함되어야 한다.",
+      "plannedVisual": "Several actual blank portfolio folders move into a composite binder, no labels.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "실재하며 보수를 지급하고 운용 재량권이 있는 포트폴리오는 컴포지트에 포함되어야 한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "b990c012bf7fb95da9d980cd77765ad8ecb67b42359b7962770d8a11e47dbdf9",
+      "jpgSha256": "f29001d39671f9d6d50531757ea65829844f9794e0902b48d57a5f5cc75e3cd8",
+      "mobile390Sha256": "b43f401a4d5908cdcbb575c4d6eefb76dcfa61366fdd99c7820964192e5a85ca",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-011",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "운용 재량권이 없는 포트폴리오는 회사의 컴포지트에 포함하지 않는다.",
+      "plannedVisual": "A portfolio folder remains outside a closed composite binder, no text.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "운용 재량권이 없는 포트폴리오는 회사의 컴포지트에 포함하지 않는다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "31b3ab9a98b4400932824faabdf387a88779c294a91c4208c190eee5157d5006",
+      "jpgSha256": "398b8157a20ea297097ab3301ae33e7aff4e9968d1e88cf1aae56931f756e301",
+      "mobile390Sha256": "d29097602468b3bffc41870dc537fec42d7da1a8517facb929d535947ae68c8f",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-012",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "모의실험 또는 모형 포트폴리오의 성과를 실제 성과에 연결해서는 안 된다.",
+      "plannedVisual": "A simulated sketch folder and actual portfolio folder remain visibly separate, no symbols or text.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "모의실험 또는 모형 포트폴리오의 성과를 실제 성과에 연결해서는 안 된다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "bd411844e1d49835e2c70f28e73bca9b39748f1825697a1ae1500734f5a3c4ea",
+      "jpgSha256": "06ffa40ce18669f640a5d4d7b99dcc45f652cc73a137d5d86f3d01191c8686f4",
+      "mobile390Sha256": "269e0a519f2f29d24469fc7f1f93bc30616827ee558ff16f530760b26e912633",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-013",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "회사는 컴포지트의 개요와 벤치마크의 개요를 공시해야 한다.",
+      "plannedVisual": "Two neutral overview cards on a public display wall; no labels or fabricated metrics.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "회사는 컴포지트의 개요와 벤치마크의 개요를 공시해야 한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "d4a1dcc0cd667d0c6907e0ef7dd005f9b58c7094541e86606e3c39f967015a08",
+      "jpgSha256": "99dcf4e0c8c122da94a9896174108839d53bb046a9d37c8399dccdbad0d89528",
+      "mobile390Sha256": "ecf61ec7a10fddf72de9f2e61b7af32693e8520bc81675266db443f39ca2e1ec",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-014",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "회사는 성과를 나타내기 위해 사용한 통화를 공시해야 한다.",
+      "plannedVisual": "A blank report beside neutral currency coins without currency symbols; characters in separate composition.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "회사는 성과를 나타내기 위해 사용한 통화를 공시해야 한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "db1fec98928630e1c69c0559c0e0a9db02a084232a61ee7f803ba103ab5ad42b",
+      "jpgSha256": "aafb193c9a8da2572b5b8a16d7ac7bd5f38cd4c742e834194f50c19bfa710b04",
+      "mobile390Sha256": "b763f152085cf5bf15080c02961725b6566ce4b9aa19f4ff4a77bfd3b4658c27",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-015",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "회사는 어떤 내부 분산도 지표를 제시했는지 공시해야 한다.",
+      "plannedVisual": "A group of blank cards spaced at different distances around a center; no values.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "회사는 어떤 내부 분산도 지표를 제시했는지 공시해야 한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "7adca1681f044d44448addfc85b7aa4ef71ce4ea7a5b87efd9eb64599c7baafd",
+      "jpgSha256": "a15c9228f7455f3269c8789dec82792ac8c5ca43af403b6e707e582cde487a2a",
+      "mobile390Sha256": "6a6bb2aa463db0dfaf6321d6d705992d84d95350e6bdd4c7e158ac6b62f56636",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-016",
+      "sourcePage": "printed pp.395–396",
+      "sourcePhysicalPage": "1043–1044",
+      "claim": "회사는 컴포지트와 벤치마크 모두에 대해 3년 연환산 사후 표준편차를 제시해야 한다.",
+      "plannedVisual": "Three-year calendar pages flow into paired composite and benchmark report sheets; no numbers or charts.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1043,
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1043.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1043.png",
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "회사는 컴포지트와 벤치마크 모두에 대해 3년 연환산 사후 표준편차를 제시해야 한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "2a2c53a600c6dc27573e25dedea374e4b4fe0a47abeea0edbc0784d384b764cc",
+      "jpgSha256": "609cfe5945a37ee03ee94c3eca6a497a1f22c78b46f9a705943b129057870d16",
+      "mobile390Sha256": "86753340e42cd8266c2ff9e7284ac9144aca51b13a70c050a06d36cb7d9e287e",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-017",
+      "sourcePage": "printed pp.395–396",
+      "sourcePhysicalPage": "1043–1044",
+      "claim": "GIPS는 1년 미만 기간 수익률의 연환산을 금지한다.",
+      "plannedVisual": "A short calendar strip stays short beside a full-year sheet; do not show digits.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1043,
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1043.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1043.png",
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "GIPS는 1년 미만 기간 수익률의 연환산을 금지한다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "6f0f74784b39a095398d2ad9f9da23b85252ff9828d9924700fa18ea59c4c1c4",
+      "jpgSha256": "8e392956e77d218e395cbd6fc0ac0e6a8abdca1da65e1f813359cf7d2f718059",
+      "mobile390Sha256": "ea00e4f653d034d634c962fae0ae481c54008e950da850f0e3ffa0f63388c171",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    },
+    {
+      "cut": "07-11-018",
+      "sourcePage": "printed p.396",
+      "sourcePhysicalPage": "1044",
+      "claim": "검증은 독립적인 제3자가 수행하며 GIPS 준수 여부는 성과뿐 아니라 절차도 평가대상이다.",
+      "plannedVisual": "Independent neutral reviewers examine a firm process folder and composite binder; no extra reviewer faces/characters.",
+      "status": "passed",
+      "sourcePhysicalPages": [
+        1044
+      ],
+      "sourceScan": "책_투자자산운용사_p1476/1044.png",
+      "sourceScans": [
+        "책_투자자산운용사_p1476/1044.png"
+      ],
+      "sourceClaims": [
+        "검증은 독립적인 제3자가 수행하며 GIPS 준수 여부는 성과뿐 아니라 절차도 평가대상이다."
+      ],
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "9ff2508474c4449890fa88f1d42729f39939be4c1a19b97064ecba7e38fedaca",
+      "jpgSha256": "d32db2abae6758453c40812828a1d43c360af8ba09bfaebc27950ccfc60ea7a7",
+      "mobile390Sha256": "26997e41adf35d215a2e9e359e9b59bc1177d70f54f9724b0855dd8149bfd6d2",
+      "reviewMethod": "Direct source scan/PDF page, current PNG master, exact text/tails, and 390px review are cross-referenced in webtoon_review.json."
+    }
+  ],
+  "status": "passed",
+  "reviewedAt": "2026-11-27"
+}

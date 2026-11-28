@@ -1,0 +1,229 @@
+{
+  "id": "06-16",
+  "title": "옵션가격결정-(1) 이항모형",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 16 옵션가격결정-(1) 이항모형",
+  "sourcePage": "인쇄 pp.351–353 / 현재 p1195 PDF 물리 pp.999–1001; 다음 Topic17 물리1002/인쇄354",
+  "sourcePdf": "../../../책_투자자산운용사_p1195.pdf",
+  "sourceDetails": "# 06-16 이항모형 원전 사전 검토\n\n2026-11-17 캡처0999~1001의 인쇄351~353 전체와1002의 Topic17 인쇄354 시작을 시각 확인했다. 현재 p1195 PDF 물리999~1002 대응은 sources/chapter06-topic16-map.json에 기록한다.\n\n351의 기초 예제:무배당 주식 현재1000,1년 후1400 또는600,행사가1000,한 기간 무위험수익률10%. 콜 만기지급액은400 또는0. 헤지비율Δ=(400−0)/(1400−600)=0.5. Δ주식 매수−콜1매도의 만기가치는 두 상태 모두300이며 현재비용500−c=300/1.1이므로c=227.272727…이다.\n\n## 교재 중간 설명의 시점 혼용 보완\n\n351의500−c=300에서 얻은200을 현재 콜 가격으로 쓰지 않는다. 원문은 이를 ‘1기 후 가격’이라고 설명하지만 이200을 단순히 미래 콜 가격으로 해석하는 것도 맞지 않는다. 콜의 만기지급액은 상태별400/0이며 위험중립 기대지급액은250이다. 핵심은 현재 포트폴리오비용과 만기300을 할인 없이 같다고 놓지 않는 것이다. 바른 관계500−c=300/1.1을 직접 보여준다.\n\n352의 위험중립 계산은1000=(1400q+600(1−q))/1.1, q=0.625이고 c=(400q+0(1−q))/1.1=227.272727…이다. q를 실제 상승 전망확률62.5%라고 표현하지 않는다. 원전p 기호는 다른 회차 풋가격p와 혼동하지 않도록 만화에서는q로 통일한다. CFA Institute 공식 이항모형 설명의 복제/위험중립 접근을 참고했다: https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuing-derivative-one-period-binomial-model (2026-11-17 확인).\n\n교재 CCW(1,Δ)는 콜1매도+주식Δ매수의 두 상태 헤지 구성으로 설명한다. 이를 일반적인 주식1+콜1매도의 완전 커버드콜과 같은 비율이라고 쓰거나 실제 시장 모든 경로에서 무위험이라고 확대하지 않는다. 한 기간 두 상태·무차익·무배당·일관된 금리와 거래조건의 모형 가정을 명시한다.\n\n## 별도 예제 검산\n\n- 352:현재1000,만기1300/800,K1000인 별도 예제의 Δ=(300−0)/(1300−800)=0.6. 앞 예제의1400/600을 섞지 않는다.\n- 353:현재100,만기120/80,K100,r10%,위험중립q0.75인 별도 예제. c=(20×0.75)/1.1=13.636363…이다. 일반 소수둘째자리 반올림은13.64이며 교재13.63은 원문 근사 표기로 별도 명시한다.13.63이 정확한 반올림값이라고 쓰지 않는다.\n\n모형의 콜 지급액과 프리미엄 차감 후 순손익을 구별한다. 선택지·시험 메모는 복제하지 않는다. 그림·실제JPG·모바일 검토는 아직 없고 제작 준비 단계다.\n",
+  "goal": "복제와 위험중립 두 방법으로 이항모형 가격을 계산하고 현재/만기 및 실제/위험중립 확률을 구별한다.",
+  "conflict": "할인 없이 현재비용과 만기금액을 같게 놓는 초보가 두 가격 계산 경로를 비교한다.",
+  "explanation": "이항모형은 한 기간 두 상태라는 가정에서 옵션과 기초자산의 복제 관계로 가격을 구한다. 교재의 S0=1000·Su=1400·Sd=600·K=1000·r10% 예제에서 콜 만기 지급액은400/0이고 Δ=0.5다. Δ주식 매수−콜1매도의 만기 가치는 두 상태 모두300이다. 현재 비용500−c는 만기300의 현재가치300/1.1과 같아야 하므로 c≈227.27이다.\n\n할인을 생략한500−c=300에서 나온200을 현재 콜 가격이나 단순한 미래 콜 가격으로 부르지 않는다. 이 모형의 만기 지급액은400/0이고 위험중립 기대 지급액은250이다. 위험중립 식1000=[1400q+600(1−q)]/1.1에서 q=0.625이며 c=250/1.1≈227.27이다. q는 실제 상승 전망확률이 아니다. 복제와 위험중립 접근에 관한 CFA Institute 공식 자료: https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuing-derivative-one-period-binomial-model\n\n별도1300/800 예제의 Δ는0.6이다. 또 다른 S0=100·Su120·Sd80·K100·q0.75·r10% 예제의 가격은13.63636…으로 일반 소수둘째자리 반올림은13.64다. 교재13.63은 원문 근사 표기로 별도 표시한다. 서로 다른 예제의 숫자와 시점을 섞거나 모형의 헤지를 실제 시장 모든 경로의 무위험으로 확대하지 않는다.",
+  "cuts": [
+    {
+      "title": "두 갈래로 보는 이항모형",
+      "source": "인쇄 p.351 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "교재 주식1000이1년후1400또는600이되는두갈래만그린다.확률숫자는아직그리지않는다.",
+      "dialogue": [
+        {
+          "speaker": "남자 친구",
+          "text": "미래가 두 상태라는 모형을 놓고 가격을 계산하는 거구나."
+        }
+      ],
+      "labels": [
+        "교재 예제: S0=1000 / K=1000",
+        "1년 후: 상승1400 / 하락600",
+        "한 기간 무위험수익률10%·무배당"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    },
+    {
+      "title": "콜의 만기 지급액",
+      "source": "인쇄 p.351 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "같은주식두가지끝점에콜지급액400과0을붙인다.현재프리미엄칸은비워둔다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "먼저 만기 지급액을 구하자. 현재 프리미엄을 뺀 순손익과는 달라."
+        }
+      ],
+      "labels": [
+        "상승: max(1400−1000,0)=400",
+        "하락: max(600−1000,0)=0",
+        "만기 지급액·프리미엄 차감 전"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    },
+    {
+      "title": "헤지비율 구하기",
+      "source": "인쇄 p.351–352 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "주식변화800과콜지급액변화400을비교해Δ를구한다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "주식 한 단위가 아니라0.5단위를 맞추는 거네."
+        }
+      ],
+      "labels": [
+        "Δ=(400−0)/(1400−600)=0.5",
+        "교재 헤지 구성: 콜1매도+주식Δ매수"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    },
+    {
+      "title": "두 상태의 합계를 같게",
+      "source": "인쇄 p.351 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "헤지구성의만기자산가치를상승/하락두줄로계산한다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "이 두 상태에서는 콜을 판 의무와 주식가치를 합쳐 모두300이 돼."
+        }
+      ],
+      "labels": [
+        "상승: 0.5×1400−400=300",
+        "하락: 0.5×600−0=300",
+        "한 기간 두 상태 모형의 헤지"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    },
+    {
+      "title": "현재 비용과 만기 금액",
+      "source": "인쇄 p.351 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "현재500−c와만기300을달력양끝에놓고할인을명확히표시한다.",
+      "dialogue": [
+        {
+          "speaker": "남자 친구",
+          "text": "현재의500−c와 미래300을 그대로 같다고 놓으면 안 되네."
+        }
+      ],
+      "labels": [
+        "현재 헤지비용=0.5×1000−c=500−c",
+        "만기 헤지가치=300",
+        "500−c=300/1.1"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    },
+    {
+      "title": "현재 콜 가격227.27",
+      "source": "인쇄 p.351 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "직전할인식에서c를분리한다.200에는현재가격아님표지를붙이고실제미래콜가격이라는설명은넣지않는다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "할인하고 나면 현재 콜 가격은 약227.27이야."
+        }
+      ],
+      "labels": [
+        "c=500−300/1.1≈227.27",
+        "할인을 생략해 얻은200을 현재가격으로 쓰지 않기",
+        "교재 중간 설명의 시점 구분"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    },
+    {
+      "title": "위험중립 확률 구하기",
+      "source": "인쇄 p.352 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "다른풋가격p기호와헷갈리지않게q기호로주식현재가치식을쓴다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "같은 모형을 위험중립 가중치로도 계산할 수 있어."
+        }
+      ],
+      "labels": [
+        "1000=[1400q+600(1−q)]/1.1",
+        "q=0.625",
+        "만화 기호q: 위험중립 상승 가중치"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    },
+    {
+      "title": "두 방법이 같은 값으로",
+      "source": "인쇄 p.352 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "q로가중한만기콜지급액250을현재로할인한다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "복제 포트폴리오와 위험중립 계산이 같은 가격을 주네."
+        }
+      ],
+      "labels": [
+        "위험중립 기대지급액=400×0.625=250",
+        "c=250/1.1≈227.27",
+        "같은 모형·같은 할인 기준"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    },
+    {
+      "title": "실제 상승 확률과 구별",
+      "source": "인쇄 p.352 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "모형계산q카드와실제전망확률카드를분리한다.주가상승보장아이콘은그리지않는다.",
+      "dialogue": [
+        {
+          "speaker": "남자 친구",
+          "text": "q가0.625라고 실제로62.5% 확률로 오른다는 뜻은 아니구나."
+        }
+      ],
+      "labels": [
+        "위험중립 확률은 모형의 가격 계산 가중치",
+        "실제 전망 확률·수익 보장과 구별"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    },
+    {
+      "title": "별도 예제의 헤지비율",
+      "source": "인쇄 p.352 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "앞예제와다른1300/800조건카드를새로펼친다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "이번 문제의 상승·하락 값을 다시 읽어야 해. 앞의 숫자를 섞지 말자."
+        }
+      ],
+      "labels": [
+        "별도 교재 예제: S0=1000 / K=1000",
+        "만기1300 또는800 / 콜 지급액300 또는0",
+        "Δ=(300−0)/(1300−800)=0.6"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    },
+    {
+      "title": "다른 규모의 가격 예제",
+      "source": "인쇄 p.353 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "현재 100, 만기 120 또는 80, K=100, q=0.75, r=10%인 별도 예제의 콜옵션 값을 다시 계산한다. c=20×0.75/1.1=13.63636…을 보이고, 13.64 표준 반올림과 13.63 근사 표기를 분리한다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "이번에는 다른 규모의 가격을 사용하는 별도 예제로 콜옵션 가격을 계산해 볼게요!"
+        },
+        {
+          "speaker": "누나",
+          "text": "13.63이라는 근사 표기와 정확한 계산값의 반올림을 구분하자."
+        }
+      ],
+      "labels": [
+        "별도 예제: S₀=100 / K=100",
+        "만기 120 또는 80 / q=0.75 / r=10%",
+        "콜옵션 가격 계산",
+        "c=20×0.75/1.1=13.63636…",
+        "표준 반올림: 13.64",
+        "근사 표기: 13.63",
+        "일반적인 반올림 값 (표준 반올림)",
+        "제시된 근사값 (근사 표기)"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    },
+    {
+      "title": "계산과 모형의 범위",
+      "source": "인쇄 p.351–353 / 현재 p1195 물리999–1001 (회차 전체 범위)",
+      "scene": "현재가격·만기지급액·위험중립가중치카드를정리하고다음연속모형으로이어간다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "시점과 조건을 맞춰야 해. 두 상태의 계산을 실제 시장의 모든 경로로 확대하지 말자."
+        }
+      ],
+      "labels": [
+        "현재가격·만기지급액·확률의 의미 구별",
+        "무차익·무배당·두 상태 등 모형 조건",
+        "다음: 블랙-숄즈모형"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Keep all numbers in their own textbook example. No invented returns, probability forecasts, prices, extra graph or checklist. Show current versus maturity timing accurately. q is a risk-neutral pricing weight, not a real-world forecast. Constraints are instructions, never captions."
+    }
+  ],
+  "preparationOnly": true,
+  "releaseAfter": "Earlier episodes and scoped hook must pass before art",
+  "status": "review-pending",
+  "reviewStatus": "Pending release: visible source-reference wording is present in 06-16-011. Existing PNG/JPGs are preserved under the no-new-art scope."
+}

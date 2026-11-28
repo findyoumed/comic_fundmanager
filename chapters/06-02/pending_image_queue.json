@@ -1,0 +1,29 @@
+{
+  "tool": "built-in image_gen only",
+  "notBefore": "2026-11-17T15:23:56+09:00",
+  "state": "not-started",
+  "reference": "chapters/14/014.png",
+  "cuts": [
+    {
+      "cut": "06-02-004",
+      "issue": "원전에 없는 원유 사례를 교과서 예시라고 표시하고 현금 정산을 단정",
+      "fix": "원유·추가 예시 부분을 제거하고 원래 대본의 맞춤형 장외/장내 표준화 비교만 유지"
+    },
+    {
+      "cut": "06-02-005",
+      "issue": "시장가격이 계약가격보다 낮을 때 매수자 이익이라고 잘못 표시",
+      "fix": "잘못된 하단 손익표 자체를 제거하고 유동성·상대매매·실물인수도 대본만 유지"
+    },
+    {
+      "cut": "06-02-006",
+      "issue": "마지막 장면의 포니테일 누나 얼굴에 주근깨가 붙음",
+      "fix": "누나의 주근깨만 제거;단발 친구의 주근깨는 유지"
+    },
+    {
+      "cut": "06-02-007",
+      "issue": "상승 매수선/하락 매도선은 맞지만 왼쪽 점선 및 색깔 점이 해당 선의 값과 불일치",
+      "fix": "점선·색깔 점·좌측 중괄호 제거;두 선과 손익0교차점·축·비용제외 설명 유지"
+    }
+  ],
+  "instructions": "View target and approvedreference before editing. Make only listed changes and preserve other user art/text. Keep originals in revisions before replacement after visual QA. Re-export changedJPG, review all8actualJPG, rerunmobile/source/character checks, restorecompleteonlyafterverified."
+}

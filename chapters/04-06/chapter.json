@@ -1,25 +1,37 @@
-﻿{
-    "id":  "04-06",
-    "title":  "전략적 자산배분-(1) 개념 및 이론적 배경",
-    "sourceChapter":  "제3과목 제4장 주식투자운용/투자전략",
-    "sourceTopic":  "Topic 06 전략적 자산배분-(1) 개념 및 이론적 배경",
-    "sourcePage":  "인쇄 pp.214–215 (PDF 물리 pp.1061–1062)",
-    "sourceStatus":  "source-verified",
-    "format":  "naver-webtoon-vertical-scroll",
-    "episodeGoal":  "전략적 자산배분의 기준과 실행순서를 설명하고 효율적·퍼지 투자기회선의 의미를 구분한다.",
-    "script":  "script.md",
-    "storyboard":  "storyboard.md",
-    "explanation":  "explanation.md",
-    "status":  "complete",
-    "scrollAssets":  [
-                         "scroll/04-06-001.png",
-                         "scroll/04-06-002.png",
-                         "scroll/04-06-003.png",
-                         "scroll/04-06-004.png",
-                         "scroll/04-06-005.png"
-                     ],
-    "exportDirectory":  "../../upload_ready/naver_challenge/04-06",
-    "review":  "webtoon_review.json",
-    "exportManifest":  "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
-    "naverRequirementsVerified":  "https://help.naver.com/service/5635/contents/18779?lang=ko\u0026osType=COMMONOS"
+{
+  "id": "04-06",
+  "title": "전략적 자산배분-(1) 개념 및 이론적 배경",
+  "sourceChapter": "제3과목 제4장 주식투자운용/투자전략",
+  "sourceTopic": "Topic 06 전략적 자산배분-(1) 개념 및 이론적 배경",
+  "sourcePage": "Printed pp.214-215 / p1195 PDF physical pp.861-862",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "전략적 자산배분의 기준과 실행순서를 설명하고 효율적·퍼지 투자기회선의 의미를 구분한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "status": "complete",
+  "scrollAssets": [
+    "scroll/04-06-001.png",
+    "scroll/04-06-002.png",
+    "scroll/04-06-003.png",
+    "scroll/04-06-004.png",
+    "scroll/04-06-005.png"
+  ],
+  "exportDirectory": "../../upload_ready/naver_challenge/04-06",
+  "review": "webtoon_review.json",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "plannedCutCount": 5,
+  "sourcePrintedPages": "214–215",
+  "sourcePhysicalPages": "861–862",
+  "historicalSourceMapping": {
+    "sourcePage": "인쇄 pp.214–215 (PDF 물리 pp.1061–1062)",
+    "sourcePhysicalPages": "1061–1062",
+    "supersededOn": "2026-11-28",
+    "reason": "Prior physical pages do not match the available p1195 PDF: direct physical pages 861-862 show printed pages 214-215."
+  },
+  "sourcePdf": "../../책_투자자산운용사_p1195.pdf",
+  "currentPdfMappingVerifiedAt": "2026-11-28",
+  "sourceDetails": "2026-11-28 crosswalk: selected available PDF 책_투자자산운용사_p1195.pdf (SHA-256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd); printed pp.214-215 match physical pp.861-862. Pages 851-890 were rendered in four visual contact sheets and the printed footer/topic sequence checked. Corresponding scan PNG filenames are 0861-0862.png.\n\nChapter 4 crosswalk verified 2026-11-28: available PDF 책_투자자산운용사_p1195.pdf, SHA-256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd; printed pages 214-215 match physical pages 861-862. Physical pages 851-890 were rendered in four visual contact sheets and footer/topic order checked. Corresponding scan filenames are 0861-0862.png."
 }

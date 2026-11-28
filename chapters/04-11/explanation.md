@@ -11,3 +11,7 @@ OBPI는 가격이 불연속적으로 움직일 때 재조정이 어려울 수 �
 - 인쇄 p.224: 보험전략 유형, OBPI 개념과 델타 계산 예시
 - 인쇄 p.225: 재조정 문제, 내재변동성 추정 오차의 영향
 - PDF 물리 pp.1075–1077(물리 p.1077은 p.225 중복 스캔)
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

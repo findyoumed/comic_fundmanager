@@ -2,7 +2,7 @@
   "id": "04-01",
   "sourceChapter": "제3과목 제4장 주식투자운용/투자전략",
   "sourceTopic": "Topic 01 자산운용조직의 변화",
-  "sourcePage": "?? pp.204?205 (PDF ?? pp.1049?1050)",
+  "sourcePage": "Printed pp.204-205 / p1195 PDF physical pp.851-852",
   "title": "자산운용조직의 변화",
   "episodeGoal": "현대 자산운용이 여러 전문조직의 협업과 역할분리로 운영되며, 자산배분→스타일배분→증권선택의 순서를 따른다는 점을 설명한다.",
   "sourceStatus": "source-verified",
@@ -18,10 +18,23 @@
     "scroll/04-01-004.png",
     "scroll/04-01-005.png",
     "scroll/04-01-006.png",
-    "scroll/04-01-007.png"
+    "scroll/04-01-007.png",
+    "scroll/04-01-008.png"
   ],
   "review": "webtoon_review.json",
   "exportDirectory": "../../upload_ready/naver_challenge/04-01",
   "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
-  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS"
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "sourcePrintedPages": "204–205",
+  "sourcePhysicalPages": "851–852",
+  "plannedCutCount": 8,
+  "historicalSourceMapping": {
+    "sourcePage": "인쇄 pp.204–205 (PDF 물리 pp.1049–1050)",
+    "sourcePhysicalPages": "1049–1050",
+    "supersededOn": "2026-11-28",
+    "reason": "Prior physical pages do not match the available p1195 PDF: direct physical pages 851-852 show printed pages 204-205."
+  },
+  "sourcePdf": "../../책_투자자산운용사_p1195.pdf",
+  "currentPdfMappingVerifiedAt": "2026-11-28",
+  "sourceDetails": "2026-11-28 crosswalk: selected available PDF 책_투자자산운용사_p1195.pdf (SHA-256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd); printed pp.204-205 match physical pp.851-852. Pages 851-890 were rendered in four visual contact sheets and the printed footer/topic sequence checked. Corresponding scan PNG filenames are 0851-0852.png.\n\nChapter 4 crosswalk verified 2026-11-28: available PDF 책_투자자산운용사_p1195.pdf, SHA-256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd; printed pages 204-205 match physical pages 851-852. Physical pages 851-890 were rendered in four visual contact sheets and footer/topic order checked. Corresponding scan filenames are 0851-0852.png."
 }

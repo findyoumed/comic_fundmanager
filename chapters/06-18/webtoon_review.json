@@ -1,0 +1,344 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": "2026-11-20: inspected source captures p1476/1004-1005 (printed pp.356-357) and Topic boundary 1006/printed p.358. Rebuilt cuts 003-008 with distinct action-led compositions; preserved exact prior masters and JPGs in revisions/recompose-20261120. Reviewed all eight actual 690x1035 JPGs at 390px in source order. Verified K/S call moneyness, same underlying/maturity, sigma_IV axis, textbook smile U with minimum at ATM, rising-only textbook smirk, no forecast claim, historical 1987 framing and market/maturity/time variability, future-realized IV is not known, and transition to sensitivities. Character and warm palette continuity pass; six cut compositions vary by escalator, chalk path, rainy window, sculpture garden, archive markets, and quiet study room. JPGs meet current Naver 690px/5MB/file and 50MB/episode limits. Reader refreshed; hook deferred until 06-19 and remaining Chapter 6 are complete. 2026-11-28: source-wording replacement artwork reviewed. Originals archived under revisions/source-wording-replacement-2026-11-28; replacements synced to scripts, storyboards, production metadata and image prompts; current 690px exports regenerated. 2026-11-28: corrected source-wording art was reviewed; original PNGs and replacement artifacts are preserved in revisions/source-wording-replacement-2026-11-28; scripts/storyboards/production/image prompts and 690px exports are synchronized.",
+  "reviewedAt": "2026-11-28",
+  "currentReviewStatus": "passed",
+  "currentReviewReason": "Corrected replacement art was inspected against the canonical character reference, source claims, exact dialogue, speaker tails, and 390px previews. Original PNGs are archived with hashes; reader-facing source wording has been removed from all identified blocked art.",
+  "noNewArtAudit": {
+    "mode": "replacement-art-reconciliation",
+    "status": "passed",
+    "artworkChanged": true,
+    "reviewedAt": "2026-11-28",
+    "sourceReviewBasis": "Post-hoc review of current frozen PNGs against p1195 source PDF physical pages and matching project page scans. All ordered mobile 390px previews, JPG exports, visible lettering, dialogue attribution/tails, character identity, and storyboard progression were visually inspected. This is a current-state audit, not preproduction approval.",
+    "sourcePdf": "../../책_투자자산운용사_p1195.pdf",
+    "sourcePdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "sourceImagePath": "책_투자자산운용사_p1476/0997.png",
+    "sourceImageSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+    "sourceScanSha256ByPhysicalPage": {
+      "997": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+      "998": "2545d97bc5c4506a79c58ff42e8b9e6d475b92afa38e2109af923f73701b6678",
+      "999": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+      "1000": "bd3e5118b67108e700d406154493a728ca10cc9f65fa70ed9585ba0c6c4f7390",
+      "1001": "adf7d98c73ba69f08ed5b133c33671156f5913a6cfc39531e4284ba2de150851",
+      "1002": "95d134cbd670009b5e355b037cf90acbf680f5eb3725ee3dec85a441058b2f3a",
+      "1003": "78d28c00534beb58a99af13a94bd276f6d07654237c25ce21d95e694334deffa",
+      "1004": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+      "1005": "249ddee90d5472aa8af5cbda9803d13c73eba144353f963a7eacb43edcfc2845",
+      "1006": "d9a07f9231db039d5863910f79399b03a3cc08745c39106f1b4ea5063908fa7e",
+      "1007": "e8b283f970e2c88ed3d162ac50b1fa97779a1562250b4b27d444c7000a44f995",
+      "1008": "a6cc561f224ef0033d465b36bc4b44eb3ff4730f564848a9f0f22fa9a635ae1b",
+      "1009": "c76cdca766888cf7cbb385fc9dd6499bc8e535331cddf696d7b8a6ef3b993a52",
+      "1010": "9b63773a020df327ae44efba6a92851c7d37a4d87350098084123c0074146e78"
+    },
+    "printedPages": "356–357",
+    "physicalPages": "1004–1005",
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "pngSha256": {
+      "06-18-001": "3bccf6d02caea35e1dbeed27535bf196b1c44b740462bfa4431b3b17b135c7a2",
+      "06-18-002": "6be6c2d6ae6dc28fc821c6e79a3344d2d8902555ad93ec7bfe1e961afb713b6e",
+      "06-18-003": "1d6d788f7c87997563ea6d0cecd790307779533da7e5169441be532d3ddb0ab0",
+      "06-18-004": "433a15f1dfae9ac96a0953d0fb4b9b0394d57def432103e5538f23ccef6acf4d",
+      "06-18-005": "69f3c9e508487855d23c4a0323d600179902f30e84492820a798b647260824d3",
+      "06-18-006": "c75ed69fd2346386cc4a0e442173c1eed6ed16a8b002c1d1abdeaa19a984692f",
+      "06-18-007": "e439a2ca88024ce55ff0ca9ee956fdfd905ed9f6c8ed44d943ee815245c0231a",
+      "06-18-008": "93a531b3a92002c64b661132f5c1ca5745ad4b39d6080537af64a7ec99629563"
+    },
+    "mobile390": {
+      "06-18-001": {
+        "sha256": "e6897372200d5747a10b9fd411bccbc83a00913a951d136c61d3c0ef78399479",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-18-002": {
+        "sha256": "bd673f054459488e89bdc3146a4307d93a73b557d30ad3c701b5c594944e54d5",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-18-003": {
+        "sha256": "dc95bb7e088a345678257877eb5078e72e3b53e07f37a2f2673a042a1711fcf5",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-18-004": {
+        "sha256": "1c3d3d5b4122bbedcc68353d3df9377aba1232b44a5dac00efa53f01c4ded315",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-18-005": {
+        "sha256": "d06bda867569cc2ad986e72eabe3bca3ebc29877467a351bf7e550473709c4ca",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-18-006": {
+        "sha256": "31b8e31e5a422db5e78deed05492d506fede7394ca6178d9c388b83421ccf60c",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-18-007": {
+        "sha256": "12223620a1cfb0fb5d77dd471532927f038e3a7fecb5989592bf1f134dc2b984",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-18-008": {
+        "sha256": "cba012925b3d7e0506aea3ba309c45734ec3c7c572906b7c91b0224ebbb06f07",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      }
+    },
+    "perCut": {
+      "06-18-001": {
+        "sourcePage": "printed p.356 / p1195 PDF physical p.1004",
+        "sourceClaims": [
+          "기초자산의 변동성",
+          "과거변동성: 과거 관측자료로 측정",
+          "내재변동성: 현재 옵션가격에서 모형으로 역산"
+        ],
+        "narrativeProgression": "세 개의 불규칙한 웹툰 패널: 위쪽 작은 회상 장면에서 과거 가격 기록을 본다; 중간 큰 장면에서 현재 옵션 가격표를 들고 두 등장인물이 차이를 질문한다; 아래 장면에서 과거 관측선과 현재 가격에서 역산한 σ 표식이 갈라져 보인다. 카드 격자 대신 인물 시선과 컷 연결선으로 과거와 현재를 구별한다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "남자 친구: 과거에 관측한 변동성과 옵션가격에서 역산한 변동성은 다른 값이구나.",
+        "sourceScanSha256": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+        "pngSha256": "3bccf6d02caea35e1dbeed27535bf196b1c44b740462bfa4431b3b17b135c7a2",
+        "jpgSha256": "5b6b0b73465bec1df758d9be16a759db741ecf61b57266c2e1a840ad73970891",
+        "mobile390Sha256": "e6897372200d5747a10b9fd411bccbc83a00913a951d136c61d3c0ef78399479"
+      },
+      "06-18-002": {
+        "sourcePage": "printed p.356 / p1195 PDF physical p.1004",
+        "sourceClaims": [
+          "가격에서σ를 거꾸로",
+          "다른 입력·모형을 정함",
+          "현재 옵션가격 → 내재변동성σ_IV",
+          "미래 실현값을 미리 아는 뜻 아님"
+        ],
+        "narrativeProgression": "대각선으로 이어지는 세 장면: 왼쪽 위에서 다른 입력을 고정한 모형을 잡고, 중앙 사선으로 관측 옵션 가격이 들어가며, 아래 오른쪽에서 σ_IV를 찾는다. 다음 장면에서 미래 실현을 보여주는 수정구를 치우며 ‘미리 아는 값이 아니다’라는 말을 듣는다. 비대칭 패널과 굵은 거터, 포스터형 단일 화면 금지. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "누나: 다른 입력과 모형을 정한 뒤, 관측 옵션가격에 맞는σ를 찾는 거야.",
+        "sourceScanSha256": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+        "pngSha256": "6be6c2d6ae6dc28fc821c6e79a3344d2d8902555ad93ec7bfe1e961afb713b6e",
+        "jpgSha256": "167f475aa9bdae8997d6ecaa9c97fa4178ceea11b140606e44d50f21a726c0ff",
+        "mobile390Sha256": "bd673f054459488e89bdc3146a4307d93a73b557d30ad3c701b5c594944e54d5"
+      },
+      "06-18-003": {
+        "sourcePage": "printed p.356 / p1195 PDF physical p.1004",
+        "sourceClaims": [
+          "그래프의 가로축부터",
+          "가로: K/S / 세로: 내재변동성σ_IV",
+          "콜 기준: K/S<1 내가격 / =1 등가격 / >1 외가격",
+          "같은 기초자산·만기 비교"
+        ],
+        "narrativeProgression": "그래프가 화면의 대부분을 차지하는 큰 웹툰 패널. 인물은 아래쪽에서 가로축 K/S와 세로축 σ_IV를 손가락으로 따라간다. 위쪽 좁은 도입 컷에서는 시계가 아니라 행사가 표식을 확인하고, 하단 작은 반응 컷에서 시간축이 아니라는 점을 말한다. 실제 IV 수치는 넣지 않는다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "여자 친구: 이건 시간에 따른 주가 그래프가 아니라 행사가별 비교네.",
+        "sourceScanSha256": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+        "pngSha256": "1d6d788f7c87997563ea6d0cecd790307779533da7e5169441be532d3ddb0ab0",
+        "jpgSha256": "c0dff0514c81fd435e6dcaebff578ac5b5ba16e7b1ad6c3faa220e72bd27dd80",
+        "mobile390Sha256": "dc95bb7e088a345678257877eb5078e72e3b53e07f37a2f2673a042a1711fcf5"
+      },
+      "06-18-004": {
+        "sourcePage": "printed p.357 / p1195 PDF physical p.1005",
+        "sourceClaims": [
+          "교재 스마일 개념도",
+          "교재 개념도: 변동성 스마일",
+          "가로K/S / 세로σ_IV",
+          "등가격 부근 낮음·양끝 높음"
+        ],
+        "narrativeProgression": "위쪽 작은 대화 컷에서 누나가 개념을 소개하고, 중앙의 매우 큰 U자 곡선 패널에서 K/S=1 부근이 낮고 양끝이 높음을 보인다. 하단 가로 컷에서 세 인물이 가운데 낮은 지점을 따라 눈을 움직인다. 그래프가 주인공이고 카드형 정보 박스는 쓰지 않는다. Replacement art visually inspected at full size and 390px. Source claim, teaching/action/response sequence, and panel order were checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "dialogueChecked": "누나: 스마일 곡선은 등가격 부근이 낮고 양쪽이 높아.",
+        "sourceScanSha256": "249ddee90d5472aa8af5cbda9803d13c73eba144353f963a7eacb43edcfc2845",
+        "pngSha256": "433a15f1dfae9ac96a0953d0fb4b9b0394d57def432103e5538f23ccef6acf4d",
+        "jpgSha256": "7a3b2ee00df08ea27881a14b84561c183d6eb9299ef97600b0d46ecdb76e7184",
+        "mobile390Sha256": "1c3d3d5b4122bbedcc68353d3df9377aba1232b44a5dac00efa53f01c4ded315"
+      },
+      "06-18-005": {
+        "sourcePage": "printed p.356 / p1195 PDF physical p.1004",
+        "sourceClaims": [
+          "교재 스머크 개념도",
+          "교재 개념도: 변동성 스머크",
+          "콜 기준·가로K/S / 세로σ_IV",
+          "이 교재 예시의 방향"
+        ],
+        "narrativeProgression": "비 오는 네온 거리의 큰 창에 콜 기준 K/S 가로축과 σ_IV 세로축을 그린다. 콜 내재가격 왼쪽에서 외가격 오른쪽으로 갈수록 높아지는 비대칭 곡선 하나만 보여준다. 아래 반응 장면에서 이 예시의 방향으로 한정한다. Replacement art visually inspected at full size and 390px. Source claim, teaching/action/response sequence, and panel order were checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "dialogueChecked": "여자 친구: 왼쪽에서 오른쪽으로 갈수록 내재변동성이 높아지네.",
+        "sourceScanSha256": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+        "pngSha256": "69f3c9e508487855d23c4a0323d600179902f30e84492820a798b647260824d3",
+        "jpgSha256": "f5f2039d93bcee080d47816d067f0789710e378a6be4c0c680d0ae4a63f3a007",
+        "mobile390Sha256": "d06bda867569cc2ad986e72eabe3bca3ebc29877467a351bf7e550473709c4ca"
+      },
+      "06-18-006": {
+        "sourcePage": "printed p.356 / p1195 PDF physical p.1004",
+        "sourceClaims": [
+          "같은 축에서 모양 비교",
+          "스마일: 가운데 낮고 양쪽 높음",
+          "스머크/스큐: 한쪽으로 비대칭",
+          "기울기는 주가 상승 전망 확률 아님"
+        ],
+        "narrativeProgression": "두 그래프를 작은 카드 두 장으로 나누지 않는다. 같은 큰 축 위에 반투명한 U자 스마일과 별도 선종류의 비대칭 스머크를 겹쳐 놓고, 세 인물이 서로 다른 곡률·기울기를 따라 시선을 움직이는 세 패널 웹툰으로 구성한다. 마지막 컷에서 기울기를 주가 상승 전망 확률로 읽지 말라고 짚는다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "남자 친구: 이름만 외우지 말고 대칭인지 한쪽으로 기울었는지 봐야겠네.",
+        "sourceScanSha256": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+        "pngSha256": "c75ed69fd2346386cc4a0e442173c1eed6ed16a8b002c1d1abdeaa19a984692f",
+        "jpgSha256": "7e775487624eed7d670d46118a37f072e6b866189384aa36e22ee835511eb142",
+        "mobile390Sha256": "31b8e31e5a422db5e78deed05492d506fede7394ca6178d9c388b83421ccf60c"
+      },
+      "06-18-007": {
+        "sourcePage": "printed p.356 / p1195 PDF physical p.1004",
+        "sourceClaims": [
+          "교재 역사 설명의 범위",
+          "교재의 역사적 맥락: 1987년 전후",
+          "실제 형태는 시장·만기·시점에 따라 다름",
+          "다른 시장에서는 기울기 방향도 달라질 수 있음"
+        ],
+        "narrativeProgression": "역사박물관에서 1987년 전후를 표시한 좁은 연표와 서로 다른 시장·만기·시점의 변동성 곡선을 열린 전시 벽에 보여준다. 인과관계나 보편 법칙은 덧붙이지 않는다. Replacement art visually inspected at full size and 390px. Source claim, teaching/action/response sequence, and panel order were checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "dialogueChecked": "누나: 1987년 전후의 설명을 모든 시장의 고정 법칙으로 넓히면 안 돼. 실제 모양과 기울기는 달라질 수 있어. / 누나: 실제 형태는 시장·만기·시점에 따라 달라질 수 있어. / 여자 친구(학습자): 다른 시장에서는 기울기 방향도 달라질 수 있구나.",
+        "sourceScanSha256": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+        "pngSha256": "e439a2ca88024ce55ff0ca9ee956fdfd905ed9f6c8ed44d943ee815245c0231a",
+        "jpgSha256": "e8f2a24f55198e6a6841978f95e67444c37df119b746fd1cb2544bbfb05456ef",
+        "mobile390Sha256": "12223620a1cfb0fb5d77dd471532927f038e3a7fecb5989592bf1f134dc2b984"
+      },
+      "06-18-008": {
+        "sourcePage": "printed p.356 / p1195 PDF physical p.1004",
+        "sourceClaims": [
+          "입력의 의미와 민감도",
+          "모형·추정·관측을 구별",
+          "교재 개념도는 실제 IV 수치가 아님",
+          "다음: 옵션의 민감도 지표"
+        ],
+        "narrativeProgression": "세 장면 종결과 다음 Topic 연결: 위쪽 짧은 장면에서 과거 관측 기록을 접고, 중앙 사선 장면에서 현재 옵션가격과 모형으로 σ_IV를 역산하며, 큰 하단 장면에서 가격이 각 입력에 얼마나 민감한지 묻고 다음 수업으로 이동한다. 새 주제 표식은 작은 문패처럼 배치하고 요약 카드 목록은 만들지 않는다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "여자 친구: 가격에서 역산한σ가 미래의 확정 변동성은 아니네. 다음은 가격이 각 입력에 얼마나 민감한지 보자.",
+        "sourceScanSha256": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+        "pngSha256": "93a531b3a92002c64b661132f5c1ca5745ad4b39d6080537af64a7ec99629563",
+        "jpgSha256": "d619f94fdc99e6495c52c0291dd0d663a0dfaea85844017ba5c0a65b5af0f137",
+        "mobile390Sha256": "cba012925b3d7e0506aea3ba309c45734ec3c7c572906b7c91b0224ebbb06f07"
+      }
+    },
+    "releaseBlockers": [],
+    "replacementCuts": {
+      "06-18-004": {
+        "originalArchive": "chapters/06-18/revisions/source-wording-replacement-2026-11-28/06-18-004-original.png",
+        "replacementArtifact": "chapters/06-18/revisions/source-wording-replacement-2026-11-28/06-18-004-replacement.png",
+        "originalPngSha256": "f2b15857f3a29423656c80a77ae9f6bb9e28cf29f7e8fa27c7df9f10b2d00222",
+        "replacementPngSha256": "433a15f1dfae9ac96a0953d0fb4b9b0394d57def432103e5538f23ccef6acf4d",
+        "generatedBy": "built-in image_gen",
+        "sourceClaimPreserved": true,
+        "exactTextVerified": true,
+        "characterConsistency": true,
+        "speakerTailVerified": true,
+        "mobile390Inspected": true,
+        "reviewedAt": "2026-11-28"
+      },
+      "06-18-005": {
+        "originalArchive": "chapters/06-18/revisions/source-wording-replacement-2026-11-28/06-18-005-original.png",
+        "replacementArtifact": "chapters/06-18/revisions/source-wording-replacement-2026-11-28/06-18-005-replacement.png",
+        "originalPngSha256": "d62f65e45733430378143a84e709c198e34aed45d8892e31a176c7e7aaa7c493",
+        "replacementPngSha256": "69f3c9e508487855d23c4a0323d600179902f30e84492820a798b647260824d3",
+        "generatedBy": "built-in image_gen",
+        "sourceClaimPreserved": true,
+        "exactTextVerified": true,
+        "characterConsistency": true,
+        "speakerTailVerified": true,
+        "mobile390Inspected": true,
+        "reviewedAt": "2026-11-28"
+      },
+      "06-18-007": {
+        "originalArchive": "chapters/06-18/revisions/source-wording-replacement-2026-11-28/06-18-007-original.png",
+        "replacementArtifact": "chapters/06-18/revisions/source-wording-replacement-2026-11-28/06-18-007-replacement.png",
+        "originalPngSha256": "0c27745d95c66990c26b6820844152f3843b25e6315e7c41dbcc13874b5ee8e2",
+        "replacementPngSha256": "e439a2ca88024ce55ff0ca9ee956fdfd905ed9f6c8ed44d943ee815245c0231a",
+        "generatedBy": "built-in image_gen",
+        "sourceClaimPreserved": true,
+        "exactTextVerified": true,
+        "characterConsistency": true,
+        "speakerTailVerified": true,
+        "mobile390Inspected": true,
+        "reviewedAt": "2026-11-28"
+      }
+    }
+  },
+  "sourceReviewBasis2026-11-28": {
+    "pdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "scanPhysicalPages": [
+      1004,
+      1005
+    ],
+    "scanSha256ByPhysicalPage": {
+      "997": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+      "998": "2545d97bc5c4506a79c58ff42e8b9e6d475b92afa38e2109af923f73701b6678",
+      "999": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+      "1000": "bd3e5118b67108e700d406154493a728ca10cc9f65fa70ed9585ba0c6c4f7390",
+      "1001": "adf7d98c73ba69f08ed5b133c33671156f5913a6cfc39531e4284ba2de150851",
+      "1002": "95d134cbd670009b5e355b037cf90acbf680f5eb3725ee3dec85a441058b2f3a",
+      "1003": "78d28c00534beb58a99af13a94bd276f6d07654237c25ce21d95e694334deffa",
+      "1004": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+      "1005": "249ddee90d5472aa8af5cbda9803d13c73eba144353f963a7eacb43edcfc2845",
+      "1006": "d9a07f9231db039d5863910f79399b03a3cc08745c39106f1b4ea5063908fa7e",
+      "1007": "e8b283f970e2c88ed3d162ac50b1fa97779a1562250b4b27d444c7000a44f995",
+      "1008": "a6cc561f224ef0033d465b36bc4b44eb3ff4730f564848a9f0f22fa9a635ae1b",
+      "1009": "c76cdca766888cf7cbb385fc9dd6499bc8e535331cddf696d7b8a6ef3b993a52",
+      "1010": "9b63773a020df327ae44efba6a92851c7d37a4d87350098084123c0074146e78"
+    }
+  }
+}

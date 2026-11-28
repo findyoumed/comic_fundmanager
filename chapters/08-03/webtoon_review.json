@@ -1,21 +1,63 @@
-﻿{
-    "format":  "naver-webtoon-vertical-scroll",
-    "episode":  "08-03",
-    "mobile_readability":  "passed",
-    "scroll_flow":  "passed",
-    "character_consistency":  "passed",
-    "source_accuracy":  "passed",
-    "naver_export_check":  "passed",
-    "notes":  [
-                  "Three sequential segments saved as 08-03-001.png through 08-03-003.png.",
-                  "Episode title appears only in segment 001.",
-                  "All segments previewed stacked at 375px mobile width; dialogue and the IS-LM graph remain readable.",
-                  "Character designs compared with approved reference chapters/14/014.png.",
-                  "Printed pp.407–408 were visually checked for the definition, the IS-LM path, fiscal-versus-monetary policy, and complete/partial/zero cases.",
-                  "The liquidity-trap case is described as a horizontal-LM condition; detailed trap mechanics remain in Topic 4.",
-                  "375px stacked mobile preview checked after updating artwork; graphs and case labels remain legible.",
-                  "The previous artwork is preserved under scroll/draft-v1/; current art follows the complete Topic 3 scope.",
-                  "Current Naver export specifications remain unverified.",
-                  "업로드용 JPG 가로 690px, 파일당 5MB 이하, 회차당 50MB 이하를 확인했다. 네이버웹툰 공식 도전만화 안내 기준."
-              ]
+{
+  "format": "naver-webtoon-vertical-scroll",
+  "episode": "08-03",
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": [
+    "Three sequential segments saved as 08-03-001.png through 08-03-003.png.",
+    "Episode title appears only in segment 001.",
+    "All segments previewed stacked at 375px mobile width; dialogue and the IS-LM graph remain readable.",
+    "Character designs compared with approved reference chapters/14/014.png.",
+    "Printed pp.407–408 were visually checked for the definition, the IS-LM path, fiscal-versus-monetary policy, and complete/partial/zero cases.",
+    "The liquidity-trap case is described as a horizontal-LM condition; detailed trap mechanics remain in Topic 4.",
+    "375px stacked mobile preview checked after updating artwork; graphs and case labels remain legible.",
+    "The previous artwork is preserved under scroll/draft-v1/; current art follows the complete Topic 3 scope.",
+    "업로드용 JPG 가로 690px, 파일당 5MB 이하, 회차당 50MB 이하를 확인했다. 네이버웹툰 공식 도전만화 안내 기준.",
+    "2026-11-27: Current 390px previews visually inspected; current PNG hashes bound to this review.",
+    "2026-11-27: Official Naver Challenge specs rechecked: 690px width; JPG/GIF; <=5MB each and <=50MB per episode."
+  ],
+  "status": "reviewed; frozen artwork aligned to scripts/storyboards; 390px and exported JPGs passed",
+  "noNewArtAudit": {
+    "reviewedAt": "2026-11-27",
+    "artworkChanged": false,
+    "pngSha256": {
+      "08-03-001": "e04fa2a7362792f90889ec7aa388f04d83932397552da8bc36342db3c9218bfe",
+      "08-03-002": "998c4616b9e9522775911881544d316005c22b02e421834c822e3da8e135c378",
+      "08-03-003": "c2b0804815ce3c996575af1fd34486207a6141aac4e5ae46adb4a8659558de98"
+    },
+    "mobile390": {
+      "08-03-001": {
+        "path": "chapters/08-03/review_390/08-03-001.jpg",
+        "sha256": "23a6db342b4ff5ce7bf5862767ec8e7fdc1b68e6889466f5a78e18389615f7d7",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-03-002": {
+        "path": "chapters/08-03/review_390/08-03-002.jpg",
+        "sha256": "54d6b4c523b6574a3e5bf039169f2f5452323391593031ade3291fa1d2f1a020",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-03-003": {
+        "path": "chapters/08-03/review_390/08-03-003.jpg",
+        "sha256": "692159d7b8fc4667049a08b36338c5f86200d9e9858cf3e484a4b2cef636c314",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      }
+    },
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true
+  },
+  "publicationStatus": {
+    "state": "passed",
+    "jpgCount": 3,
+    "manifestRows": 3,
+    "completedAt": "2026-11-27"
+  }
 }

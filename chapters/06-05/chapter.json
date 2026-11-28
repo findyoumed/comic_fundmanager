@@ -1,0 +1,52 @@
+{
+  "id": "06-05",
+  "title": "선물거래의 균형가격",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 05 선물거래의 균형가격",
+  "sourcePage": "Printed pp. 319-320 / p1195 physical PDF pp. 967-968",
+  "sourceDetails": "Directly visually checked p1195 physical pp.967-968 (printed pp.319-320); physical p.969 starts Topic 06, printed p.321. Use only textbook formulas, examples, explanations, and calculations on these pages.",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "선물환균형가격의통화·금리·기간조건을구분하고원전차익거래현금흐름과주가지수보유비용예제를계산한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 10,
+  "scrollAssets": [
+    "scroll/06-05-001.png",
+    "scroll/06-05-002.png",
+    "scroll/06-05-003.png",
+    "scroll/06-05-004.png",
+    "scroll/06-05-005.png",
+    "scroll/06-05-006.png",
+    "scroll/06-05-007.png",
+    "scroll/06-05-008.png",
+    "scroll/06-05-009.png",
+    "scroll/06-05-010.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-05",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 10,
+    "completedAt": "2026-11-17",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-17",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-17"
+  },
+  "sourcePrintedPages": "319-320",
+  "sourcePhysicalPages": "967-968"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "09-03",
+  "scope": "Part A candidate dialogue synchronization and visual equation labels only",
+  "sourceChapter": "제9장 분산투자기법",
+  "sourceTopic": "Topic 03 최적증권의 선택 원리",
+  "sourcePage": "인쇄 pp.440–443 (PDF 물리 pp.1346–1349)",
+  "sourceDetails": null,
+  "cuts": [
+    {
+      "cut": "09-03-003",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "투자 만족도(효용)는 기대수익률이 높을수록 커지고, 위험이 클수록 줄어드는 공식으로 계산해."
+        }
+      ],
+      "labels": [
+        "U = E(R) − 0.5Cσ²"
+      ]
+    },
+    {
+      "cut": "09-03-005",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "이 모형의 예시 값으로 계산하면 최적 위험자산 비중은 약 69.8%야."
+        }
+      ],
+      "labels": [
+        "w*=(E(Ra)−Rf)/(Cσa²)",
+        "(.16−.05)/(7×.15²)=0.698"
+      ]
+    }
+  ]
+}

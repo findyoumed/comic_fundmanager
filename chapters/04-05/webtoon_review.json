@@ -1,8 +1,16 @@
-﻿{
-    "mobile_readability":  "passed",
-    "scroll_flow":  "passed",
-    "character_consistency":  "passed",
-    "source_accuracy":  "passed",
-    "naver_export_check":  "passed",
-    "notes":  "5개 PNG를 001부터 005까지 순서대로 확인하고 690px JPG 모바일 미리보기를 검토했다. 근본적 분석 예제의 1.5%+2.5%+1.0%=5.0%를 원전과 대조했고 교재 예제로 표시했다. 시장공통예측치의 채권 수익률곡선·주식 배당할인모형·PER 역수와 GARCH 위험 추정 구분을 확인했다. 승인 캐릭터 참조와 네이버 업로드 규격(690px, JPG, 파일별 5MB 및 회차별 50MB)을 확인했다."
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": "5개 PNG를 001부터 005까지 순서대로 확인하고 690px JPG 모바일 미리보기를 검토했다. 근본적 분석 예제의 1.5%+2.5%+1.0%=5.0%를 원전과 대조했고 교재 예제로 표시했다. 시장공통예측치의 채권 수익률곡선·주식 배당할인모형·PER 역수와 GARCH 위험 추정 구분을 확인했다. 승인 캐릭터 참조와 네이버 업로드 규격(690px, JPG, 파일별 5MB 및 회차별 50MB)을 확인했다.",
+  "sourceMappingClarification": {
+    "verifiedAt": "2026-11-28",
+    "activePdf": "../../책_투자자산운용사_p1195.pdf",
+    "pdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "printedPages": "212–213",
+    "physicalPages": "859–860",
+    "note": "Legacy review notes are retained. Active mapping uses the selected p1195 PDF and CHAPTER_04_SOURCE_CROSSWALK.md."
+  }
 }

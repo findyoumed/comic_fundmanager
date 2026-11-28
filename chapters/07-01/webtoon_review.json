@@ -1,0 +1,188 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "cuts_reviewed": {
+    "07-01-001": {
+      "source_text": "script and labels visually checked",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-01-002": {
+      "source_text": "script and labels visually checked",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-01-003": {
+      "source_text": "script and labels visually checked",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-01-004": {
+      "source_text": "script and labels visually checked",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-01-005": {
+      "source_text": "script and labels visually checked",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-01-006": {
+      "source_text": "script and labels visually checked",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-01-007": {
+      "source_text": "script and labels visually checked",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    }
+  },
+  "notes": "2026-11-20: seven cuts reviewed in sequential 390px contact sheet; first candidates for 003 and 007 were rejected and preserved; selected revisions checked against approved source script and chapter source map. Exported JPGs re-opened at 690px width; each below 5MB and episode below 50MB.",
+  "sequence_composition_review": {
+    "cuts_001_007": "passed: establishing dialogue, overhead ledger, physical path analogy, comparison-room scene, portfolio-folder action, corridor walk, report handoff. Panel structures vary; no rejected poster candidate promoted."
+  },
+  "noNewArtAudit": {
+    "mode": "frozen-art-reconciliation",
+    "status": "passed",
+    "reviewedAt": "2026-11-28",
+    "artworkChanged": false,
+    "sourceReviewBasis": "Direct visual inspection of the available source scan image 1018.png (printed p.370) and all seven current PNGs; text and story beats reconciled to the frozen lettering. All seven generated 390px previews were inspected in sequence.",
+    "sourceImagePath": "책_투자자산운용사_p1476/1018.png",
+    "sourceImageSha256": "0d4c54175b8b25ed84c0c29f74b826dc6510aeadbda02aabe35516f59e34bfc2",
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "visibleTextTranscribedFromFrozenArt": true,
+    "perCut": {
+      "07-01-001": {
+        "sourcePage": "Printed p.370; available scan image 1018.png",
+        "sourceClaims": [
+          "A favorable result alone does not establish investment skill; source page introduces performance evaluation and its seven stages."
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "narrativeProgression": "Certificate display leads to the student questioning whether a good outcome proves skill.",
+        "sequentialPanelBeats": 2,
+        "pngSha256": "fe1d2ab0e232006f890a5662e9a54b5e0c30e65252f8ef6ff561125e6c718b33",
+        "jpgSha256": "53bdcb48c2725bcc018eb537a68c99cdc4c13a3d6fa67000779cf1b432835185",
+        "mobile390Sha256": "a214aa324093372af2ba1f7f2fcd4a14d6c8ec85731a629ec88f3f0335e81009"
+      },
+      "07-01-002": {
+        "sourcePage": "Printed p.370; available scan image 1018.png",
+        "sourceClaims": [
+          "Stage 1 is accounting treatment, including asset valuation and accrual accounting."
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "narrativeProgression": "The ledger is aligned before the characters create comparable figures.",
+        "sequentialPanelBeats": 4,
+        "pngSha256": "4217ec1338adf76c98dd56fcc8d91e657910f9e0de36c682e5c22242ccc9ff2f",
+        "jpgSha256": "2f30d5e68032bda1bb5abf4bd2aaaefbb8cbe2f35bef105f0b850f2624b3450e",
+        "mobile390Sha256": "507e5c6bd674f665a18bcd217c2962bc2ef7bc00f5c28a82dafbfe871e1242a7"
+      },
+      "07-01-003": {
+        "sourcePage": "Printed p.370; available scan image 1018.png",
+        "sourceClaims": [
+          "Stages 2 and 3 measure return and risk; return includes amount-weighted and time-weighted measures, while risk includes absolute and relative measures."
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "narrativeProgression": "A map and stepping-stone path lead to measuring both return and risk.",
+        "sequentialPanelBeats": 3,
+        "pngSha256": "b8381bca59cd102d3bbad777781da408f744783e30901ae87cf87bee088b26ed",
+        "jpgSha256": "6ac5be133e6ecdd823d45266898fd4e1a234a4878edac687e013f0cae9a23193",
+        "mobile390Sha256": "2bd63f7c88098cc5ce4ce64ef3bef8a07057b823e4200c3bc48d2a2a46513348"
+      },
+      "07-01-004": {
+        "sourcePage": "Printed p.370; available scan image 1018.png",
+        "sourceClaims": [
+          "Stage 4 compares performance with benchmarks and peer groups."
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "narrativeProgression": "The teacher presents a comparison standard and the student weighs two reference books.",
+        "sequentialPanelBeats": 3,
+        "pngSha256": "3c4b3ea103597b9bd6ada87336dd60bc90011c6cc3512f590f8a4be56daf43ee",
+        "jpgSha256": "52846b530f197c9f5b8c48d5d77fbde1b1481e55d5e87ba254e8d61e3466b62a",
+        "mobile390Sha256": "995a712fdbc5b193851863c81d8f2ffe5a02c61a0ff3b9bbea440791742b084d"
+      },
+      "07-01-005": {
+        "sourcePage": "Printed p.370; available scan image 1018.png",
+        "sourceClaims": [
+          "Stage 5 analyzes portfolio characteristics and performance factors; quantitative analysis can still appear in later stages."
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "narrativeProgression": "The portfolio folder opens to characteristic and performance-factor analysis.",
+        "sequentialPanelBeats": 4,
+        "pngSha256": "432e3076c3acfa2271334efca444f2bb99fa0f2a06d2b7c9fed25d84e1659d9a",
+        "jpgSha256": "5adbc8f30413038f755de4d1d144b66f7033a16c35bb8d5567036a55f6de229b",
+        "mobile390Sha256": "849a45733ee58892f2f34897b2b579d8741e47d99692c28c2f3efae211664fed"
+      },
+      "07-01-006": {
+        "sourcePage": "Printed p.370; available scan image 1018.png",
+        "sourceClaims": [
+          "Stage 6 qualitatively examines the investment process; one period of performance alone does not prove skill."
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "narrativeProgression": "The characters move from result review to inspecting the manager?s decision process.",
+        "sequentialPanelBeats": 3,
+        "pngSha256": "f65e1e2f0f1fc7041eb1a89c71b723b0377af33bee9bbb25bc8c39c17a6554a1",
+        "jpgSha256": "2b943664ce67fb4c114a8b876714e3e9ee003d95cd09f35ab7463c5d7007400f",
+        "mobile390Sha256": "df7553f392e4424e6808d1469bf32daa52edf3088abfd6f6e2a6f02b4187ceb7"
+      },
+      "07-01-007": {
+        "sourcePage": "Printed p.370; available scan image 1018.png",
+        "sourceClaims": [
+          "Stage 7 reports evaluation results periodically; the source classifies stages 1-4 as quantitative and 5-7 as qualitative aspects."
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "narrativeProgression": "The teacher hands over a periodic report and the group moves to the next accounting topic.",
+        "sequentialPanelBeats": 4,
+        "pngSha256": "424ff5f78db7209578c8867e8c026abe48316c6adf15f353d6a8cd4761afda01",
+        "jpgSha256": "8e111e78a1b6b17c1a65ff4c695695973ea093187ec7e6c3bef35a7781754a0e",
+        "mobile390Sha256": "89e59597efa4c2c2993ce1caa24470dbffffc5a29a540134c0e5b2b9a3d5a130"
+      }
+    }
+  }
+}

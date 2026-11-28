@@ -1,0 +1,16 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": "11 actual 690x1035 JPGs exported and visually checked as a 390px mobile contact sheet on 2026-11-19. All formula signs, dialogue, labels, sequence and character costumes checked. Source pages printed346-347/current physical994-995 and Topic14 boundary physical996/printed348 were visually checked. Put-call parity terminal values checked in both cases; present value B distinguished from maturity K. Textbook simple-period discount gives B=198.0198 and p=2.02; annual effective compounding gives B=198.048547 and p=2.048547, displayed as p?2.05; distinction is discount basis, not rounding. First 001 candidate incorrectly showed K for all maturity outcomes; rejected and preserved, corrected candidate shows both ST?K and ST<K cases.",
+  "reviewedAt": "2026-11-19",
+  "reviewedViewportWidthPx": 390,
+  "actualJpgCount": 11,
+  "actualJpgDirectory": "upload_ready/naver_challenge/06-13",
+  "sourceEvidence": "chapters/06-13/source_review.md; sources/chapter06-topics13-14-map.json",
+  "rejectedCandidates": [
+    "06-13-001"
+  ]
+}

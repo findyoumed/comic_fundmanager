@@ -11,3 +11,7 @@
 - 인쇄 p.204: 자산운용조직의 변화, 집단운용체계, 패시브·액티브 구분
 - 인쇄 p.205: 현대 운용전략 특징, 자산운용 과정 순서
 - PDF 물리 pp.1049–1050
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

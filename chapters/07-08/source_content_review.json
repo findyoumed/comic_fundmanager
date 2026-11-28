@@ -1,0 +1,436 @@
+{
+  "episode": "07-08",
+  "status": "passed",
+  "reviewedAt": "2026-11-28",
+  "sourceEvidence": "The existing freshAudit records direct inspection of p1476 scan PNGs for printed pp.389-390 / physical pp.1037-1038. Requested p1476 PDF is absent; claim review relies on the scans, existing episode review, and current scripts/storyboards.",
+  "sourcePdfAvailable": false,
+  "printedPages": [
+    389,
+    390
+  ],
+  "physicalPages": [
+    1037,
+    1038
+  ],
+  "cuts": [
+    {
+      "cut": "07-08-001",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476/1037.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "P는 포트폴리오 수익률, B는 기준지표 수익률, M은 시장지수 수익률이다. S=B−M은 스타일 효과, A=P−B는 종목선택 효과이며 P−M=S+A다.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "ba8a029666f1d83d4e232ab5678250a05c756f39334d4fde5c65a64917d5dd6f",
+      "jpgSha256": "1656bff6b886af3733ff3579cccf64bdd2d36933bdbe327e533421af5594c784",
+      "mobile390Sha256": "3298e604874f16c84f49883c8bb452b46c2c5b12355a3317b9e7460ecbae22b4",
+      "sourceScanSha256": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    {
+      "cut": "07-08-002",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476/1037.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "성과분해식은 P=M+(B−M)+(P−B)=M+S+A다.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "c5ed938caaff2b0f6600e3c4caff24f1861499dcde15482213d337ca94536c4d",
+      "jpgSha256": "38d89d99be59ee31d746e4bf2059797a0b0c45eb9dfb8364b4a2adcbc991fede",
+      "mobile390Sha256": "4d3f701a121a195274236046f538fc8ea38fc4b815849238ce4d6fc523ab1f8c",
+      "sourceScanSha256": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    {
+      "cut": "07-08-003",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476/1037.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "S=B−M; B is benchmark return and M is market-index return.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "d32c32b59cfa18db97d610fde0bb09cae3cfca7ea1b31fa3e5596d5794b3f4fc",
+      "jpgSha256": "dca7c03f030e99d4ada9cd58f6336e77c0c831a7ed2f60792b71072e1ab7559b",
+      "mobile390Sha256": "5c4f7acc808219af7e537dde12511c4e28ab1311051b80c1049e5c43143176ff",
+      "sourceScanSha256": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    {
+      "cut": "07-08-004",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476/1037.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "A=P−B; P is portfolio return and B benchmark return.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "ff4467fcb7180610be80487cc4c9318250ce90e6de67299e246f80361024970d",
+      "jpgSha256": "ee382b056259f543b9502d23e49dd4de6b8028bf68fd70cd1367235e8f9c33b5",
+      "mobile390Sha256": "db2d40caa428b784a041e31c969b79c3a2f9537c7acdffe612227053669cd1f3",
+      "sourceScanSha256": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    {
+      "cut": "07-08-005",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476/1037.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "B=M이면 S=B−M=0이며 A는 별도로 계산한다.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "b0bbfb47e04b6c38068730de40add63598e42d8260446b18241e79837356cc97",
+      "jpgSha256": "7fafd6d31c365f8ac39e7e6c5ed1acb8ed27c4290e8ec9694451f3db7be7a27c",
+      "mobile390Sha256": "c28d8c9fb2d9418e3079810bea49bb22dc0cc23f681f4afa8a38bbb1c51528ad",
+      "sourceScanSha256": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    {
+      "cut": "07-08-006",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476/1037.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Index fund benchmark B is market index M, so S=B−M=0.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "5ab83fa999fd8655b16069ef80fb8f0fd237ccfbf06c87011674f776370da1c2",
+      "jpgSha256": "792b58c156ae1b5bb606d3b713bf95c578b33da2078d4a69e437eb75b026fb18",
+      "mobile390Sha256": "0af37ebdef15408f4d9a4bcc3b74411c4dc49d7cb604d9c2807af2c37f3d0f69",
+      "sourceScanSha256": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    {
+      "cut": "07-08-007",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476/1037.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "For index fund P=B, hence A=P−B=0.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "2df54e5466a0c7e7fe2df9672766c6ac2e75356d0994819710ba0c46aa105f2c",
+      "jpgSha256": "bb697c7b7f51b85e92a787ef9a54ae9390aaf7f03b451e8dd144075c4d7b8d47",
+      "mobile390Sha256": "0fad38bb5641ba5d40ec14c32e0f20d6b13630d3fe5c33dc718e11b5256d4e1f",
+      "sourceScanSha256": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    {
+      "cut": "07-08-008",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476/1037.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "An active fund benchmark equal to the market index yields B=M and S=0, meaning no style investment.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "a9da6705f42466f01612c98ee0b242d8dc3fbde24770a064773076dc380fcea6",
+      "jpgSha256": "1648ab5cd4d0c2eec006c4a6df5a407aeed08e562504dead88f70510f9eadec9",
+      "mobile390Sha256": "c733be09b39b6b8e518670ad3eaf7c77b2971739be4a41d62eeaa0ed725adb33",
+      "sourceScanSha256": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    {
+      "cut": "07-08-009",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476/1037.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "From P−M=S+A, a positive style effect can exceed a negative selection effect, leaving positive total excess return.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "b31f8893b5a653808426e4516d8e25706f41b71f478366ef228881875cb25914",
+      "jpgSha256": "d8998cc3177d522bdf2e2f6422a8b19b921bf56ea2305534927a8f8ea234b113",
+      "mobile390Sha256": "a19602e7b9e0b6ff9b2f02b64eedbd1d027df4b5686d7ddd8df4da0ff26d7965",
+      "sourceScanSha256": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    {
+      "cut": "07-08-010",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476/1037.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "P=M implies P−M=0, therefore S+A=0; individual terms need not each be zero.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "df231c9cd25f599fb244fecf21731aa6a387637ebf07ca87843a7a7285f3bd14",
+      "jpgSha256": "99cd0ec2e7fccec8fa6c21ebecffef369b1ff93c3591daedf2fc13bd617c6a50",
+      "mobile390Sha256": "a9c7707e8bfac2deee417fb5b063aa0295530570807b46a89953f172a3f1ef05",
+      "sourceScanSha256": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    {
+      "cut": "07-08-011",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476/1037.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "The statement that an index fund can have positive selection effect is false because P=B and A=0.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "41a32a1d7ace379c10e2eeb1da98b0987164d106be477a641defeb988f3156c9",
+      "jpgSha256": "960a68edc7da91761237d7093419504f9c97264e796bb44a3875eecba31bdfbb",
+      "mobile390Sha256": "4fbca22517fb0129ef469151bc985db97016afa4ed58e983e532c84774101b95",
+      "sourceScanSha256": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    {
+      "cut": "07-08-012",
+      "sourcePage": "printed p.390",
+      "sourcePhysicalPage": 1038,
+      "sourceScan": "책_투자자산운용사_p1476/1038.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Jensen alpha indicates stock-selection ability but cannot distinguish market-timing ability.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "8ec4709a79de60a456b60dbdb0a24c3243d27806ea53cae41b229f041d3b65a0",
+      "jpgSha256": "24dfef83668cfdd92ca34a517c697fc1ef0d843be398736e7ac678e94fa4355d",
+      "mobile390Sha256": "5ea7a5f64270d49b891a887047eaf1e7af64c99f58382de0874b014f947f6db8",
+      "sourceScanSha256": "b9e5a54322a114fcbef519fdf108e5c34c0a9bd9e06e671a187ec2645ecd68f4"
+    },
+    {
+      "cut": "07-08-013",
+      "sourcePage": "printed p.390",
+      "sourcePhysicalPage": 1038,
+      "sourceScan": "책_투자자산운용사_p1476/1038.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "RP=fund return, Rf=risk-free return, RB=benchmark return; RB−Rf is benchmark excess return over risk-free.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "799524bee6697ef47e06f7a70994685384b958e43c447e9148d9f1546d77b069",
+      "jpgSha256": "0623d80e9f407d5f4d4587887c3da76d197f51c71e91ce61461d32df55134e1c",
+      "mobile390Sha256": "9ad2e9b3db92d355e8081f4473a4ee6ec4edef4056bee430c802a779090314eb",
+      "sourceScanSha256": "b9e5a54322a114fcbef519fdf108e5c34c0a9bd9e06e671a187ec2645ecd68f4"
+    },
+    {
+      "cut": "07-08-014",
+      "sourcePage": "printed p.390",
+      "sourcePhysicalPage": 1038,
+      "sourceScan": "책_투자자산운용사_p1476/1038.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Treynor–Mazuy uses a squared benchmark excess-return term to explain market-timing ability; the ability’s contribution is not measured.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "094a2838e131a2462b71663a92d9ffbc6cb2ea4f454e87ce7a4c59c9d73eb8ac",
+      "jpgSha256": "e73f4b37f2f4a2b34f980822f39f5f4f63ba51ed2161f6bea6d33338cc618045",
+      "mobile390Sha256": "5f5886f5b308ba392db383c47811e153072c16963eeb2c35482f2d5e0e3aa058",
+      "sourceScanSha256": "b9e5a54322a114fcbef519fdf108e5c34c0a9bd9e06e671a187ec2645ecd68f4"
+    },
+    {
+      "cut": "07-08-015",
+      "sourcePage": "printed p.390",
+      "sourcePhysicalPage": 1038,
+      "sourceScan": "책_투자자산운용사_p1476/1038.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Henriksson–Merton uses the option-style Max(0,RB−Rf) term to model market-timing ability.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "9ad5b18d5d54b28f77e355e9ac3bc28dca1ace43405c56cb6bff8079b17cc9c8",
+      "jpgSha256": "0e3fbcbead6dc879885b3882f62e4f4262c4157a523d72d870caa189d9233585",
+      "mobile390Sha256": "cd69d63d6aab2cf2cba1c1d0130ca2dbe2186efb5f8489af98bf923413a78748",
+      "sourceScanSha256": "b9e5a54322a114fcbef519fdf108e5c34c0a9bd9e06e671a187ec2645ecd68f4"
+    },
+    {
+      "cut": "07-08-016",
+      "sourcePage": "printed p.390",
+      "sourcePhysicalPage": 1038,
+      "sourceScan": "책_투자자산운용사_p1476/1038.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "TM and HM can indicate existence of market-timing ability but cannot measure its contribution to performance.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "62ad4f420a1575e26780d88c5d2f2b5e20ca11d7aa4315c1cc71c29e8219d6a2",
+      "jpgSha256": "98e81bf8847a15026275920c47c9a497fe77a574d420e38473c1e763e3dbb1e1",
+      "mobile390Sha256": "f95e37e44221ed5c6baa38584f02ffe6e64275f4d108183ae46a103d84ebdf18",
+      "sourceScanSha256": "b9e5a54322a114fcbef519fdf108e5c34c0a9bd9e06e671a187ec2645ecd68f4"
+    },
+    {
+      "cut": "07-08-017",
+      "sourcePage": "printed p.390",
+      "sourcePhysicalPage": 1038,
+      "sourceScan": "책_투자자산운용사_p1476/1038.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "αp>0 indicates stock-selection ability; γp>0 indicates market-timing ability.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "75809fd8cee5331567c2d721cac193e6e014a134a547a9498a20f2721d7b2c1d",
+      "jpgSha256": "b1f2620a2897e1420eae8612c9120d58799973d6331317cf3cf39da9d7c97dd8",
+      "mobile390Sha256": "1b7b5fd3c1c58b699c71110d275aca149b07c0f00635b4f4b7d386c7796348df",
+      "sourceScanSha256": "b9e5a54322a114fcbef519fdf108e5c34c0a9bd9e06e671a187ec2645ecd68f4"
+    },
+    {
+      "cut": "07-08-018",
+      "sourcePage": "printed p.390",
+      "sourcePhysicalPage": 1038,
+      "sourceScan": "책_투자자산운용사_p1476/1038.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Virtual portfolios can measure the existence and contribution of both selection and timing ability.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "c199342937d83b68b41657db0ab9f493d0a3119e06ca56a2036373f1245ffe96",
+      "jpgSha256": "9408b12c769a4d172352d0fd8a535ae23f1c9a46d5653b3b48b29d86f431d70d",
+      "mobile390Sha256": "031dcb48a241ca0745159362abfadbf8c8b030968da44adb2fc0717c016c5576",
+      "sourceScanSha256": "b9e5a54322a114fcbef519fdf108e5c34c0a9bd9e06e671a187ec2645ecd68f4"
+    },
+    {
+      "cut": "07-08-019",
+      "sourcePage": "printed p.390",
+      "sourcePhysicalPage": 1038,
+      "sourceScan": "책_투자자산운용사_p1476/1038.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Printed p.390 equation contains γp(RB−Rf)^2; source identifies Treynor–Mazuy and marks the HM statement ④ wrong.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "sequentialPanelBeats": 2,
+      "pngSha256": "eb858b4a732cec231cbbfd38092a0422bc240f085d78c862afe0df82e37f704a",
+      "jpgSha256": "325b3dd96b0c429c5252a01c9a8f452457ea4e00650114679e327d2b2d87157b",
+      "mobile390Sha256": "7f959dafbc9612b4830f305db48d801b002ffc1e85c2bb259c7d3ff7fa2fa17c",
+      "sourceScanSha256": "b9e5a54322a114fcbef519fdf108e5c34c0a9bd9e06e671a187ec2645ecd68f4"
+    }
+  ],
+  "uncoveredSourceClaims": []
+}

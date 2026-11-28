@@ -1,19 +1,61 @@
-﻿{
-    "format":  "naver-webtoon-vertical-scroll",
-    "episode":  "08-01",
-    "mobile_readability":  "passed",
-    "scroll_flow":  "passed",
-    "character_consistency":  "passed",
-    "source_accuracy":  "passed",
-    "naver_export_check":  "passed",
-    "notes":  [
-                  "Three sequential vertical-scroll segments are saved and numbered.",
-                  "Episode title appears only once, in segment 001; segments 002 and 003 omit it.",
-                  "Character designs were visually compared with chapters/14/014.png.",
-                  "Current Naver export requirements still need verification.",
-                  "All three segments previewed stacked at 375px mobile width; dialogue remains readable.",
-                  "Printed pp.402–403 were visually checked: Topic 1 covers supply-demand stability, AD-AS/IS-LM, market classification, and Walras\u0027s law.",
-                  "The earlier generic artwork is preserved under scroll/draft-v1/; active scroll cuts now match Topic 1 source content.",
-                  "업로드용 JPG 가로 690px, 파일당 5MB 이하, 회차당 50MB 이하를 확인했다. 네이버웹툰 공식 도전만화 안내 기준."
-              ]
+{
+  "format": "naver-webtoon-vertical-scroll",
+  "episode": "08-01",
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": [
+    "Three sequential vertical-scroll segments are saved and numbered.",
+    "Episode title appears only once, in segment 001; segments 002 and 003 omit it.",
+    "Character designs were visually compared with chapters/14/014.png.",
+    "All three segments previewed stacked at 375px mobile width; dialogue remains readable.",
+    "Printed pp.402–403 were visually checked: Topic 1 covers supply-demand stability, AD-AS/IS-LM, market classification, and Walras's law.",
+    "The earlier generic artwork is preserved under scroll/draft-v1/; active scroll cuts now match Topic 1 source content.",
+    "업로드용 JPG 가로 690px, 파일당 5MB 이하, 회차당 50MB 이하를 확인했다. 네이버웹툰 공식 도전만화 안내 기준.",
+    "2026-11-27: Current 390px previews visually inspected; current PNG hashes bound to this review.",
+    "2026-11-27: Official Naver Challenge specs rechecked: 690px width; JPG/GIF; <=5MB each and <=50MB per episode."
+  ],
+  "status": "reviewed; frozen artwork aligned to scripts/storyboards; 390px and exported JPGs passed",
+  "noNewArtAudit": {
+    "reviewedAt": "2026-11-27",
+    "artworkChanged": false,
+    "pngSha256": {
+      "08-01-001": "8d0ba316ae0745e8c5f6f7e89c89b713cb8ab6428e1f840acf4354e8348e2582",
+      "08-01-002": "4a0fc437326d09770af68a98983d1aac0a48de0abc5d2fcbf31178e8f24e7907",
+      "08-01-003": "970cd5dd59b764ad31957612909f1308b18eff8138653c8f00635cac971bdef0"
+    },
+    "mobile390": {
+      "08-01-001": {
+        "path": "chapters/08-01/review_390/08-01-001.jpg",
+        "sha256": "eabd71ff5a83dfdfd030d12b4a4e8c2af1f7e7d8f040a13477bd0678b829bf49",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-01-002": {
+        "path": "chapters/08-01/review_390/08-01-002.jpg",
+        "sha256": "c5b1f32730c76758d308f78ef0ce9556f2ba33426746690de9d02595d65e3fdf",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-01-003": {
+        "path": "chapters/08-01/review_390/08-01-003.jpg",
+        "sha256": "1e75f88b7c41cc4762535687f9922d838b4c5e8848900312d372c5690e306a11",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      }
+    },
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true
+  },
+  "publicationStatus": {
+    "state": "passed",
+    "jpgCount": 3,
+    "manifestRows": 3,
+    "completedAt": "2026-11-27"
+  }
 }

@@ -1,17 +1,67 @@
-﻿{
-    "format":  "naver-webtoon-vertical-scroll",
-    "episode":  "08-06",
-    "mobile_readability":  "passed",
-    "scroll_flow":  "passed",
-    "character_consistency":  "passed",
-    "source_accuracy":  "passed",
-    "naver_export_check":  "passed",
-    "notes":  [
-                  "대본과 새 세로 컷을 원전 인쇄 페이지와 PDF 물리 페이지에서 대조했다.",
-                  "375px 모바일 폭의 세로 미리보기를 확인했다.",
-                  "인물 외형을 승인 기준 이미지 chapters/14/014.png와 대조했다.",
-                  "회차 제목은 첫 컷에만 배치했다.",
-                  "네이버웹툰 업로드 규격 검증은 남아 있다.",
-                  "업로드용 JPG 가로 690px, 파일당 5MB 이하, 회차당 50MB 이하를 확인했다. 네이버웹툰 공식 도전만화 안내 기준."
-              ]
+{
+  "format": "naver-webtoon-vertical-scroll",
+  "episode": "08-06",
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": [
+    "대본과 새 세로 컷을 원전 인쇄 페이지와 PDF 물리 페이지에서 대조했다.",
+    "375px 모바일 폭의 세로 미리보기를 확인했다.",
+    "인물 외형을 승인 기준 이미지 chapters/14/014.png와 대조했다.",
+    "회차 제목은 첫 컷에만 배치했다.",
+    "업로드용 JPG 가로 690px, 파일당 5MB 이하, 회차당 50MB 이하를 확인했다. 네이버웹툰 공식 도전만화 안내 기준.",
+    "2026-11-27: Current 390px previews visually inspected; current PNG hashes bound to this review.",
+    "2026-11-27: Official Naver Challenge specs rechecked: 690px width; JPG/GIF; <=5MB each and <=50MB per episode."
+  ],
+  "status": "reviewed; frozen artwork aligned to scripts/storyboards; 390px and exported JPGs passed",
+  "noNewArtAudit": {
+    "reviewedAt": "2026-11-27",
+    "artworkChanged": false,
+    "pngSha256": {
+      "08-06-001": "df3f1a6f7257ff697cc21199f111c8a11c845ba4df8ad016c7232b7d4fea8d04",
+      "08-06-002": "faa328caff8f43cc84f4d48f0f8326e64ffba5be2b23d8ee0641caa3e423906b",
+      "08-06-003": "ed92ed2f7f068a1dd87b6c02148a0f7fdb2900af6f698395484669e7e83855d0",
+      "08-06-004": "06df6d07e5f5a0b2341874cc9d0cb6ab2251bf053014e94f9eaa65b6a094b1eb"
+    },
+    "mobile390": {
+      "08-06-001": {
+        "path": "chapters/08-06/review_390/08-06-001.jpg",
+        "sha256": "6a0712430ce2e8760e025089be1441af43d8157c81b82b2a16dfa0a2fc555598",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-06-002": {
+        "path": "chapters/08-06/review_390/08-06-002.jpg",
+        "sha256": "c3abcde34a447577a0579af95dbd994c9bfca5a493df4988ee3cef415d7a5159",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-06-003": {
+        "path": "chapters/08-06/review_390/08-06-003.jpg",
+        "sha256": "196682e22303e3fb1ef75ef5ceb9b728cab07bbb400a3eb3e6d59cdb08ed9045",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-06-004": {
+        "path": "chapters/08-06/review_390/08-06-004.jpg",
+        "sha256": "4c4a6e24e3ed3df7588b43d261a5a13cf440f09f915b8058b8dac2d7dbb8257d",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      }
+    },
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true
+  },
+  "publicationStatus": {
+    "state": "passed",
+    "jpgCount": 4,
+    "manifestRows": 4,
+    "completedAt": "2026-11-27"
+  }
 }

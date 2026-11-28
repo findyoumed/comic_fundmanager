@@ -1,0 +1,151 @@
+﻿{
+    "id":  "06-04",
+    "title":  "선물(Futures)거래의 경제적 기능",
+    "sourceChapter":  "제3과목 제6장 파생상품투자운용/투자전략",
+    "sourceTopic":  "Topic 04 선물(Futures)거래의 경제적 기능",
+    "sourcePage":  "Printed pp. 317-318 / p1195 physical PDF pp. 965-966",
+    "sourceDetails":  "Visually checked the full Topic 04 passage on p1195 physical pp.965-966 (printed pp.317-318). Physical p.967 begins Topic 05, printed p.319. Verified futures economic functions, exporter/importer hedge directions, margin example, off-balance wording, and F/S definitions directly against the PDF.",
+    "goal":  "선물시장의 경제적기능을 구분하고 헤지방향·교재의콘탱고정의·회계서술의적용범위를 설명한다.",
+    "conflict":  "선물시장기능을 모두 수익증가라고 생각하는 초보가 위험과 가격정보·회계구분을배운다.",
+    "explanation":  "# 선물거래의 경제적 기능 해설\n\n원전은 `책_투자자산운용사_p1195.pdf` 물리 pp.965–966, 인쇄 pp.317–318이다. 물리 p.967에서 Topic 05 인쇄 p.319의 시작을 확인했다. 교재는 선물거래의 기능으로 위험 전가, 가격 발견, 효율성 증대, 거래비용 절감을 설명한다.\n\n달러를 받을 수출업자는 환율 하락위험에 대해 매도헤지, 달러를 지급할 수입업자는 환율 상승위험에 대해 매수헤지를 하는 사례로 방향을 구분한다. 가격 발견은 시장 참가자의 예상과 정보가 가격에 반영되는 기능으로 소개하며 미래 실현가격 보장으로 묘사하지 않는다. 차익거래는 시장가격과 이론가격의 괴리를 줄여 효율성을 높이는 기능에 연결한다.\n\n계약금액 1억원과 개시증거금률 15%, 증거금 1,500만원은 교재 예제의 가정으로 표시한다. 낮은 증거금이 전체 계약의 가격위험을 없애거나 수익을 보장하지 않는다.\n\n인쇄 p.318의 부외거래와 주석 기재 설명은 교재가 제시한 표현 범위 안에서 다룬다. 원전 밖 현행 기준 보완은 덧붙이지 않는다. 이 Topic의 콘탱고·백워데이션은 교재가 비교한 선물가격 F와 현물가격 S의 관계로 설명한다. F\u003eS는 콘탱고, F\u003cS는 백워데이션이다. 서로 다른 만기 계약의 가격 곡선으로 바꿔 표현하지 않는다.\n",
+    "cuts":  [
+                 {
+                     "title":  "선물시장은 어떤 일을 할까",
+                     "source":  "Printed p.317 / p1195 physical p.965",
+                     "scene":  "누나가 지난 회차의 계약 장치를 접고 경제적기능 지도 네 칸을 펼친다.",
+                     "dialogue":  [
+                                      {
+                                          "speaker":  "누나",
+                                          "text":  "계약이 어떻게 작동하는지 봤으니, 시장에서 어떤 역할을 하는지 나눠 보자."
+                                      }
+                                  ],
+                     "labels":  [
+                                    "위험 전가",
+                                    "가격 발견",
+                                    "효율성 증대",
+                                    "거래비용 절감"
+                                ],
+                     "constraints":  "Use only claims supported by the authorized textbook PDF. Keep textbook examples labeled. Do not imply guaranteed profit or zero risk."
+                 },
+                 {
+                     "title":  "가격위험을 옮기는 헤지",
+                     "source":  "Printed pp.317-318 / p1195 physical pp.965-966",
+                     "scene":  "달러를 받을 수출업자와 달러를 지급할 수입업자를 나란히 보여준다. 방향은 말풍선별로 분리한다.",
+                     "dialogue":  [
+                                      {
+                                          "speaker":  "여자 친구",
+                                          "text":  "달러를 받을 수출업자는 매도헤지, 지급할 수입업자는 매수헤지로 구별하네."
+                                      }
+                                  ],
+                     "labels":  [
+                                    "교재 예시",
+                                    "수출업자: 달러 수취 → 매도헤지",
+                                    "수입업자: 달러 지급 → 매수헤지"
+                                ],
+                     "constraints":  "Use only claims supported by the authorized textbook PDF. Keep textbook examples labeled. Do not imply guaranteed profit or zero risk."
+                 },
+                 {
+                     "title":  "가격 발견",
+                     "source":  "Printed p.317 / p1195 physical p.965",
+                     "scene":  "미래 거래를 바라보는 여러참가자의정보가선물시장가격으로모이는개념도. 미래실현가격과같다고그리지않는다.",
+                     "dialogue":  [
+                                      {
+                                          "speaker":  "누나",
+                                          "text":  "시장의 경쟁으로 형성된 가격에 참가자들의 미래 예상이 반영되는 거야."
+                                      }
+                                  ],
+                     "labels":  [
+                                    "미래 예상과 정보 반영",
+                                    "예상은 미래 실현가격의 보장이 아님"
+                                ],
+                     "constraints":  "Use only claims supported by the authorized textbook PDF. Keep textbook examples labeled. Do not imply guaranteed profit or zero risk."
+                 },
+                 {
+                     "title":  "차익거래와 효율성",
+                     "source":  "Printed pp.317-318 / p1195 physical pp.965-966",
+                     "scene":  "현물가격과선물이론가격관계가어긋난그림에서거래를거쳐괴리가줄어드는개념도. 임의숫자금지.",
+                     "dialogue":  [
+                                      {
+                                          "speaker":  "여자 친구",
+                                          "text":  "교재는 차익거래가 가격 관계의 괴리를 줄이는 기능과 연결된다고 설명하네."
+                                      }
+                                  ],
+                     "labels":  [
+                                    "시장가격과 이론가격의 괴리",
+                                    "차익거래 → 괴리 축소",
+                                    "효율성 증대"
+                                ],
+                     "constraints":  "Use only claims supported by the authorized textbook PDF. Keep textbook examples labeled. Do not imply guaranteed profit or zero risk."
+                 },
+                 {
+                     "title":  "적은 증거금과 거래비용",
+                     "source":  "Printed p.317 / p1195 physical p.965",
+                     "scene":  "계약금액1억원/개시증거금1500만원/15%는예시가정임을큰상단배지로표시한다. 아래기존보유현물과선물매도방식을비교하되수익보장금지.",
+                     "dialogue":  [
+                                      {
+                                          "speaker":  "누나",
+                                          "text":  "낮은 증거금이나 선물매도 같은 비용상 이점이 있긴 해. 하지만 손실위험이 작다는 뜻은 절대 아니야."
+                                      }
+                                  ],
+                     "labels":  [
+                                    "예시 가정: 계약금액 1억원",
+                                    "개시증거금률 15% → 1,500만원",
+                                    "현행 상품 규격을 뜻하지 않음"
+                                ],
+                     "constraints":  "Use only source-supported claims. Label these numbers as example assumptions, not current product specifications. Do not imply guaranteed profit or zero risk."
+                 },
+                 {
+                     "title":  "부외거래라는 설명은 구분해서",
+                     "source":  "Printed p.318 / p1195 physical p.966",
+                     "scene":  "거래 계약과 결제 시기가 달라 거래사실을 재무상태표 주석에 기재하는 점과 이를 부외거래라고 부르는 용어를 제시한다.",
+                     "dialogue":  [
+                                      {
+                                          "speaker":  "누나",
+                                          "text":  "이 경우를 부외거래라고 불러."
+                                      }
+                                  ],
+                     "labels":  [
+                                    "부외거래",
+                                    "거래사실은 재무상태표 주석에 기재",
+                                    "국제회계기준은 부외거래를 지양"
+                                ],
+                     "constraints":  "Use only source-supported claims. Do not introduce additional accounting implications beyond the stated note disclosure."
+                 },
+                 {
+                     "title":  "콘탱고와 백워데이션",
+                     "source":  "Printed p.318 / p1195 physical p.966",
+                     "scene":  "같은 시점의 선물가격 F와 현물가격 S를 두 경우로 나눠 비교한다. F\u003eS는 콘탱고, F\u003cS는 백워데이션으로 표시한다.",
+                     "dialogue":  [
+                                      {
+                                          "speaker":  "누나",
+                                          "text":  "이 두 용어는 선물가격과 현물가격의 크기 차이로 구분해서 이해하면 돼."
+                                      }
+                                  ],
+                     "labels":  [
+                                    "선물가격 F",
+                                    "현물가격 S",
+                                    "F \u003e S: 콘탱고",
+                                    "F \u003c S: 백워데이션"
+                                ],
+                     "constraints":  "Use only claims supported by the authorized textbook PDF. Keep textbook examples labeled. Do not imply guaranteed profit or zero risk."
+                 },
+                 {
+                     "title":  "기능과 가격의 관계",
+                     "source":  "Printed pp.317-318 / p1195 physical pp.965-966",
+                     "scene":  "네기능지도와기타교재개념을정리한다.남자친구가선물가격이왜현물과다른지질문하고누나가다음회차로연결한다.",
+                     "dialogue":  [
+                                      {
+                                          "speaker":  "남자 친구",
+                                          "text":  "그럼 선물가격은 어떤 조건에서 균형을 이루는 거야?"
+                                      }
+                                  ],
+                     "labels":  [
+                                    "기능을 구분하고 가정을 확인",
+                                    "다음: 선물거래의 균형가격"
+                                ],
+                     "constraints":  "Use only claims supported by the authorized textbook PDF. Keep textbook examples labeled. Do not imply guaranteed profit or zero risk."
+                 }
+             ],
+    "preparationOnly":  true,
+    "sourceStatus":  "source-verified"
+}

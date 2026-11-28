@@ -1,0 +1,51 @@
+{
+  "id": "06-07",
+  "title": "선물거래전략-(2) 차익거래",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 07 선물거래전략-(2) 차익거래",
+  "sourcePage": "Printed pp. 325-326 / p1195 physical PDF pp. 973-974",
+  "sourceDetails": "Visually checked the complete Topic 07 passage on p1195 physical pp.973-974 (printed pp.325-326). Physical p.975 starts Topic 08, printed p.327. All factual claims and textbook examples in this episode are drawn from those pages.",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "시장가격과이론가격의괴리에따른거래방향과금리/알파/조건부베이시스요소를구별한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 9,
+  "scrollAssets": [
+    "scroll/06-07-001.png",
+    "scroll/06-07-002.png",
+    "scroll/06-07-003.png",
+    "scroll/06-07-004.png",
+    "scroll/06-07-005.png",
+    "scroll/06-07-006.png",
+    "scroll/06-07-007.png",
+    "scroll/06-07-008.png",
+    "scroll/06-07-009.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-07",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 9,
+    "completedAt": "2026-11-17",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-17",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-17"
+  },
+  "sourcePrintedPages": "325-326",
+  "sourcePhysicalPages": "973-974"
+}

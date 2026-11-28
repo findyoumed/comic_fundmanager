@@ -1,0 +1,9 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": "All 12 actual 690x1035 JPGs visually reviewed at 390px mobile width on 2026-11-19. Printed pp.337-342 and current p1195 physical pp.985-990 were visually rechecked; physical991 begins Topic12/printed343. Spread legs, expiry outcomes and all values/signs were checked against source. Character consistency and scroll order passed. Two rejected candidates with dialogue-tail misattribution were retained in revisions; accepted versions are in scroll. Current Naver upload rules verified against the official Help page.",
+  "reviewedAt": "2026-11-19"
+}

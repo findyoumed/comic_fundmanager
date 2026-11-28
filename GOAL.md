@@ -1,49 +1,11 @@
-# 투자자산운용사 학습 웹툰 프로젝트 목표
+# Active goal: Chapters 4-9 investment-comic project
 
-## 목표
+The authorized project scope is Chapters 4-9 only. Reconcile source coverage, scripts/storyboards, review evidence, episode statuses, JPG exports, export manifest, readers, and scoped hooks using verifiable evidence. Keep original artwork archived when a corrected replacement is necessary. Git remains user-managed.
 
-투자자산운용사 교재의 선택한 범위를 원전 순서에 맞춰, 경제·투자 개념을 인물의 생활 속 선택과 결과로 이해할 수 있는 한국어 네이버웹툰 학습 콘텐츠로 완성한다. 전체 교재를 한 번에 만들지 않고, 검증된 Topic을 한 회차씩 제작한다.
+## Progress
 
-## 범위와 형식
+All 86 planned Topics pass current release evidence (100%). The seven Chapter 6 artwork replacements are recorded and their original PNGs are preserved in per-episode revisions folders. Chapter 6 source, lettering, character, speaker/tail, and 390px checks pass; Chapter 6's full-scope hook passes.
 
-- 원전: `D:/temp/책/책_투자자산운용사_p1476.pdf`
-- 완료 범위: 제3과목 제4장 주식투자운용/투자전략(19개 Topic), 제8장 거시경제(10개 Topic), 제9장 분산투자기법(9개 Topic)
-- 현재 제작 범위: 제3과목 제5장 채권투자운용/투자전략(원전 18개 Topic; 05-01~05-18 완료)
-- 이후 검토 범위: 제3과목 제6장 파생상품투자운용/투자전략부터. 제5장 완료 후 실제 목차를 확인해 정한다.
-- 유일한 출력 형식: 네이버웹툰 세로 스크롤 학습만화
-- 고정 페이지형 만화책이나 다른 플랫폼용 변형본은 제작하지 않는다.
+All 742 current PNG cuts have matching JPGs and unique manifest rows. Readers and scoped hooks pass for Chapters 4-9. No known release blocker remains within scope.
 
-## 필수 산출물
-
-1. 원전의 실제 목차·토픽·인쇄 쪽수와 PDF 물리 페이지를 연결한 출처 대조표
-2. 장별 학습 목표와 원전 순서를 반영한 회차 계획
-3. 캐릭터 설정표와 승인된 외형 참조
-4. 회차별 학습 목표, 대본, 콘티, 필요한 개념 해설
-5. 회차 ID와 컷 순번을 포함한 세로 스크롤 이미지
-6. 원전 정확도·캐릭터·모바일 가독성·스크롤 흐름 검토 기록
-7. 최신 네이버웹툰 업로드 안내에 맞춘 별도 내보내기 파일과 파일 목록
-
-복습 질문, 반복적인 고정 문구, 같은 설명을 여는 중복 링크는 기본 산출물에 넣지 않는다. 개념 해설은 회차 이해에 실제로 필요한 만큼만 작성한다.
-
-## 제작 원칙
-
-- 원전 목차와 순서를 기준으로 삼고, 소제목·페이지 범위가 시각적으로 확인되기 전에는 공식 매핑으로 확정하지 않는다.
-- 한 회차에 하나의 학습 목표를 둔다. 개념은 상황, 선택, 결과, 해설의 흐름으로 드러낸다.
-- 사실, 설명용 가상 사례, 캐릭터 대사를 구분한다. 수익 보장이나 개인별 투자 권유처럼 쓰지 않는다.
-- 기존 고정 페이지 이미지는 초안·참고자료로 보존하고, 네이버웹툰 세로 컷을 별도로 완성한다.
-- 제목은 필요한 경우 첫 컷에만 넣는다. 그림 안에 회차 번호나 장 번호를 반복 표기하지 않는다.
-- 승인된 캐릭터 참조는 `chapters/14/014.png`이며, 사용자가 승인하지 않은 새 그림을 기준 참조로 승격하지 않는다.
-- 파일명은 `장-토픽-컷순번` 형식으로 한다. 예: `08-01-001.png`.
-- 네이버 업로드 규격은 실제 내보내기 직전에 공식 안내에서 다시 확인한다.
-
-## 현재 진행 목표
-
-제5장 18개 중 18회차(05-01~05-18) 완료. 장 전체 산출물을 감사한 뒤 다음 장으로 이어간다. 제7장까지의 전체 목표는 유지한다.
-
-## 2026-11-16 확장된 활성 목표
-
-D:/temp/책/투자만화책에서 기존 05-01~16 완료본과 05-17 잠정 그림 9컷을 보존하고 중복 생성하지 않는다. p1476 원전 제3과목 제5장 미완료 Topic 17~18을 마친 뒤 제6장 파생상품투자운용/투자전략과 제7장 투자운용결과분석을 원전 Topic 순서대로 완성한다. 먼저 제5장 인쇄 pp.301~302를 확보·시각 확인하며, 확보 전에는 미확인 내용을 지어내거나 두 회차를 완료 처리하지 않는다. 원전 확보 후 05-17에 필요한 부분만 보완하고 05-18, 제6장, 제7장을 차례로 제작한다. 각 회차의 원전 인쇄/물리 페이지 시각 대조, 대본·콘티·해설·승인 캐릭터 그림, 모바일/원전 검토, 공식 규격 JPG·manifest·독자 화면 갱신과 해당 장 scoped hook 통과까지 진행한다. 기존 hook·skill을 재사용하고 임시 자료는 OS 임시 경로에만 둔다.
-
-앱 goal이 active로 재개되었다. 완료본 재생성 없이 원전 확보와 후속 장 계획을 진행한다. 제5장 누락면 확보 전에는 제6·7장 제작 준비만 진행하고 본편 완성 순서를 바꾸지 않는다.
-
-2026-11-16 사용자 수동 보완 원전301·302 확보. sources/supplements/chapter05/manifest.json에 보존했다. 기존 PDF 누락 기록은 과거 상태이며 보완본 확보로 작업을 재개했다.
+See `PROJECT_COMPLETION_AUDIT.md` for the evidence summary. Chapters 1-3 remain outside this project. Do not create unrelated drawings or commit Git changes.

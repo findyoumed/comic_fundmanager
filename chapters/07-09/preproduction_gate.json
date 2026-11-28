@@ -1,0 +1,227 @@
+{
+  "episode": "07-09",
+  "sourcePdf": "책_투자자산운용사_p1476.pdf",
+  "sourcePrintedPages": "391–393",
+  "sourcePhysicalPages": [
+    1039,
+    1040,
+    1041
+  ],
+  "status": "approved-source-map; artwork pending",
+  "sourceReviewMethod": "Direct visual reread of scans physical 1039–1041 (printed 391–393). Source numerical inconsistency on p.391 peer-group example is documented and not used in dialogue.",
+  "sourceNotes": [
+    "Printed p.391 core question states peer-group average equity weight 80%, while explanatory paragraph states 85%; the new script avoids either number."
+  ],
+  "cuts": [
+    {
+      "cut": "07-09-001",
+      "printedPage": "인쇄 p.391 / 물리 1039쪽",
+      "sourceClaim": "포트폴리오 분석은 성과 결과가 아니라 포트폴리오 자체의 특성을 분석하는 정성평가다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "수익률이 얼마였는지만 보는 건 결과 분석이다.",
+        "포트폴리오 분석은 어떤 자산을 어떤 비중으로 보유하는지 살핀다.",
+        "그래서 보유구성의 특성을 이해하는 정성평가다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-002",
+      "printedPage": "인쇄 p.391 / 물리 1039쪽",
+      "sourceClaim": "보유 주식 비중이 동류 펀드 평균보다 높으면 상대적으로 주식시장에 낙관적 전망을 가진 것으로 해석한다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "같은 종류 펀드끼리 주식 비중을 비교한다.",
+        "해당 펀드의 비중이 평균보다 높으면 주식시장에 상대적으로 낙관적이라고 해석할 수 있다.",
+        "비중 차이는 보유자산 구성에 대한 분석 단서다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-003",
+      "printedPage": "인쇄 p.391 / 물리 1039쪽",
+      "sourceClaim": "매매회전율이 높은 펀드의 위험이 더 크다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "매매회전율은 보유자산이 얼마나 자주 바뀌는지와 관련된다.",
+        "원문 비교는 회전율이 높은 펀드의 위험이 더 크다고 본다.",
+        "이 문장은 회전율과 위험의 방향을 말하며 구체적인 원인별 분해를 뜻하지 않는다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-004",
+      "printedPage": "인쇄 p.391 / 물리 1039쪽",
+      "sourceClaim": "스타일 분석은 성과에 큰 영향을 주는 요인을 골라 펀드를 분류하는 방법이다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "펀드 성과에 영향을 주는 요인을 살핀다.",
+        "그중 설명력이 큰 기준을 골라 펀드를 분류한다.",
+        "분류 결과로 포트폴리오의 투자 스타일을 파악한다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-005",
+      "printedPage": "인쇄 p.391 / 물리 1039쪽",
+      "sourceClaim": "포트폴리오 분석에서 펀드 특성이나 성과 원인을 가장 잘 설명하는 방법이 스타일 분석이다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "포트폴리오 특성은 여러 가지일 수 있다.",
+        "그중 어떤 특성이 성과를 가장 잘 설명하는지 찾아야 한다.",
+        "스타일 분석은 그 설명에 알맞은 관점을 제공한다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-006",
+      "printedPage": "인쇄 p.392 / 물리 1040쪽",
+      "sourceClaim": "스타일 분석에는 수익률에 기초한 Sharpe 방법과 포트폴리오에 기초한 방법이 있다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "Sharpe 방법은 수익률 자료를 이용한다.",
+        "포트폴리오 기반 방법은 실제 보유 종목을 본다.",
+        "분석 출발 자료가 서로 다르다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-007",
+      "printedPage": "인쇄 p.392 / 물리 1040쪽",
+      "sourceClaim": "Sharpe 스타일 분석은 포트폴리오 수익률과 스타일지수 수익률의 상관성을 이용한다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "펀드의 과거 수익률을 본다.",
+        "여러 스타일지수의 수익률과 얼마나 함께 움직였는지 비교한다.",
+        "그 상관 관계를 이용해 스타일 노출을 추정한다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-008",
+      "printedPage": "인쇄 p.392 / 물리 1040쪽",
+      "sourceClaim": "Sharpe의 αp=Rp−ΣbjFj이며, 스타일지수 조합의 수익을 넘은 부분을 나타낸다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "Rp는 포트폴리오 수익률이다.",
+        "ΣbjFj는 스타일지수 수익률을 스타일 비중 bj로 가중해 합한 값이다.",
+        "αp가 양수면 포트폴리오 수익률이 그 스타일 조합의 수익보다 높다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-009",
+      "printedPage": "인쇄 p.392 / 물리 1040쪽",
+      "sourceClaim": "Sharpe 스타일 분석은 포트폴리오에 포함된 종목 구성 정보 없이 포트폴리오와 스타일지수의 수익률만 사용한다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "실제 계좌의 종목 목록을 일일이 확인하지 않아도 된다.",
+        "펀드 수익률과 스타일지수 수익률 자료를 이용한다.",
+        "그래서 보유자산 정보가 부족해도 스타일 추정이 가능하다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-010",
+      "printedPage": "인쇄 p.392 / 물리 1040쪽",
+      "sourceClaim": "포트폴리오 기반 스타일 분석은 실제 포트폴리오를 구성하는 종목 분석으로 스타일을 판단한다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "펀드가 실제로 어떤 종목을 보유하는지 확인한다.",
+        "종목들의 특성을 살펴 포트폴리오의 스타일 구성을 판단한다.",
+        "이는 수익률 관계를 이용하는 Sharpe 방법과 출발 자료가 다르다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-011",
+      "printedPage": "인쇄 p.392 / 물리 1040쪽",
+      "sourceClaim": "실제 구성 종목을 분석하는 포트폴리오 기반 방법은 스타일 구성을 더 정확히 판단한다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "실제 구성 종목을 분석 대상으로 삼는다.",
+        "종목별 특성에 따라 포트폴리오의 스타일을 살핀다.",
+        "따라서 스타일 구성 판단이 수익률만 보는 방법보다 더 구체적이다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-012",
+      "printedPage": "인쇄 p.393 / 물리 1041쪽",
+      "sourceClaim": "주식 스타일은 시가총액 규모와 가치·성장 특성을 중요한 기준으로 삼는다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "시가총액은 기업 규모와 관련된 기준이다.",
+        "가치와 성장은 주식의 특성에 따른 다른 기준이다.",
+        "두 기준으로 대형/중형/소형, 가치/성장 스타일을 구분한다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-013",
+      "printedPage": "인쇄 p.393 / 물리 1041쪽",
+      "sourceClaim": "채권 스타일을 결정하는 중요한 요소는 신용도와 듀레이션이다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "채권은 주식처럼 기업 규모나 가치·성장으로 분류하지 않는다.",
+        "채권의 신용도는 발행자의 신용 특성을 나타낸다.",
+        "듀레이션은 금리 변화에 대한 채권가격 민감성과 관련된 기간 특성이다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-014",
+      "printedPage": "인쇄 p.392 / 물리 1040쪽",
+      "sourceClaim": "대형주 펀드나 가치주 펀드를 종합주가지수 같은 넓은 시장지수로 정확히 평가할 수 있다는 진술은 틀리다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "성장주나 가치주 펀드는 특정 스타일에 노출된다.",
+        "넓은 시장지수는 여러 스타일을 함께 포함한다.",
+        "따라서 해당 성장·가치 스타일을 나타내는 지수와 비교해야 한다."
+      ],
+      "learnerRestatement": true
+    },
+    {
+      "cut": "07-09-015",
+      "printedPage": "인쇄 p.393 / 물리 1041쪽",
+      "sourceClaim": "Sharpe 스타일 분석과 포트폴리오 기반 스타일 분석은 모두 성과특성 분석에 해당한다.",
+      "directSourceVerified": true,
+      "scriptAligned": true,
+      "storyboardAligned": true,
+      "explanationSteps": [
+        "성과요인 분석은 시장예측능력과 종목선택능력처럼 성과에 기여한 요인을 본다.",
+        "스타일 분석은 포트폴리오 구성과 특성을 파악한다.",
+        "따라서 두 스타일 분석법은 성과특성 분석으로 분류한다."
+      ],
+      "learnerRestatement": true
+    }
+  ]
+}

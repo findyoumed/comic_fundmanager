@@ -1,0 +1,262 @@
+{
+  "id": "06-19",
+  "title": "옵션의 민감도 지표",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 19 옵션의 민감도 지표",
+  "sourcePage": "인쇄 pp.358–362 / 현재 p1195 PDF 물리 pp.1006–1010; 종료경계 물리1011/인쇄363은 별도 제6장 추가 보충문제",
+  "sourcePdf": "../../../책_투자자산운용사_p1195.pdf",
+  "sourceDetails": "# 06-19 옵션 민감도 지표 원전 사전 검토\n\n2026-11-17 캡처1006~1010의 인쇄358~362 전체와1011의 인쇄363 ‘제6장 추가 보충문제’ 시작을 시각 확인했다. 따라서 Topic19 본문/Topic 보충문제는358~362이고363이후 별도 장말 문제를 Topic19로 합치지 않는다. 현재 p1195 물리1006~1011 대응은 sources/chapter06-topic19-map.json에 있다.\n\n## 원전 범위와 핵심\n\n358 델타/감마/베가/세타/로우 정의와델타 →359 델타·감마 개념도,잔존만기와감마,베가 →360 세타·로우·매수/매도 부호표,스트래들·강세콜스프레드 포지션민감도 →361~362 보충문제 및 포지션델타 합산이다. 선택지 원문은 복제하지 않는다.\n\n표기는옵션가치V,현물S,변동성σ,경과시간t,금리r로 통일한다. Δ=∂V/∂S, Γ=∂²V/∂S²=∂Δ/∂S, Vega=∂V/∂σ, Θ=∂V/∂t, Rho=∂V/∂r다. Θ는 잔존τ 미분이 아니라 경과시간 미분이며 부호가 다르다. 일·연·변동성1%p 등의 표시단위를 임의로 바꾸지 않는다.\n\n## 교재 요약 표현 보완\n\n- 풋매수 델타는음수다.358의N(−d1)만 표기한 부분은Δp=−N(−d1)로 부호를 구분한다. ATM델타0.5는 흔한 근사이며 모든S=K·금리·변동성·만기에서정확한항등식은아니다. OIC의약0.50설명: https://www.optionseducation.org/referencelibrary/faq/technical-information (2026-11-17 확인).\n- 358예제의ΔC/ΔS=(13−10)/(110−100)=0.3은해당구간의평균민감도/근사다. 큰구간에서현재점미분값이정확히같다거나다른입력도동시에변하는시장예측으로쓰지않는다.\n- 일반단순옵션매수의Γ와Vega는기본모형에서양수다. 감마는등가격부근에서큰경향이있고만기접근시등가격부근에집중된다. 모든기초가격·조건에서정확한ATM최대또는만기접근시전구간감마증가라는주장으로확대하지않는다. 감마곡선의끝을음수영역으로그리지않는다.\n- Θ는옵션매수에서통상음수이나모든상품/조건에서항상음수는아니다. 깊은내가격유럽형풋등은예외가있다. 국립대만대학교강의자료의민감도분석을참고했다: https://www.csie.ntu.edu.tw/~lyuu/Capitals/lessons_sen.pdf (2026-11-17 확인). 원전의Γ와|Θ|관계도금리·배당등항을무시한보편항등식이나항상비례관계로쓰지않는다.\n- Rho는무배당기본모형에서콜매수+,풋매수−다.매도포지션은해당민감도부호를뒤집는다. 다른옵션구조전체나모든시장의정확한손익예측으로일반화하지않는다.\n- 스트래들델타0은ATM에서콜약+0.5,풋약−0.5로설명한교재근사다.정확한포지션델타는각다리델타의합이며S=K만으로언제나정확히0이아니다. Γ/Vega/Θ부호도이회차의단순기본옵션조건에따라읽는다.\n- C(80)매수/C(90)매도의예시에서기초가격80부근과90부근은서로다른민감도상태다. 교재Γ/Θ/Vega부호요약은다른조건을맞춘해당예시로표시한다.상승포지션이라는이유로항상실제이익이난다는뜻이아니다.\n- 포지션델타합산예제:같은기초자산·같은단위의콜델타+0.6두단위와풋델타−0.4한단위 →2×0.6−0.4=+0.8. 실제계약은승수·수량과기초자산을맞춘다.\n- 주식1+콜(1/Δc)매도는동일단위·Δc>0에서국소적델타0을만드는구조다. 감마·변동성·금리·시간·가격점프위험까지없다는뜻으로‘항상무위험’이라고쓰지않는다.\n\n원전숫자는교재예제이며현재시장가격·현행계약승수로쓰지않는다. 그림·실제JPG·모바일검토는없는제작준비다.\n",
+  "goal": "다섯 민감도와 매수/매도 부호를 구별하고 포지션 델타를 합산하며 국소 헤지의 한계를 설명한다.",
+  "conflict": "민감도표를 확정 손익예측으로 읽는 초보가 단위와근사·포지션 부호를구분한다.",
+  "explanation": "옵션 민감도는 다른 조건을 고정한 작은 입력 변화에 대한 모형 반응이다. Δ=∂V/∂S, Γ=∂²V/∂S², Vega=∂V/∂σ, Θ=∂V/∂t, Rho=∂V/∂r로 읽는다. Θ의t는 경과시간이므로 잔존τ 미분과 부호가 다르며, 일·연·변동성1%p 등 실제 표시단위를 확인해야 한다.\n\n교재 S100→110·V10→13 예제의0.3은 그 구간의 평균 근사다. ATM 델타0.5와 스트래들 델타0도 학습 근사이지 모든 조건의 정확한 항등식은 아니다. 풋 매수 델타는 음수다. OIC의 ATM 약0.50 설명: https://www.optionseducation.org/referencelibrary/faq/technical-information\n\n감마는 등가격 부근에서 큰 경향이 있고 만기 접근 시 그 부근에 집중된다. 모든 기초가격에서 감마가 함께 증가한다는 뜻은 아니다. 세타는 매수에서 통상 음수이나 깊은 내가격 유럽형 풋 등 조건별 예외가 있다. 감마와 세타 절댓값도 금리·배당 등을 무시한 보편 비례식으로 쓰지 않는다. 국립대만대학교 강의자료: https://www.csie.ntu.edu.tw/~lyuu/Capitals/lessons_sen.pdf\n\n같은 기초자산·단위의 교재 예제에서 콜+0.6 두 단위와 풋−0.4 한 단위의 포지션 델타는+0.8이다. 실제 계약은 승수·수량·기초자산을 맞추고 매도 부호를 반대로 적용한다. 주식1+콜(1/Δc)매도는 해당 시점의 국소 델타중립이지 감마·시간·변동성·점프 위험까지 없애는 전략이 아니다.",
+  "cuts": [
+    {
+      "title": "옵션의 민감도 지표",
+      "source": "인쇄 p.358 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "세 장면 도입: 위쪽 비스듬한 책상 장면에서 친구가 모든 시장 입력을 한데 섞으려 한다; 가운데 누나가 가격 변화와 변동성 변화를 서로 다른 방향의 작은 변화로 나눠 질문한다; 하단에서 다섯 민감도가 등장인물의 대화로 이어진다. 기호 표를 크게 쌓지 말고 각 입력을 장면 소품에 자연스럽게 둔다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "무엇이 변했는지부터 구별하자. 민감도는 다른 조건을 고정한 작은 변화의 기준이야."
+        }
+      ],
+      "labels": [
+        "델타: 기초가격",
+        "감마: 델타의 변화",
+        "베가: 변동성 / 세타: 경과시간 / 로우: 금리"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "델타의 뜻과 부호",
+      "source": "인쇄 p.358 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "세로 분할이 아닌 좌우로 시선이 이동하는 3컷: 현물 가격 변화에 콜 매수가 위로 반응하고 풋 매수가 아래로 반응하는 모습을 단기 동작으로 보여준다; 중간에 Δ=∂V/∂S를 크게; 마지막에 매도 포지션의 부호 반전을 인물이 확인한다. 손익보장이나 투자 권유 표현은 없다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "델타는 옵션가격의 기초가격 민감도야. 풋 매수의 델타는 음수네."
+        }
+      ],
+      "labels": [
+        "Δ=∂V/∂S",
+        "기본 콜매수: 0~+1 / 풋매수: −1~0",
+        "매도 포지션은 부호 반대"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "구간 변화율 예제",
+      "source": "인쇄 p.358 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "수평 스트립 세 개의 속도감 있는 예제: 첫 장면에 현물 100→110, 다음에 옵션가치 10→13, 마지막에 두 변화량을 분수로 비교해 평균비율 0.3을 구한다. 마지막 말풍선에서 유한 구간 평균과 현재점 미분을 구별한다. 세로 카드 목록 대신 시간순 액션과 화살표를 쓴다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "이 구간의 평균 변화율은 0.3이야. 한 점에서의 미분값과 넓은 구간의 평균을 같은 값으로 보면 안 돼."
+        }
+      ],
+      "labels": [
+        "예시 조건: S 100→110 / V 10→13",
+        "ΔV/ΔS=(13−10)/(110−100)=0.3",
+        "구간 평균 변화율과 한 점의 미분값은 구별"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "ATM의0.5는 근사",
+      "source": "인쇄 p.358·362 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "한 장의 거울/반사 장면으로 콜과 풋을 서로 비춘다: 중앙 S=K 주변에 약 +0.5와 약 −0.5 표식을 두고, 옆 말풍선에서 ‘흔한 학습 근사’라고 설명한다; 마지막 좁은 컷에서 모형·금리·만기·변동성 조건을 확인한다. 정확한 항등식처럼 그리지 않는다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "ATM델타0.5는 흔한 근사야. S=K라는 이유만으로 언제나 정확히0.5는 아니야."
+        }
+      ],
+      "labels": [
+        "콜ATM: 약+0.5라는 학습 근사",
+        "풋ATM: 약−0.5라는 학습 근사",
+        "정확한 값은 모형·다른 조건 확인"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "감마는 델타의 변화",
+      "source": "인쇄 p.359 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "세 장면 확대 연출: 위쪽 매끄러운 옵션가격 곡선의 접선이 Δ임을 보여준다; 대각 확대창에서 접선의 기울기가 변하는 것을 Γ로 연결한다; 아래에서 큰 가격 변화 때 Δ가 고정되지 않는다고 인물이 확인한다. 값이 있는 곡선 그래프는 만들지 않는다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "델타가 기울기라면 감마는 그 기울기가 얼마나 변하는지를 보는 거네."
+        }
+      ],
+      "labels": [
+        "Γ=∂Δ/∂S=∂²V/∂S²",
+        "단순 옵션매수의 기본모형: Γ>0",
+        "큰 가격변화에서 델타가 고정되지 않음"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "감마와 만기 부근",
+      "source": "인쇄 p.359 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "그래프 중심의 긴 장면: 양수 영역에만 감마 곡선을 그린다. 등가격 부근 봉우리가 만기 가까운 곡선에서 좁게 집중되고 먼 만기 곡선은 넓고 낮게 보이도록 한다. 옆 작은 반응 컷에서 ‘다른 위치의 감마가 모두 커지는 것은 아님’을 확인한다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "감마는 등가격 부근에서 큰 경향이 있고,만기가 가까워지면 그 부근에 집중돼."
+        }
+      ],
+      "labels": [
+        "감마 개념도: 가로S / 세로Γ",
+        "등가격 부근의 민감도 집중",
+        "모든 위치의 감마가 함께 커지는 뜻 아님"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "베가는 변동성 민감도",
+      "source": "인쇄 p.359 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "대각 장면 이동: 한 인물은 현물 S가 바뀌는 손잡이를, 다른 인물은 변동성 σ 조절 노브를 가리킨다; 서로 다른 변화 경로가 베가 정의로 모인다; 아래에서 단순 옵션 매수 콜·풋 모두 양수라는 말풍선을 붙인다. 카드 표 대신 한 공간의 상호작용으로 구성한다.",
+      "dialogue": [
+        {
+          "speaker": "남자 친구",
+          "text": "베가는 주가 방향이 아니라 변동성 입력의 변화에 대한 민감도구나."
+        }
+      ],
+      "labels": [
+        "Vega=∂V/∂σ",
+        "기본 단순옵션매수: 콜·풋 모두 양수",
+        "다른 입력을 고정한 모형 민감도"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "세타와 경과시간",
+      "source": "인쇄 p.360–361 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "달력이 위에서 아래로 넘어가는 3컷: 경과시간 t가 진행되고 잔존 τ가 줄어드는 모습을 실제 달력과 시계로 보여준다; 인물이 매수 세타는 통상 음수지만 예외가 있음을 설명; 마지막 컷에서 감마와 세타 크기가 항상 비례하는 것은 아니라고 선을 긋는다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "세타의 시간은 경과시간이야. 옵션 매수에서 통상 음수지만 항상 그런 건 아니네."
+        }
+      ],
+      "labels": [
+        "Θ=∂V/∂t / t는 경과시간",
+        "매수 Θ: 통상 음수·조건별 예외 존재",
+        "Γ와|Θ|가 항상 비례한다는 뜻 아님"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "로우와 금리",
+      "source": "인쇄 p.360 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "금리 민감도 장면: 중앙 세로 축의 금리 눈금은 숫자 없이 위로 움직이고, 양쪽 장면에서 콜 매수와 풋 매수의 기본모형 반응 부호를 보여준다; 아래에서 매도 포지션은 부호가 뒤집힌다고 확인한다. 임의 시장금리나 수익은 넣지 않는다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "로우는 금리 민감도야. 지금의 무배당 기본모형에서 콜 매수는 양수,풋 매수는 음수로 읽자."
+        }
+      ],
+      "labels": [
+        "Rho=∂V/∂r",
+        "기본 콜매수: + / 풋매수: −",
+        "매도는 각 민감도 부호 반대"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "포지션 델타 합산",
+      "source": "인쇄 p.362 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "세 장면 포지션 합산: 두 개의 콜 매수 표식(+0.6 각각)과 한 개의 풋 매수 표식(−0.4)을 같은 기초자산 레일 위에 놓는다; 각 수량을 곱해 합계 +0.8로 모이는 큰 중앙 계산; 끝에서 실제 계약 승수·단위를 확인한다. 말풍선과 진행 방향을 이용하고 표형 카드 더미는 피한다.",
+      "dialogue": [
+        {
+          "speaker": "남자 친구",
+          "text": "수량을 곱해서 더하면 이 예제의 포지션 델타는+0.8이야."
+        }
+      ],
+      "labels": [
+        "교재 예제: 같은 기초자산·같은 단위",
+        "콜Δ+0.6×2 / 풋Δ−0.4×1",
+        "합계=2×0.6−0.4=+0.8",
+        "실제 계약은 승수·단위 확인"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "스트래들의 근사 중립",
+      "source": "인쇄 p.360·362 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "야간 축제 매표소의 대각 오버헤드 장면. 남자친구가 ATM 스트래들 두 장에 매도 표식을 놓는다. 아래 사선 인셋은 남자친구가 두 다리의 실제 델타를 합산해야 함을 깨닫는 표정으로 끝난다.",
+      "dialogue": [
+        {
+          "speaker": "남자친구",
+          "text": "ATM 스트래들 매도는 델타가 근사로 0에 가깝지?"
+        },
+        {
+          "speaker": "누나",
+          "text": "숏은 감마·베가가 음, 세타는 양이야. 롱과 반대야. 정확한 델타는 각 다리의 실제값을 더해야 해."
+        }
+      ],
+      "labels": [
+        "매도",
+        "매도",
+        "ATM 근사"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "강세 콜 스프레드의 위치",
+      "source": "인쇄 p.360·362 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "두 행사가 표식 S=80 부근과 S=90 부근을 오가는 하나의 대각 시장 장면: C(80) 매수와 C(90) 매도를 먼저 소개하고, 카메라가 첫 구간에서 Γ·Θ·Vega 부호를 본 뒤 다음 구간으로 이동해 반대 부호를 관찰한다. 프리미엄·수익 숫자는 추가하지 않는다. 두 열짜리 표 대신 움직이는 장면으로 구성한다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "같은 강세 스프레드라도 어느 행사가 부근인지에 따라 감마와 세타가 달라지네."
+        }
+      ],
+      "labels": [
+        "교재 구조: C(80) 매수+C(90) 매도",
+        "다른 조건을 맞춘 교재 비교",
+        "S80부근: Γ+ / Θ− / Vega+",
+        "S90부근: Γ− / Θ+ / Vega−"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "델타 중립과 남는 위험",
+      "source": "인쇄 p.358·361 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "델타 중립을 맞추는 넓은 실험실 장면: 동일 단위 모형에서 주식 1과 콜 1/Δc 매도로 국소 델타가 0이 되는 순간을 저울로 보여준다; 이어지는 좁은 패널에서 Γ·변동성·시간·실행 위험 표식은 남아 있음을 드러낸다. 큰 점프 위험과 완전한 헤지 보장은 표현하지 않는다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "델타를0으로 맞춰도 다른 민감도와 큰 가격점프 위험까지 없어지는 건 아니야."
+        }
+      ],
+      "labels": [
+        "Δc>0·동일 단위 모형",
+        "주식1+콜(1/Δc)매도 → 국소 델타0",
+        "감마·변동성·시간·실행 위험은 별도"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    },
+    {
+      "title": "수익을 보장하는 숫자는 아냐",
+      "source": "인쇄 p.358–362 / 현재 p1195 물리1006–1010 (회차 전체 범위)",
+      "scene": "제6장 마무리에서 제7장으로 이어지는 3장면: 인물들이 입력·단위·매수매도 부호·평가시점을 빠르게 확인하고, 민감도 기호가 평가표로 넘어간다; 아래 큰 장면에서 실제 운용 결과 분석을 시작한다. 체크리스트를 정보 카드로 쌓지 말고 인물 동작과 스크롤 장면 전환으로 마무리한다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "민감도는 조건부 반응을 읽는 숫자네.다음은 실제 운용 결과를 어떻게 평가하는지 보자."
+        }
+      ],
+      "labels": [
+        "입력·단위·포지션 부호 확인",
+        "국소 근사와 실제 손익을 구별",
+        "다음 장: 투자운용결과분석"
+      ],
+      "constraints": "Render only exact supplied dialogue and labels. Never add price, Greek magnitude, interest, percentage or current contract examples. Numeric examples must remain in their own requested cut. Charts only when explicitly requested; positive gamma curves must never go below zero. Do not render constraints as captions. Distinguish derivative, finite-change approximation, elapsed time and maturity time."
+    }
+  ],
+  "preparationOnly": true,
+  "releaseAfter": "Earlier episodes and scoped hook must pass before art",
+  "status": "review-pending",
+  "reviewStatus": "Pending release: visible source-reference wording is present in 06-19-011. Existing PNG/JPGs are preserved under the no-new-art scope."
+}

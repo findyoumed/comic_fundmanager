@@ -45,5 +45,8 @@
     "maxFileBytes": 5242880,
     "maxEpisodeBytes": 52428800,
     "verifiedAt": "2026-11-14"
-  }
+  },
+  "plannedCutCount": 10,
+  "sourcePrintedPages": "265–267",
+  "sourcePhysicalPages": "1123–1126"
 }

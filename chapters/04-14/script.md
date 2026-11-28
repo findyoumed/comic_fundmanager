@@ -57,3 +57,7 @@
 ## 출처
 
 인쇄 pp.231–232 (PDF 물리 pp.1086–1087). Topic 14 표제, 패시브 운용 개요, 인덱스펀드 구성 방법, 주가지수 가중방식, 맞춤형 인덱스를 대조했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

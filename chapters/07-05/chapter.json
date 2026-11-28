@@ -1,0 +1,31 @@
+{
+  "id": "07-05",
+  "title": "성과평가 4단계(기준지표의 설정)",
+  "sourceChapter": "제3과목 제7장 투자운용결과분석",
+  "sourceTopic": "Topic 05 성과평가 4단계(기준지표의 설정)",
+  "sourcePage": "인쇄 pp.379–380 / 현재 p1195 PDF 물리1027–1028; 다음 Topic06 물리1029/인쇄381",
+  "sourceDetails": "# 07-05 기준지표 설정 원전 사전 검토\n\n2026-11-17 캡처1027~1028의 인쇄379~380 전체와1029의 Topic06 인쇄381 시작을 시각 확인했다. 현재 p1195 물리1027~1029 대응은 sources/chapter07-topics05-06-map.json에 있다.\n\n원전 순서:벤치마크의 사전지침·사후평가 역할,여섯 속성,정상포트폴리오,동류집단,주식/채권지수와 보충문제다. 명확성·투자가능성·측정가능성·적합성·사전결정·투자의견반영은 교재가 열거한 여섯 속성으로 표시한다. 외부 자료의 속성 목록은 묶는 방식과항목수가다를수있어교재목록을모든기준의유일한완결목록으로쓰지않는다.\n\n교재의 ‘벤치마크 대비 절대평가/동류집단 대비 상대평가’는 미리 정한 잣대와 동류집단 비교의 구분으로 설명한다. 벤치마크 초과수익률이 상대적 성과지표가 아니라는 보편 주장이나 앞 Topic 절대/상대 위험 분류와 동일한 뜻으로 쓰지 않는다.\n\n교재 A펀드15%,벤치마크10%,동류그룹20% 예제는 각각+5%p/−5%p의 비교다.15/10의 비율이나5% 상대증가로 바꾸지 않는다. 자산군·스타일·평가기간·비용 등 조건이 다른 집단과 단순 순위를 비교해 능력이 입증됐다고 주장하지 않는다.\n\n정상포트폴리오와 맞춤형포트폴리오의 명칭·장단점은 교재 맥락으로 두고 실제 설계의 구성·가중치·유동성·측정 규칙을 확인한다. 특정 명칭만으로 모든 지표가 언제나 불명확하다거나 투자가능성이 보장된다고 하지 않는다.\n\n시가총액식의 비교시점/기준시점시총×100은 교재의 단순 개념식이다. 실제 지수의 기업행사·제수 조정 등을 포함한 완전한 현행 산식으로 제시하지 않는다. KOSPI/KOSPI200/MSCI/가치·성장지수와KOBI30/120의 종목수·듀레이션은 교재 예시이며 현재 방법론·추천상품으로 단정하지 않는다. KOBI30의30종목·듀레이션1.0, KOBI120의120종목·듀레이션2.0은 반드시 ‘교재 표기’로 표시한다.\n\n공식 보완(2026-11-17 확인): CFA Institute 벤치마크의 명확성·투자가능성·측정가능성·적합성·사전결정 등: https://www.cfainstitute.org/sites/default/files/-/media/documents/book/rf-publication/2017/rf-v2017-n3-1.pdf .\n\n그림·실제JPG·모바일검토는 아직 없는 제작 준비다.\n\n\n2026-11-20 ???: p1195 ??1027/1028? ??379/380?? ???? ??1029?? Topic06 ??381 ??? ????. ?? ? PNG/JPG ?? ? ??? ?? ??? ???.\n",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "성과평가 4단계(기준지표의 설정)의 기준과 계산을 구분하고 비교 조건을 설명한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "../../planning/07-05/image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 9,
+  "scrollAssets": [
+    "scroll/07-05-001.png",
+    "scroll/07-05-002.png",
+    "scroll/07-05-003.png",
+    "scroll/07-05-004.png",
+    "scroll/07-05-005.png",
+    "scroll/07-05-006.png",
+    "scroll/07-05-007.png",
+    "scroll/07-05-008.png",
+    "scroll/07-05-009.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/07-05",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv"
+}

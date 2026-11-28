@@ -1,0 +1,200 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "cuts_reviewed": {
+    "07-02-001": {
+      "script_and_labels": "visually checked against approved production script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-02-002": {
+      "script_and_labels": "visually checked against approved production script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-02-003": {
+      "script_and_labels": "visually checked against approved production script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-02-004": {
+      "script_and_labels": "visually checked against approved production script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-02-005": {
+      "script_and_labels": "visually checked against approved production script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-02-006": {
+      "script_and_labels": "visually checked against approved production script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-02-007": {
+      "script_and_labels": "visually checked against approved production script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-02-008": {
+      "script_and_labels": "visually checked against approved production script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    }
+  },
+  "notes": "2026-11-20: all eight cuts reviewed sequentially at 390px. Rejected 006 candidate with unscripted speech; selected exact-script redraw. JPG exports refreshed at 690px and checked for file-size limits.",
+  "sequence_composition_review": {
+    "cuts_001_008": "passed: execution question, valuation scene, specialist bond review, accrual ledger action, order/execution/settlement sequence, receivable/payable book, GIPS versus financial accounting comparison, and forward transition. Camera framing and panel structure vary across episode."
+  },
+  "noNewArtAudit": {
+    "mode": "frozen-art-reconciliation",
+    "status": "passed",
+    "artworkChanged": false,
+    "reviewedAt": "2026-11-28",
+    "sourceReviewBasis": "Directly viewed source scan images for printed pp.371-372 and all eight current episode PNGs; restored script/storyboard were checked against visible lettering. Existing exported JPGs and freshly rendered 390px derivatives were checked. GIPS references are explicitly bounded to the textbook edition; no claim of current universal accounting rules is made.",
+    "sourceImagePath": "책_투자자산운용사_p1476/1019.png",
+    "sourceImageSha256": "11eb7fdd8e1ac92c12e7df0dce1062b7354cac6acf38865bd5bfa21b72ae3474",
+    "additionalSourceImages": [
+      {
+        "path": "책_투자자산운용사_p1476/1020.png",
+        "sha256": "a3ce76c7a84bf82ecdd2076a92cd310f61ed8abfffb820734e43f3b0a91ea749"
+      }
+    ],
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "perCut": {
+      "07-02-001": {
+        "sourcePage": "371",
+        "sourceClaims": "Question: whether to record a transaction before cash moves.",
+        "narrativeProgression": "? ? ?? ?? ? ?? ? ?? ??",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "0bfc8e10a3824733ec9396f5eee734a9866e532c0e1a73408b184606cbf51c9c",
+        "jpgSha256": "8582eec6b926f17a8bfff11ec9f916dcf28d9ff10d3dc6719ebe991c5a83ee97",
+        "mobile390Sha256": "d1e865f60705e0e20af4c1452ca64d6218df632cd181ca5507283c11d84e9c68"
+      },
+      "07-02-002": {
+        "sourcePage": "371",
+        "sourceClaims": "Prefer reliable market prices; when unavailable, use a fair-value process with documented criteria.",
+        "narrativeProgression": "? ? ?? ?? ? ?? ? ?? ??",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "b8188ca57fe00fa5f901ace1f9cd5ee128d34cb18f53ad476c61dbe257f91806",
+        "jpgSha256": "ba5746a1138c0c17063c8e364f9f89c4ae96a0df21374ef9390cdaabc6c86ef2",
+        "mobile390Sha256": "17aa7d9f48da94375cb9195d09baf91f12ca231fbae29a8f8a968fcf14c0193e"
+      },
+      "07-02-003": {
+        "sourcePage": "371",
+        "sourceClaims": "The textbook bond example warns against unsupported manager pricing; an external price is not guaranteed to be perfect.",
+        "narrativeProgression": "? ? ?? ?? ? ?? ? ?? ??",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "cdcd2e707930154ec301ea3173594d1ae31b2ab36621451adc35262545e5a327",
+        "jpgSha256": "10182a5f99793970d049009c8a2581f03ada0de5a5b61075c3e63285a9eb62a4",
+        "mobile390Sha256": "349f0ab4e618e5836c08eab70430374ae1997ef7852077f2253347320116070f"
+      },
+      "07-02-004": {
+        "sourcePage": "371",
+        "sourceClaims": "Accrual accounting separates income recognition from cash timing and records relevant receivables/payables.",
+        "narrativeProgression": "? ? ?? ?? ? ?? ? ?? ??",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "bbf7d0916cc3e5c6b8b817257b2e761fa0b6bdc70613d3d04289724ff0c881ee",
+        "jpgSha256": "8dd852ca50be8b5dcd993d4a0661237f2f78d380a641849cf0e1c5223144c7d9",
+        "mobile390Sha256": "ecbd1a0886972e0de860854aeeb89b83f9079c7ffb69a5b88980b6bd1547fcdc"
+      },
+      "07-02-005": {
+        "sourcePage": "372",
+        "sourceClaims": "Distinguish order, confirmed execution, and settlement; the textbook describes trade-date accounting.",
+        "narrativeProgression": "? ? ?? ?? ? ?? ? ?? ??",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "3945f6f59f0e4393e21421656d8908c18a61fe5b9f8a619034d206cfcc224d5b",
+        "jpgSha256": "3760aadaf64f52df4cb1571fba41da2f56c6ae06c6a1be54935ddcca286994b8",
+        "mobile390Sha256": "234e73a73ccd30e2f08c7970bec0e7c29a8ce120d04d9434c2af22cc6ce3ae25"
+      },
+      "07-02-006": {
+        "sourcePage": "372",
+        "sourceClaims": "Omitting rights and obligations before settlement can distort fund value and profit.",
+        "narrativeProgression": "? ? ?? ?? ? ?? ? ?? ??",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "a25f81e6def7d9fab5209f7e518bad2bc1b623ac2ff2bc574247bcce3936099e",
+        "jpgSha256": "4eec830f39966b1bdc540894d088e805b36c269a8ab7d970137b6b9c26e62205",
+        "mobile390Sha256": "55ff16d280ed937ed0468bd5f6feefe7552ab502481f4d62081bb97e49087e75"
+      },
+      "07-02-007": {
+        "sourcePage": "372",
+        "sourceClaims": "Do not generalize the textbook GIPS performance-calculation discussion to all financial accounting.",
+        "narrativeProgression": "? ? ?? ?? ? ?? ? ?? ??",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "edca24368884c5318960888cf1ff9a9c60882e1845169b22d14ae7fdc1ba43d3",
+        "jpgSha256": "d0c2b46ce0c743bcbbd09dcb91063435b164d447a021b8f883e61fed73a7d09b",
+        "mobile390Sha256": "455b6a5d3cc2b81b4537315aea31329a4962303313da5a2d977ca5325a12b795"
+      },
+      "07-02-008": {
+        "sourcePage": "372",
+        "sourceClaims": "Align valuation, profit recognition, and transaction timing before calculating returns; transition to the next topic.",
+        "narrativeProgression": "? ? ?? ?? ? ?? ? ?? ??",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "78548f7a2e6f7ca6e23845a30cce90dd5b96ca0cbd97027b71cd1e333cef924f",
+        "jpgSha256": "b54e1fb2b1e4140ff8b6e73b89d6f5f7967b55b74fb4a03239ac64352ec5fb10",
+        "mobile390Sha256": "41b057c2619866fa958311d9bc38ac5a54ae5e81f608d085873dad8df01a9b52"
+      }
+    }
+  }
+}

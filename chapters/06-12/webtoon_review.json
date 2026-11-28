@@ -1,0 +1,19 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": "11 actual JPGs exported at 690x1035 and inspected as 390px-wide mobile contact sheet on 2026-11-19. All labels, dialogue, episode order, and key option structures checked against approved script/source. Cut 003 rejected first candidate with extra P(100)+C(100), corrected and preserved both; cut 005 revised to remove unrequested payoff graph; cut 010 rejected candidate with invented market crash/percentage and retained clean textbook-only breakeven table; cut 011 revised to remove unrequested call payoff formula/graph. Corrected accepted PNGs were re-exported before this review. Source printed pp.343-345 / current PDF physical pp.991-993 and next Topic13 at physical994/printed346 confirmed. JPG width/height and per-file/episode limits conform to current Naver export settings.",
+  "reviewedAt": "2026-11-19",
+  "reviewedViewportWidthPx": 390,
+  "actualJpgCount": 11,
+  "actualJpgDirectory": "upload_ready/naver_challenge/06-12",
+  "sourceEvidence": "chapters/06-12/source_review.md; sources/chapter06-topic12-map.json",
+  "corrections": [
+    "06-12-003",
+    "06-12-005",
+    "06-12-010",
+    "06-12-011"
+  ]
+}

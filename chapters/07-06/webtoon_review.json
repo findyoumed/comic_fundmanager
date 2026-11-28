@@ -1,0 +1,414 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "reviewed_at": "2026-11-28",
+  "review_basis": "Current existing PNG masters, exported JPGs, and newly generated 390px derivatives were directly checked against the printed-source scan images 1029-1034 (printed pp.381-386). The sourceDetails record retains the historical physical-page crosswalk. Calculation precision, units, denominators, model conditions, and speaker/tail attribution were rechecked. No PNG was modified.",
+  "per_cut": [
+    {
+      "cut": "07-06-001",
+      "status": "passed",
+      "note": "Equal capital/profit and VaR A20/B15/C10/D5 are explicit; D is contextual risk-adjusted comparison, not a VaR loss guarantee."
+    },
+    {
+      "cut": "07-06-002",
+      "status": "passed",
+      "note": "A dominates C and D in the stated dimensions; B dominates D; A/B remains a choice without invented coordinates."
+    },
+    {
+      "cut": "07-06-003",
+      "status": "passed",
+      "note": "Sharpe, Treynor and Jensen alpha formulas use the correct denominators and benchmark-adjusted expression."
+    },
+    {
+      "cut": "07-06-004",
+      "status": "passed",
+      "note": "Textbook Rp12%, Rf3%, sigma10% produces Sharpe 0.9; no market return or residual risk is substituted."
+    },
+    {
+      "cut": "07-06-005",
+      "status": "passed",
+      "note": "Separate example Rp12%, Rf4%, sigma8%, beta2.0 yields Sharpe1.0 and Treynor0.04; beta has no percent sign."
+    },
+    {
+      "cut": "07-06-006",
+      "status": "passed",
+      "note": "Different denominators/units are not ranked by raw magnitudes; rejected arrow draft remains in revisions."
+    },
+    {
+      "cut": "07-06-007",
+      "status": "passed",
+      "note": "Sharpe=Treynor/sigmaM is explicitly conditional on zero residual risk and beta greater than zero."
+    },
+    {
+      "cut": "07-06-008",
+      "status": "passed",
+      "note": "Jensen alpha is actual return against beta-adjusted CAPM/reference return; benchmark and beta/model consistency is stated."
+    },
+    {
+      "cut": "07-06-009",
+      "status": "passed",
+      "note": "Textbook Rp8%, Rf3%, Rm6%, beta1.2 gives CAPM6.6% and alpha1.4 percentage points."
+    },
+    {
+      "cut": "07-06-010",
+      "status": "passed",
+      "note": "Monthly excess return0.286% divided by monthly sigma0.353% gives about0.8102; annual figures are excluded."
+    },
+    {
+      "cut": "07-06-011",
+      "status": "passed",
+      "note": "Arithmetic excess return is multiplied by12, standard deviation by square-root12; assumptions and compound-return distinction are stated."
+    },
+    {
+      "cut": "07-06-012",
+      "status": "passed",
+      "note": "Textbook rounded sigma1.222%/Sharpe2.808 is separated from full-precision sigma1.22282787…%/Sharpe2.806609…."
+    },
+    {
+      "cut": "07-06-013",
+      "status": "passed",
+      "note": "36-month guidance is not a normality guarantee; zero denominators, negative beta, autocorrelation and model conditions are noted."
+    },
+    {
+      "cut": "07-06-014",
+      "status": "passed",
+      "note": "Alpha alone does not identify selection or timing skill causally; rejected invented chart draft is preserved."
+    }
+  ],
+  "composition_notes": "Distinct sequential scenes: workshop balance, mountain path, instrument corridor, rainy glass, ferry dock, repair bench, observatory, two-level theater, cafe window, monthly desk, seasonal train, study library, archive roll, rooftop review. Camera distance, perspective and panel flow vary across cuts. Rejected extra labels/arrow/chart candidates are retained under revisions/candidates.",
+  "limitations": "Formula-heavy labels were checked at full size and at 390px. Annualization depends on assumptions; rounded textbook and full-precision calculations intentionally remain separate.",
+  "cuts_reviewed": {
+    "07-06-001": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-002": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-003": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-004": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-005": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-006": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-007": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-008": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-009": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-010": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-011": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-012": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-013": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-06-014": {
+      "script_and_labels": "directly checked against source scan and restored script",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    }
+  },
+  "noNewArtAudit": {
+    "mode": "frozen-art-reconciliation",
+    "status": "passed",
+    "artworkChanged": false,
+    "reviewedAt": "2026-11-28",
+    "sourceReviewBasis": "Directly viewed printed pp.381-385 and Topic 07 boundary p.386 scans and all 14 current PNGs. Restored script/storyboard aligned to visible lettering and cut order. All 14 existing JPGs and generated 390px derivatives were checked. Risk-adjusted ratio formulas, beta units, monthly/annual rounding, CAPM reference and alpha values were checked against scan pages. No PNG master was changed.",
+    "sourceImagePath": "책_투자자산운용사_p1476/1029.png",
+    "sourceImageSha256": "58548b55392b3782b3f3221e066f3d9143ade166d7f8e2ca2545db40124586f8",
+    "additionalSourceImages": [
+      {
+        "path": "책_투자자산운용사_p1476/1030.png",
+        "sha256": "3889c2d10ea37c777ff2ef1b3129881aa9f815bd217014317dc7bdc2ab614da4"
+      },
+      {
+        "path": "책_투자자산운용사_p1476/1031.png",
+        "sha256": "075a49d44382e47179738fd1809e0e3ba98cf9d97524451aa64e1915c4a57a61"
+      },
+      {
+        "path": "책_투자자산운용사_p1476/1032.png",
+        "sha256": "046ca1d64fc129f5da38d4acbd144f75feea35c35445777b83fa7acb53344945"
+      },
+      {
+        "path": "책_투자자산운용사_p1476/1033.png",
+        "sha256": "205ba1f9ba0588027bdb42c230932c8ab9b4780124cadf42e40e79e1de00bb2e"
+      },
+      {
+        "path": "책_투자자산운용사_p1476/1034.png",
+        "sha256": "0123b5b640f598897dad95b7c9516e92817c28159f3b20b92e3d124d49e3edaa"
+      }
+    ],
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "perCut": {
+      "07-06-001": {
+        "sourcePage": "381",
+        "sourceClaims": "Same capital and excess profit with VaR values 20, 15, 10, and 5 supports the textbook contextual comparison; VaR is not a maximum-loss guarantee.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "688e296c327b68ff9ec687f6da01122fb8693ac117bb8843a492ccd5e9d9ddcd",
+        "jpgSha256": "54f866caaa4e966f9018d6c37243b3af659526d80a5276ed29a30a346165d0f1",
+        "mobile390Sha256": "255fb105d550e2aa0cb79acd3873de9637b9d5e3b5ea22687d2fc4f47ebbc1f4"
+      },
+      "07-06-002": {
+        "sourcePage": "381",
+        "sourceClaims": "A dominates C and D; B dominates D; A versus B requires an additional risk/return preference.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "6402597c428ad16dda87fe0d8af06eaae07d3532f5d15aea2d36fba1bb7e6645",
+        "jpgSha256": "9e15b55ac0a50e8d72ad1ec73b61e9f8a9758dc088f7669671b7330c6fafb6f6",
+        "mobile390Sha256": "805a239d67ef3fd157a61428ed98e3dcd00ddf202976093a85f3961726286379"
+      },
+      "07-06-003": {
+        "sourcePage": "382-383",
+        "sourceClaims": "Sharpe uses total standard deviation, Treynor uses beta, and Jensen alpha compares return with the beta-adjusted CAPM reference.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "c7e8f4a1eba4f62f1c84a4cac62f844c39fbc4a8edad1a7004f385e867ce6b1c",
+        "jpgSha256": "f8aab5fc1330ad218acb5057bf6db6a27a6e1d5502f8b07d05fb49b7b80f267f",
+        "mobile390Sha256": "a530b0b8744d0ea39c72835a3288fb61abc71fff1bc9e45a50ec4bf991a2c8cc"
+      },
+      "07-06-004": {
+        "sourcePage": "381",
+        "sourceClaims": "Textbook inputs Rp=12%, Rf=3%, sigma=10% yield Sharpe=(12-3)/10=0.9.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "c11d1c4b8567670edb0b91998bec0154f1c903a85b5bb20e7e16f10cabfc3bd1",
+        "jpgSha256": "bf74d7b81e40feee57653373ca701b174df24da72dd7bfd007f025a0d7c8b117",
+        "mobile390Sha256": "a99eca8921c64dc34a22edf5863ef93c95b984e5d21f08e6f5bc9f576346e0bd"
+      },
+      "07-06-005": {
+        "sourcePage": "383",
+        "sourceClaims": "Inputs Rp=12%, Rf=4%, sigma=8%, beta=2.0 yield Sharpe=1.0 and decimal Treynor=0.04; beta is unitless, not 2%.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "5b3444e648d1b95e6716bf4110140618b6c62f422f00236a7ec86b45feac1cf9",
+        "jpgSha256": "c34ec8fcaa708c64af43caca6ce0435530e91b30e45a9866671c1400602e7e3e",
+        "mobile390Sha256": "654998483dda554c2e7f4cc1570817dd7326bd18118aa23e92e4a784a065c3c5"
+      },
+      "07-06-006": {
+        "sourcePage": "383",
+        "sourceClaims": "Sharpe 1.0 and Treynor 0.04 have different risk denominators/units and cannot be ranked by raw magnitude.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "ca8240e864922c9cbaf3421f3d439ccb8e00aa6b2dc1b13a4c8eddc1c55524fd",
+        "jpgSha256": "798009aebafacc54d6016ad2f8764269576a9190af651b8ff91454a0ef692324",
+        "mobile390Sha256": "d205647699a9314511079e21a1de6e04c8d35b463b95fd4b5679a95a7313347f"
+      },
+      "07-06-007": {
+        "sourcePage": "383",
+        "sourceClaims": "Only under zero residual risk and beta>0 does sigma_p=beta_p*sigma_m and Sharpe=Treynor/sigma_m hold.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "e339110f0bdc0730cde6c03a11c9c2fd7394cdbcb7ad3b63fd342affbd979fc1",
+        "jpgSha256": "9d575557ca8d5ba66b9a8168bbb8f596d96c2272d15fe85d995a9b63826097a7",
+        "mobile390Sha256": "33851171a608b8becde2120b4261f119e3bbb769c7fcb2b96565820b29773c8a"
+      },
+      "07-06-008": {
+        "sourcePage": "383",
+        "sourceClaims": "Jensen alpha is actual return minus the beta-adjusted reference; align beta/model with the selected market benchmark.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "a3567e5034e56ea14e430a77ff546fc2c1c4c7afe47cdb9d0545cbb7c83971ac",
+        "jpgSha256": "b2ce56629bd6526166813c95263cd923ec8e79be23300c5b29ad84323aa19d3a",
+        "mobile390Sha256": "d206b960e65c48830b2b7e6648fa8082a8fdbc4b1d7cd74235ea982f79c2fac8"
+      },
+      "07-06-009": {
+        "sourcePage": "385",
+        "sourceClaims": "Rp=8%, Rf=3%, Rm=6%, beta=1.2 gives CAPM 6.6% and Jensen alpha 1.4 percentage points.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "e1c030dd3285defe57c6dcface2de258f449ff25b91b673cd3eb3aec8e1cb69c",
+        "jpgSha256": "04b6e3b268224f2c8f085ac1de7121e48f679fbe7e440bf8f8d9897be18de445",
+        "mobile390Sha256": "7248bba3a4affa0ea17c0e5659f390327c9e9bb933b10800502f319c2016db3f"
+      },
+      "07-06-010": {
+        "sourcePage": "384",
+        "sourceClaims": "Monthly excess return 0.286% divided by monthly standard deviation 0.353% gives monthly Sharpe about 0.8102.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "975c051fb19856b7e55856ea31a57545739facd8f4d393c5f11d966631922b6a",
+        "jpgSha256": "63b05bee1605841d5065d5e4be1ec1fb83b08acff641b4deea2613714857a340",
+        "mobile390Sha256": "93d7f2ca0e463b4bf043d95d169546eb2964368883079473da338bcb325b77df"
+      },
+      "07-06-011": {
+        "sourcePage": "384",
+        "sourceClaims": "Arithmetic monthly excess return annualizes by 12; volatility uses a conditional square-root-of-time approximation; keep compounding distinct.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "20f1b8af3304c751f0420d933ee6ed83662817b8e5770123cad83d4d896496ad",
+        "jpgSha256": "a9584ebbdc9a745b69a09b9a43ddd6f475da12f681236b1a2ac6d45a5e6e509c",
+        "mobile390Sha256": "8002536b5733bb52afb27c7dec2540669d635ac00089122423c9b776a566f097"
+      },
+      "07-06-012": {
+        "sourcePage": "384",
+        "sourceClaims": "Textbook 2.808 uses rounded intermediate annual sigma 1.222%; full-input precision yields about 2.806609.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "1be0ade950a0a63b4670d1149d9b9b74677be7f3ac2a91deb6e8091ca0aed10f",
+        "jpgSha256": "281f55349ffaea6deb4ff8e4812e865d398eae7c7ebbbe2c34c3e3a11084e862",
+        "mobile390Sha256": "d302a849a9c047f7347955dde3a1ba4a90b83d7e80871347d96a0be3ffe45192"
+      },
+      "07-06-013": {
+        "sourcePage": "382-385",
+        "sourceClaims": "A 36-month sample does not guarantee normality; zero or negative denominators/beta and model assumptions need caution.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "7a3cb3dfa7499006726bd2eb5deeb0822b93e0ffb55041f9c83c0d9d3e5f7b46",
+        "jpgSha256": "c489af0938a837a7bf667ffad4ef906d315bdc8e13130db9c874942e5261fe68",
+        "mobile390Sha256": "3d1b1dde3fd1210288ff6a3e9d055d73085c544f3e26de885cc96a17c2944055"
+      },
+      "07-06-014": {
+        "sourcePage": "382-385",
+        "sourceClaims": "Jensen alpha alone does not causally separate security-selection skill and market timing; consider model, sample, and evidence.",
+        "narrativeProgression": "Panel sequence and transition to the next risk-adjusted performance concept were reviewed.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "707fc4f840969b4fe465bb88fb79df2da112e868634600f6483c5fe49c0c80a4",
+        "jpgSha256": "bd5c554fe64a3a214eca969efdadd83cd29304815d7309cdfe5e7a9720e8229b",
+        "mobile390Sha256": "89d8dc07229450e6829a2a7d5e69adf10b3e47511058e6a4d9d50cf793fe08c6"
+      }
+    }
+  }
+}

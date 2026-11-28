@@ -1,0 +1,63 @@
+{
+  "id": "07-08",
+  "title": "성과를 만든 조각들",
+  "sourceChapter": 7,
+  "sourceTopic": "Topic 08 성과요인 분석",
+  "sourcePage": "389–390",
+  "sourcePhysicalPages": [
+    1037,
+    1038
+  ],
+  "sourcePdf": "책_투자자산운용사_p1476.pdf",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "포트폴리오 수익률을 시장·스타일·종목선택 효과로 나누고, 성과요인 측정법의 차이와 한계를 설명한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "preproductionGate": "preproduction_gate.json",
+  "sourceContentReview": "source_content_review.json",
+  "visualSourceAudit": "visual_source_audit.json",
+  "narrativeAudit": "webtoon_narrative_audit.json",
+  "plannedCutCount": 19,
+  "scrollAssets": [
+    "scroll/07-08-001.png",
+    "scroll/07-08-002.png",
+    "scroll/07-08-003.png",
+    "scroll/07-08-004.png",
+    "scroll/07-08-005.png",
+    "scroll/07-08-006.png",
+    "scroll/07-08-007.png",
+    "scroll/07-08-008.png",
+    "scroll/07-08-009.png",
+    "scroll/07-08-010.png",
+    "scroll/07-08-011.png",
+    "scroll/07-08-012.png",
+    "scroll/07-08-013.png",
+    "scroll/07-08-014.png",
+    "scroll/07-08-015.png",
+    "scroll/07-08-016.png",
+    "scroll/07-08-017.png",
+    "scroll/07-08-018.png",
+    "scroll/07-08-019.png"
+  ],
+  "status": "complete",
+  "reviewStatus": "all 19 cuts passed source, story, lettering, character and 390px review; Naver JPG export and manifest verified; scoped hook passed",
+  "exportDirectory": "../../upload_ready/naver_challenge/07-08",
+  "artworkReviewStatus": {
+    "state": "passed",
+    "assetCount": 19,
+    "completedAt": "2026-11-27"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-27",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-27"
+  }
+}

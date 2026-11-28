@@ -1,0 +1,54 @@
+{
+  "id": "06-06",
+  "title": "선물거래전략-(1) 투기거래, 헤지거래",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 06 선물거래전략-(1) 투기거래, 헤지거래",
+  "sourcePage": "Printed pp. 321-324 / p1195 physical PDF pp. 969-972",
+  "sourceDetails": "Visually checked the complete Topic 06 passage on p1195 physical pp.969-972 (printed pp.321-324); physical p.973 starts Topic 07, printed p.325. All examples and calculations are from these pages.",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "투기손익·헤지방향·베이시스위험·계약수와최소분산비율의단위를구별한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 12,
+  "scrollAssets": [
+    "scroll/06-06-001.png",
+    "scroll/06-06-002.png",
+    "scroll/06-06-003.png",
+    "scroll/06-06-004.png",
+    "scroll/06-06-005.png",
+    "scroll/06-06-006.png",
+    "scroll/06-06-007.png",
+    "scroll/06-06-008.png",
+    "scroll/06-06-009.png",
+    "scroll/06-06-010.png",
+    "scroll/06-06-011.png",
+    "scroll/06-06-012.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-06",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 12,
+    "completedAt": "2026-11-17",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-17",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-17"
+  },
+  "sourcePrintedPages": "321-324",
+  "sourcePhysicalPages": "969-972"
+}

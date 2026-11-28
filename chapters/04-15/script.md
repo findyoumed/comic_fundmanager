@@ -57,3 +57,7 @@
 ## 출처
 
 인쇄 pp.233–235 (PDF 물리 pp.1088–1090). Topic 15 표제와 운용 스타일의 의미, 스타일 종류, SRI, 성장 스타일·시가총액 스타일 보충문제 및 해설을 대조했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

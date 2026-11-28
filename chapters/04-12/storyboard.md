@@ -10,3 +10,7 @@
 8. 자산 비중조정의 거래비용을 선물매도 동적헤징으로 보완할 수 있지만 롤오버·베이시스 위험이 생길 수 있음을 설명한다.
 
 원전 범위: 인쇄 pp.226–227, PDF 물리 pp.1078–1079.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

@@ -65,3 +65,7 @@
 ## 원전 출처
 
 인쇄 pp.228–230 (PDF 물리 pp.1080–1085; p.228–230 중복 스캔 포함). p.228 패시브·액티브 개요, p.229 준액티브·혼합전략, p.230 전략별 추적오차와 인덱스 펀드 비용 예시를 대조했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

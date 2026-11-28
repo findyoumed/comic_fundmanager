@@ -1,0 +1,8 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": "원전 p1195 물리 pp.973-975와 인쇄 pp.325-327 경계를 확인했다. 9개 JPG를 순서대로 시각 검수했고, 001에서 F>S만으로 차익을 단정할 수 있는 오해를 제거했다. 전 컷 캐릭터·수식·화살표를 확인했으며 모든 JPG는 폭 690px, 파일당 5MB 이하, 합계 50MB 이하이고 manifest와 일치한다."
+}

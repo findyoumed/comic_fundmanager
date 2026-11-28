@@ -1,0 +1,55 @@
+{
+  "id": "06-16",
+  "title": "옵션가격결정-(1) 이항모형",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 16 옵션가격결정-(1) 이항모형",
+  "sourcePage": "인쇄 pp.351–353 / 현재 p1195 PDF 물리 pp.999–1001; 다음 Topic17 물리1002/인쇄354",
+  "sourceDetails": "# 06-16 이항모형 원전 사전 검토\n\n2026-11-17 캡처0999~1001의 인쇄351~353 전체와1002의 Topic17 인쇄354 시작을 시각 확인했다. 현재 p1195 PDF 물리999~1002 대응은 sources/chapter06-topic16-map.json에 기록한다.\n\n351의 기초 예제:무배당 주식 현재1000,1년 후1400 또는600,행사가1000,한 기간 무위험수익률10%. 콜 만기지급액은400 또는0. 헤지비율Δ=(400−0)/(1400−600)=0.5. Δ주식 매수−콜1매도의 만기가치는 두 상태 모두300이며 현재비용500−c=300/1.1이므로c=227.272727…이다.\n\n## 교재 중간 설명의 시점 혼용 보완\n\n351의500−c=300에서 얻은200을 현재 콜 가격으로 쓰지 않는다. 원문은 이를 ‘1기 후 가격’이라고 설명하지만 이200을 단순히 미래 콜 가격으로 해석하는 것도 맞지 않는다. 콜의 만기지급액은 상태별400/0이며 위험중립 기대지급액은250이다. 핵심은 현재 포트폴리오비용과 만기300을 할인 없이 같다고 놓지 않는 것이다. 바른 관계500−c=300/1.1을 직접 보여준다.\n\n352의 위험중립 계산은1000=(1400q+600(1−q))/1.1, q=0.625이고 c=(400q+0(1−q))/1.1=227.272727…이다. q를 실제 상승 전망확률62.5%라고 표현하지 않는다. 원전p 기호는 다른 회차 풋가격p와 혼동하지 않도록 만화에서는q로 통일한다. CFA Institute 공식 이항모형 설명의 복제/위험중립 접근을 참고했다: https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuing-derivative-one-period-binomial-model (2026-11-17 확인).\n\n교재 CCW(1,Δ)는 콜1매도+주식Δ매수의 두 상태 헤지 구성으로 설명한다. 이를 일반적인 주식1+콜1매도의 완전 커버드콜과 같은 비율이라고 쓰거나 실제 시장 모든 경로에서 무위험이라고 확대하지 않는다. 한 기간 두 상태·무차익·무배당·일관된 금리와 거래조건의 모형 가정을 명시한다.\n\n## 별도 예제 검산\n\n- 352:현재1000,만기1300/800,K1000인 별도 예제의 Δ=(300−0)/(1300−800)=0.6. 앞 예제의1400/600을 섞지 않는다.\n- 353:현재100,만기120/80,K100,r10%,위험중립q0.75인 별도 예제. c=(20×0.75)/1.1=13.636363…이다. 일반 소수둘째자리 반올림은13.64이며 교재13.63은 원문 근사 표기로 별도 명시한다.13.63이 정확한 반올림값이라고 쓰지 않는다.\n\n모형의 콜 지급액과 프리미엄 차감 후 순손익을 구별한다. 선택지·시험 메모는 복제하지 않는다. 그림·실제JPG·모바일 검토는 아직 없고 제작 준비 단계다.\n",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "복제와 위험중립 두 방법으로 이항모형 가격을 계산하고 현재/만기 및 실제/위험중립 확률을 구별한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 12,
+  "scrollAssets": [
+    "scroll/06-16-001.png",
+    "scroll/06-16-002.png",
+    "scroll/06-16-003.png",
+    "scroll/06-16-004.png",
+    "scroll/06-16-005.png",
+    "scroll/06-16-006.png",
+    "scroll/06-16-007.png",
+    "scroll/06-16-008.png",
+    "scroll/06-16-009.png",
+    "scroll/06-16-010.png",
+    "scroll/06-16-011.png",
+    "scroll/06-16-012.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-16",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 12,
+    "completedAt": "2026-11-19",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-19",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-19"
+  },
+  "sourcePrintedPages": "351–353",
+  "sourcePhysicalPages": "999–1001",
+  "reviewStatus": "Pending release: visible source-reference wording is present in 06-16-011. Existing PNG/JPGs are preserved under the no-new-art scope."
+}

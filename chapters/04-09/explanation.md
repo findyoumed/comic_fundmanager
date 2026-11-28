@@ -1,4 +1,4 @@
-﻿# 04-09 개념 해설
+# 04-09 개념 해설
 
 전술적 자산배분의 대표 실행도구는 가치평가모형, 기술적 분석, 포뮬러 플랜이다.
 
@@ -14,3 +14,7 @@
 - 인쇄 p.220: 정률법·정액법, 가치평가와 투자위험 인내 과정
 - 인쇄 p.221: 펀드수익률-주가 관계, 전술적 자산배분과 포트폴리오 보험전략
 - PDF 물리 pp.1069–1072(물리 p.1072는 p.221 중복)
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

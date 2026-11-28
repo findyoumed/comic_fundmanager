@@ -4,5 +4,13 @@
   "character_consistency": "passed",
   "source_accuracy": "passed",
   "naver_export_check": "passed",
-  "notes": "7컷 PNG와 690x1035 JPG를 모바일 폭 미리보기에서 확인했다. 인쇄 pp.242–243의 표준편차 분포, 총위험과 잔차위험 구분, 추적오차 정의, ETF 보충문제 및 해설을 대조했다. 총위험에서 액티브가 항상 더 크다고 쓰지 않았고, ETF 비교를 교재 문제의 기준으로 한정했다. 캐릭터는 승인 이미지 chapters/14/014.png와 비교했다. JPG는 각 5MB 이하이다."
+  "notes": "7컷 PNG와 690x1035 JPG를 모바일 폭 미리보기에서 확인했다. 인쇄 pp.242–243의 표준편차 분포, 총위험과 잔차위험 구분, 추적오차 정의, ETF 보충문제 및 해설을 대조했다. 총위험에서 액티브가 항상 더 크다고 쓰지 않았고, ETF 비교를 교재 문제의 기준으로 한정했다. 캐릭터는 승인 이미지 chapters/14/014.png와 비교했다. JPG는 각 5MB 이하이다.",
+  "sourceMappingClarification": {
+    "verifiedAt": "2026-11-28",
+    "activePdf": "../../책_투자자산운용사_p1195.pdf",
+    "pdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "printedPages": "242–243",
+    "physicalPages": "889–890",
+    "note": "Legacy review notes are retained. Active mapping uses the selected p1195 PDF and CHAPTER_04_SOURCE_CROSSWALK.md."
+  }
 }

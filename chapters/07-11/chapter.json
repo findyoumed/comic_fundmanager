@@ -1,0 +1,62 @@
+{
+  "id": "07-11",
+  "title": "성과를 공정하게 알리기",
+  "sourceChapter": 7,
+  "sourceTopic": "Topic 11 성과를 공정하게 알리기",
+  "sourcePage": "395–396",
+  "sourcePhysicalPages": [
+    1043,
+    1044
+  ],
+  "sourcePdf": "책_투자자산운용사_p1476.pdf",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "GIPS 성과발표 목적과 컴포지트, 수익률 계산, 공시, 독립 검증 규칙을 초보자 눈높이에서 이해한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "preproductionGate": "preproduction_gate.json",
+  "sourceContentReview": "source_content_review.json",
+  "visualSourceAudit": "visual_source_audit.json",
+  "narrativeAudit": "webtoon_narrative_audit.json",
+  "plannedCutCount": 18,
+  "scrollAssets": [
+    "scroll/07-11-001.png",
+    "scroll/07-11-002.png",
+    "scroll/07-11-003.png",
+    "scroll/07-11-004.png",
+    "scroll/07-11-005.png",
+    "scroll/07-11-006.png",
+    "scroll/07-11-007.png",
+    "scroll/07-11-008.png",
+    "scroll/07-11-009.png",
+    "scroll/07-11-010.png",
+    "scroll/07-11-011.png",
+    "scroll/07-11-012.png",
+    "scroll/07-11-013.png",
+    "scroll/07-11-014.png",
+    "scroll/07-11-015.png",
+    "scroll/07-11-016.png",
+    "scroll/07-11-017.png",
+    "scroll/07-11-018.png"
+  ],
+  "status": "complete",
+  "reviewStatus": "all 18 cuts passed source, narrative, lettering, character and 390px review; Naver JPG export and manifest verified; scoped hook passed",
+  "exportDirectory": "../../upload_ready/naver_challenge/07-11",
+  "artworkReviewStatus": {
+    "state": "passed",
+    "assetCount": 18,
+    "completedAt": "2026-11-27"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-27",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-27"
+  }
+}

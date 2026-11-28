@@ -1,0 +1,52 @@
+{
+  "id": "06-18",
+  "title": "기초자산의 변동성",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 18 기초자산의 변동성",
+  "sourcePage": "인쇄 pp.356–357 / 현재 p1195 PDF 물리 pp.1004–1005; 다음 Topic 경계1006/인쇄358",
+  "sourceDetails": "# 06-18 기초자산 변동성 원전 사전 검토\n\n2026-11-17 캡처1004~1005의 인쇄356~357 전체와1006의 Topic19 인쇄358 시작을 시각 확인했다. 현재 p1195 물리1004~1006 대응은 sources/chapter06-topic18-map.json에 기록했다.\n\n## 정의와 원전 표현 보완\n\n과거변동성은 관측된 과거 가격/수익률로 측정하고, 내재변동성은 현재 옵션가격에 모형이 맞도록 역산한σ다. 원전의 ‘미래에 실현될 내재변동성’을 미래 실현값을 알고 있다는 뜻으로 쓰지 않는다. 과거변동성이 가격형성이나 추정에 전혀 쓰이지 않는다는 일반 주장으로도 옮기지 않는다. 다른 입력과 모형을 정한 뒤 시장가격에서 역산하는 개념을 설명한다.\n\n원전356 스머크 개념도는 세로σ_IV,가로K/S이며 콜 기준 왼쪽내가격→가운데등가격→오른쪽외가격으로 가면서 상승한다.357 스마일 그림은 같은축에서 가운데등가격 부근이 낮고 양끝이 높다. 두 그림 모두 교재 개념도이며 실제IV 수치를 만들지 않는다. 축 방향을 바꾸거나 풋의 내가격/외가격을 콜과 동일하게 붙이지 않는다.\n\n기울기 방향을 모든 주식·시장·기간의 보편 법칙으로 주장하지 않는다. CME 공식 자료는 주식류에서 흔한 음의스큐와 일부상품에서의 반대방향 등을 구별한다. 교재의1987년 전후 설명은 교재의 역사적 맥락으로만 두며 모든 시장의 형태가 그날 일률적으로 바뀌었다는 뜻으로 쓰지 않는다. 스마일/스머크 이름이 수익 보장이나 확정 예측을 뜻하지 않는다.\n\n## 공식 보완 (2026-11-17 확인)\n\n- https://www.optionseducation.org/referencelibrary/faq/technical-information — 관측 과거변동성과 가격에서 유도하는 내재변동성의 구별.\n- https://www.cmegroup.com/content/dam/cmegroup/education/files/time-and-volatility-2013-08-14.pdf — 시장에 따라 반대 방향의스큐나스마일이 나타날 수 있음.\n- https://www.cmegroup.com/education/courses/introduction-to-cvol/learn-about-convexity — 행사가별 내재변동성 모양과 기울기/곡률의 구별.\n\n같은 기초자산·만기에서 여러행사가의IV를 비교한다. 변동성가로축은 시간이나주가이동경로가 아니다. 그래프를 그릴 때 세로축에는 임의 수익률·보장수익·IV%를 넣지 않는다. 그림·실제JPG·모바일 검토가 없는 준비 문서다.\n",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "과거/내재 변동성을 구별하고 콜 기준 K/S 축에서 교재 스마일·스머크를 읽는다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 8,
+  "scrollAssets": [
+    "scroll/06-18-001.png",
+    "scroll/06-18-002.png",
+    "scroll/06-18-003.png",
+    "scroll/06-18-004.png",
+    "scroll/06-18-005.png",
+    "scroll/06-18-006.png",
+    "scroll/06-18-007.png",
+    "scroll/06-18-008.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-18",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 8,
+    "completedAt": "2026-11-20",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-20",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-20"
+  },
+  "mobileReview": "passed at 390px width",
+  "sourcePrintedPages": "356–357",
+  "sourcePhysicalPages": "1004–1005",
+  "reviewStatus": "Pending release: visible source-reference wording is present in 06-18-005, 06-18-007. Existing PNG/JPGs are preserved under the no-new-art scope."
+}

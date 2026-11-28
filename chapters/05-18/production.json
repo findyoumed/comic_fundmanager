@@ -3,7 +3,7 @@
   "title": "채권운용전략-(2) 소극적인 전략",
   "sourceChapter": "제3과목 제5장 채권투자운용/투자전략",
   "sourceTopic": "Topic 18 채권운용전략-(2) 소극적인 전략",
-  "sourcePage": "인쇄 pp.302–303 / 현재 p1195 PDF 물리 pp.950–951. 보완302 원본은 sources/supplements/chapter05/printed-302.png에 보존.",
+  "sourcePage": "?? pp.302?303 / p1195 PDF ?? pp.950?951",
   "sourceDetails": "2026-11-16 사용자 수동 보완0950.png의 Topic18 시작 인쇄302와 기존0948.png의 인쇄303 전체를 시각 대조했다. 원전 물리p.1172는 인쇄304 보충문제 구간으로 Topic본문과 구분한다. 파일명 순서로 원전 순서를 추정하지 않는다.",
   "goal": "다섯 소극적 전략을 구분하고 듀레이션 면역과 순자산가치 면역의 조건·계산·한계를 설명한다.",
   "conflict": "금리 예측에 지친 초보가 소극적 전략을 무관리·무위험으로 오해한다. 목표와 위험을 맞추는 과정으로 그 오해를 푼다.",
@@ -254,7 +254,7 @@
     }
   ],
   "historicalSourcePage": "인쇄pp.302–303: 사용자 보완PNG sources/supplements/chapter05/printed-302.png + p1476 PDF 물리p.1171(인쇄303)",
-  "sourcePdf": "../../../책_투자자산운용사_p1195.pdf",
+  "sourcePdf": "../../책_투자자산운용사_p1195.pdf",
   "currentPdfMappingVerifiedAt": "2026-11-16",
   "status": "complete",
   "imageGenerationStatus": {
@@ -275,5 +275,21 @@
     "scroll/05-18-009.png",
     "scroll/05-18-010.png",
     "scroll/05-18-011.png"
-  ]
+  ],
+  "sourceStatus": "source-verified",
+  "sourceReview": "source_review.md",
+  "sourcePrintedPages": "302?303",
+  "sourcePhysicalPages": "950?951",
+  "exportDirectory": "../../upload_ready/naver_challenge/05-18",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "sourceEvidence2026-11-28": {
+    "pdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "printedPages": "302?303",
+    "physicalPages": "950?951",
+    "sourceScanSha256ByFilename": {
+      "0950.png": "e2f315c55ac79f71d4e3c9d0ec21cc6d10f0b97ce4ce730154753abc25e143b4",
+      "0948.png": "f24c794256479296e7c2c5c9cc05c5570a9c642c281558e3c5d13f57d92d5d43"
+    },
+    "verifiedAgainst": "visually inspected page footer/content and per-cut claims"
+  }
 }

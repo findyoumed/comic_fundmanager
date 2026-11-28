@@ -1,4 +1,4 @@
-﻿# 04-08 콘티
+# 04-08 콘티
 
 1. 전략적 자산배분과 전술적 자산배분의 차이를 상황극으로 연다. 전술적 조정은 중·단기이며 사전에 정한 허용범위 안에서 이뤄진다는 점과, 과대·과소평가를 판단하지 못하면 초기 전략 배분을 유지한다는 조건을 설명한다.
 2. 역투자전략은 내재가치 대비 저평가 자산 매수·고평가 자산 매도라는 가치 판단을 중심에 둔다. 가격 하락·상승 자체가 무조건 매매 신호인 것처럼 표현하지 않는다. 집단행동 때문에 실제 수행이 어렵다는 원전 주의를 덧붙인다.
@@ -7,3 +7,7 @@
 5. 전술적 자산배분 변경에 따른 성과책임은 결정자에게 있음을 정리하고, 전략적 장기기준과 전술적 중·단기 조정을 비교한다.
 
 원전 범위: 인쇄 pp.217–218, PDF 물리 pp.1065–1068(물리 p.1066 중복 스캔 포함).
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

@@ -1,0 +1,51 @@
+{
+  "id": "06-09",
+  "title": "옵션기초",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 09 옵션기초",
+  "sourcePage": "인쇄 pp.330–332 / p1195 물리 pp.978–980",
+  "sourceDetails": "2026-11-17에 p1195 물리 pp.978–980의 Topic 09 본문을 시각 대조했다. 물리 p.981에서 인쇄 p.333 Topic 10 옵션내재가치와 옵션가격이 시작한다. 옵션의 정의, 유럽형·미국형 행사 시점, 네 기본 포지션 손익과 위험 관련 설명은 인쇄 pp.330–332에서 확인했다. Verified 2026-11-28 by direct render of available p1195 PDF (SHA256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd), printed footer/topic boundaries, and matching project scan files: 0978.png sha256=48b0abb3c3a1232cb9a59f657d0b55673a7f98814c7e8100b50a320ee5943eb8, 0979.png sha256=f499876a1993d1cd3b84af5ec90f1cfd81e6bbeb1d57b5469ced646dcadf790a, 0980.png sha256=d5b0322c5fc03b619019b09647ee1786b2f737620924ce098c0375f47c9fe6a4.",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "옵션의 권리·의무를 구분하고 콜·풋 매수·매도 네 기본 포지션의 만기손익과 위험한도를 설명한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 9,
+  "scrollAssets": [
+    "scroll/06-09-001.png",
+    "scroll/06-09-002.png",
+    "scroll/06-09-003.png",
+    "scroll/06-09-004.png",
+    "scroll/06-09-005.png",
+    "scroll/06-09-006.png",
+    "scroll/06-09-007.png",
+    "scroll/06-09-008.png",
+    "scroll/06-09-009.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-09",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 9,
+    "completedAt": "2026-11-17",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-17",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-17"
+  },
+  "sourcePrintedPages": "330–332",
+  "sourcePhysicalPages": "978–980"
+}

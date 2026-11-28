@@ -12,10 +12,39 @@
   "storyboard": "storyboard.md",
   "explanation": "explanation.md",
   "imagePrompts": "image_prompts.md",
-  "status": "script-ready-art-pending",
+  "status": "complete",
   "plannedCutCount": 8,
-  "scrollAssets": [],
+  "scrollAssets": [
+    "scroll/06-01-001.png",
+    "scroll/06-01-002.png",
+    "scroll/06-01-003.png",
+    "scroll/06-01-004.png",
+    "scroll/06-01-005.png",
+    "scroll/06-01-006.png",
+    "scroll/06-01-007.png",
+    "scroll/06-01-008.png"
+  ],
   "review": "webtoon_review.json",
   "exportDirectory": "../../upload_ready/naver_challenge/06-01",
-  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv"
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 8,
+    "completedAt": "2026-11-17",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-17",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-17"
+  },
+  "sourcePrintedPages": "310–311",
+  "sourcePhysicalPages": "958–959"
 }

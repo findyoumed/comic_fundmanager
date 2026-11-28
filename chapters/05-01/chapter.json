@@ -24,5 +24,8 @@
   "review": "webtoon_review.json",
   "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
   "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?osType=COMMONOS&ostype=commonos",
-  "naverRequirementsVerifiedAt": "2026-11-13"
+  "naverRequirementsVerifiedAt": "2026-11-13",
+  "plannedCutCount": 7,
+  "sourcePrintedPages": "252–253",
+  "sourcePhysicalPages": "1109–1110"
 }

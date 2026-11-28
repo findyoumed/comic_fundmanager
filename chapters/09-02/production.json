@@ -1,0 +1,32 @@
+{
+  "id": "09-02",
+  "scope": "Part A candidate dialogue synchronization and visual equation labels only",
+  "sourceChapter": "?9? ??????",
+  "sourceTopic": "Topic 02 ?????? ??????",
+  "sourcePage": "?? pp.437?439 (PDF ?? pp.1343?1345)",
+  "sourceDetails": null,
+  "cuts": [
+    {
+      "cut": "09-02-004",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "이번 계산 예에서는 X의 표준편차가 0.2, Y가 0.3이고 상관계수가 -1이라고 가정해 볼게."
+        }
+      ],
+      "labels": []
+    },
+    {
+      "cut": "09-02-007",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "공식에 숫자를 대입해 계산하면, X 자산 비중은 약 64.52%가 돼!"
+        }
+      ],
+      "labels": [
+        "wX=(0.25−0.05)/(0.16+0.25−2×0.05)=0.20/0.31≈0.6452"
+      ]
+    }
+  ]
+}

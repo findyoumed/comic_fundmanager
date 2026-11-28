@@ -1,0 +1,49 @@
+{
+  "id": "06-14",
+  "title": "풋-콜 패리티를 활용한 차익거래(컨버전과 리버설)",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 14 풋-콜 패리티를 활용한 차익거래(컨버전과 리버설)",
+  "sourcePage": "인쇄 pp.348 / 현재 p1195 PDF 물리 pp.996; 다음 Topic 경계997/인쇄349",
+  "sourceDetails": "# 06-14 컨버전과 리버설 원전 사전 검토\n\n2026-11-17 캡처0996의 인쇄348 전체와0997의 Topic15 인쇄349 시작을 직접 시각 확인했다. 현재 p1195 물리996~997 대응은 sources/chapter06-topics13-14-map.json에 기록했다.\n\n컨버전:c+B>p+S에서 비싼 콜+채권을 팔고 싼 풋+현물을 산다. 포지션은−c+p+S−B. B는 만기K를 지급하는 채권 현재가치이며−B는 채권발행/차입이다. 포지션의 현재 가치가 음수라는 것은 거래 시작 때 현금이 유입된다는 뜻이다. 초기 현금흐름은 c+B−p−S>0, 만기 네 다리 합계0이다.\n\n리버설:c+B<p+S에서 반대로+c−p−S+B. 초기 현금흐름은p+S−c−B>0, 만기 합계0이다. 채권 매수는 자금 운용, 채권 발행은 자금 조달이다. ‘매수차익거래’라는 분류만 보고 네 다리를 모두 매수로 표시하지 않는다.\n\n원전 ‘합성선물’은 콜 매수·풋 매도가 S_T−K, 반대가 K−S_T인 만기 선도형 구조라는 뜻으로 설명한다. 거래소 선물의 증거금·일일정산·최초가치까지 동일하다고 쓰지 않는다. 옵션 구성의 초기 프리미엄과 채권 조달/운용을 함께 봐야 한다.\n\n06-13의 유럽형·동일기초자산/행사가/만기·무배당·일관된 할인·무마찰 등 가정을 유지한다. 실제 시장에서는 거래비용·공매도/차입 제약·매수매도 호가·배정/체결 위험으로 단순한 표면 괴리가 실현 차익을 보장하지 않는다. 임의 시장가격·수익률·현재 세율은 추가하지 않는다.\n\nS_T≥K:컨버전 −(S_T−K)+0+S_T−K=0. S_T<K:0+(K−S_T)+S_T−K=0. 리버설은 반대 부호로0이다. 부호·초기현금흐름과 현재 포지션가치를 구별해 검산한다. 선택지 원문은 복제하지 않는다. 제작 준비이며 그림과 실제JPG 검토는 미완료다.\n",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "가격 괴리의 방향에 따라 컨버전·리버설 네 다리와 현금흐름 부호를 구분한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 7,
+  "scrollAssets": [
+    "scroll/06-14-001.png",
+    "scroll/06-14-002.png",
+    "scroll/06-14-003.png",
+    "scroll/06-14-004.png",
+    "scroll/06-14-005.png",
+    "scroll/06-14-006.png",
+    "scroll/06-14-007.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-14",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 7,
+    "completedAt": "2026-11-19",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-19",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-19"
+  },
+  "sourcePrintedPages": "348",
+  "sourcePhysicalPages": "996"
+}

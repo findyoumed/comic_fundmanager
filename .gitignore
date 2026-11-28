@@ -6,8 +6,21 @@
 # Python bytecode caches
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
 
 # Windows system files
 desktop.ini
 Desktop.ini
 Thumbs.db
+
+# macOS system metadata
+.DS_Store
+
+# Editor swap and backup files
+*.swp
+*.swo
+*~

@@ -1,0 +1,32 @@
+{
+  "id": "09-08",
+  "scope": "Part A candidate dialogue synchronization and visual equation labels only",
+  "sourceChapter": "제9장 분산투자기법",
+  "sourceTopic": "Topic 08 포트폴리오 투자전략",
+  "sourcePage": "인쇄 pp.458–460 (PDF 물리 pp.1366–1368)",
+  "sourceDetails": null,
+  "cuts": [
+    {
+      "cut": "09-08-004",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "맞아. 스타일, 내재가치, 베타, 이상현상 활용 같은 방법이 있어. 예를 들어 강세장에서는 고베타, 약세장에서는 저베타를 고르기도 하지."
+        }
+      ],
+      "labels": []
+    },
+    {
+      "cut": "09-08-009",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "그래. 알파를 잔차분산으로 나눠 각 종목의 평가비율을 구해. 각 종목의 평가비율을 전체 평가비율의 합으로 나누면 비중이 나와."
+        }
+      ],
+      "labels": [
+        "평가비율 = αj / σ(ej)^2"
+      ]
+    }
+  ]
+}

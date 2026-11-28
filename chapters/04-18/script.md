@@ -41,10 +41,10 @@
 ### 04-18-005.png — 문제 속 섹터 제약 예시
 
 남자 친구: 벤치마크 섹터 비중을 기준으로 범위를 정하는 문제도 있네.
-누나: 교재 예시는 각 산업 비중을 벤치마크의 50%에서 150% 사이로 제한했어.
-여자 친구: 이건 교재 문제의 조건이지, 언제나 쓰는 기준은 아니야.
+누나: 이 예시에서는 각 산업 비중을 벤치마크의 50%에서 150% 사이로 제한했어.
+여자 친구: 이건 문제에서 정한 조건이지, 언제나 쓰는 기준은 아니야.
 
-화면: ‘교재 보충문제의 예시 조건’이라는 표지를 크게 붙이고, 벤치마크 섹터 비중 주변에 허용범위 50%–150%를 표시한다. 수치를 일반 투자 규칙으로 보이지 않게 한다.
+화면: ‘예시 조건’이라는 표지를 크게 붙이고, 벤치마크 섹터 비중 주변에 허용범위 50%–150%를 표시한다. 수치를 일반 투자 규칙으로 보이지 않게 한다.
 
 ### 04-18-006.png — 어떤 조건에 어떤 모형?
 
@@ -65,3 +65,7 @@
 ## 출처
 
 인쇄 pp.240–241 (PDF 물리 pp.1096–1097). Topic 18 표제, 포트폴리오 모형 개요, 종류, 선형계획 제약조건과 보충문제 해설을 대조했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

@@ -1,0 +1,30 @@
+{
+  "id": "07-02",
+  "title": "성과평가 1단계(펀드의 회계처리)",
+  "sourceChapter": "제3과목 제7장 투자운용결과분석",
+  "sourceTopic": "Topic 02 성과평가 1단계(펀드의 회계처리)",
+  "sourcePage": "인쇄 pp.371–372 / 현재 p1195 PDF 물리 pp.1019–1020; 다음 Topic 경계1021/인쇄373",
+  "sourceDetails": "# 07-02 펀드 회계처리 원전 사전 검토\n\n2026-11-17 캡처1019~1020의 인쇄371~372 전체와1021의 다음 Topic03 인쇄373 시작을 직접 시각 확인했다. 현재 p1195 PDF 물리1019~1021의 캡처 대응은 sources/chapter07-topics01-02-map.json에 기록했으며 PDF 하단 인쇄쪽수도 시각 대조했다.\n\n본문은 공정가치 평가,발생주의,체결일 기준의 세 축이다. 공정가치는 신뢰할 시장가격을 우선하고, 시가가 없으면 적절한 절차와 기준에 따른 평가가 필요하다. 교재의 비거래채권 외부평가가격 예시는 운용사가 근거 없이 가격을 정하지 않는다는 취지다. 모든 자산에 같은 외부가격을 법적으로 의무 사용한다거나 외부평가가격이 항상 정확하다는 주장으로 확대하지 않는다.\n\n발생주의는 현금 수입·지출과 손익 발생을 구별한다. 체결이 확정되면 결제 전 미수·미지급 등 관련 항목을 반영하는 원리를 설명한다. 주문만 넣은 시점과 체결일,현금 결제일을 구별한다. 현금잔액만 보고 펀드의 가치·손익을 판단하는 오해를 다룬다.\n\n## 현재 공식 기준 보완 (2026-11-17 확인)\n\nGIPS Standards Handbook for Firms: https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/\n\nGIPS 성과계산에는 공정가치·체결일 회계 요건과 이자수익 투자자산의 발생주의 요건이 있다. 현금·현금성자산 이자는 현금주의를 사용할 수 있는 예외가 있으므로 ‘모든 현금수입도 예외 없이 발생주의’라고 쓰지 않는다. 해설의 정상 실무 인식기간을 현행 모든 시장의 고정T+3 결제규칙으로 제시하지 않는다.\n\nGIPS 성과계산과 일반 재무제표 회계기준을 구별한다. 정상매매 금융자산에 거래일/결제일 회계 규정이 있는 IFRS9를 두고 모든 종류의 재무회계에서 결제일 기준이 금지된다고 단정하지 않는다. 공식 기준 제정기관 보완: https://standards.aasb.gov.au/node/3444 . 회계 목적과 적용 기준을 구별하는 보완 설명이다.\n\n교재1998·2005·2011 연도 메모와 국내 기준가격 표시단위1000/5000은 교재의 역사·예시 맥락으로 분리하며 최신 보편 규칙으로 추가하지 않는다. NAV에 기초한 가치와 기준가격의 단위 표시를 현금잔액과 혼동하지 않는다. 제작 준비이며 그림·실제JPG·모바일 검토는 아직 없다.\n",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "공정가치·발생주의·체결일 기준을 구분하고 현금잔액과 펀드가치를 혼동하지 않는다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "../../planning/07-02/image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 8,
+  "scrollAssets": [
+    "scroll/07-02-001.png",
+    "scroll/07-02-002.png",
+    "scroll/07-02-003.png",
+    "scroll/07-02-004.png",
+    "scroll/07-02-005.png",
+    "scroll/07-02-006.png",
+    "scroll/07-02-007.png",
+    "scroll/07-02-008.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/07-02",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv"
+}

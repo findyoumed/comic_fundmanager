@@ -1,20 +1,70 @@
-﻿{
-    "format":  "naver-webtoon-vertical-scroll",
-    "episode":  "08-04",
-    "mobile_readability":  "passed",
-    "scroll_flow":  "passed",
-    "character_consistency":  "passed",
-    "source_accuracy":  "passed",
-    "naver_export_check":  "passed",
-    "notes":  [
-                  "Three sequential segments saved as 08-04-001.png through 08-04-003.png.",
-                  "Episode title appears only in segment 001.",
-                  "All segments previewed stacked at 375px mobile width; dialogue and the horizontal LM segment remain readable.",
-                  "Character designs compared with approved reference chapters/14/014.png.",
-                  "Printed pp.409–411 were visually checked against the liquidity-trap definition, horizontal LM, policy effects, Pigou effect, Ricardian equivalence, and rational-expectations argument.",
-                  "Four numbered scroll segments now cover the verified Topic 4 range; the earlier three-cut version is preserved under scroll/draft-v1/.",
-                  "375px stacked mobile preview checked after replacement; source notes remain cautious about theory assumptions.",
-                  "Current Naver export specifications remain unverified.",
-                  "업로드용 JPG 가로 690px, 파일당 5MB 이하, 회차당 50MB 이하를 확인했다. 네이버웹툰 공식 도전만화 안내 기준."
-              ]
+{
+  "format": "naver-webtoon-vertical-scroll",
+  "episode": "08-04",
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": [
+    "Three sequential segments saved as 08-04-001.png through 08-04-003.png.",
+    "Episode title appears only in segment 001.",
+    "All segments previewed stacked at 375px mobile width; dialogue and the horizontal LM segment remain readable.",
+    "Character designs compared with approved reference chapters/14/014.png.",
+    "Printed pp.409–411 were visually checked against the liquidity-trap definition, horizontal LM, policy effects, Pigou effect, Ricardian equivalence, and rational-expectations argument.",
+    "Four numbered scroll segments now cover the verified Topic 4 range; the earlier three-cut version is preserved under scroll/draft-v1/.",
+    "375px stacked mobile preview checked after replacement; source notes remain cautious about theory assumptions.",
+    "업로드용 JPG 가로 690px, 파일당 5MB 이하, 회차당 50MB 이하를 확인했다. 네이버웹툰 공식 도전만화 안내 기준.",
+    "2026-11-27: Current 390px previews visually inspected; current PNG hashes bound to this review.",
+    "2026-11-27: Official Naver Challenge specs rechecked: 690px width; JPG/GIF; <=5MB each and <=50MB per episode."
+  ],
+  "status": "reviewed; frozen artwork aligned to scripts/storyboards; 390px and exported JPGs passed",
+  "noNewArtAudit": {
+    "reviewedAt": "2026-11-27",
+    "artworkChanged": false,
+    "pngSha256": {
+      "08-04-001": "7bb7126b38280ee1158b584a762c332576aa7d01613a8b004037c24ef7423f43",
+      "08-04-002": "40a5e7b694ce8b012e97976d1f0c55e088fad4c39c0f8802809e935f24fb4797",
+      "08-04-003": "3635b493b19e1742c8b94ca3082d3f6987da95f71c29760f570c58e50d18b4f7",
+      "08-04-004": "83b92d0e2b0f5d64271ff45d85065e65fe701a3e90a9e46d9727600c4518f7f7"
+    },
+    "mobile390": {
+      "08-04-001": {
+        "path": "chapters/08-04/review_390/08-04-001.jpg",
+        "sha256": "ba955b6b53b25446dd2039c9e4eebd212d307d73c47d89ba85e758ff577f9fc9",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-04-002": {
+        "path": "chapters/08-04/review_390/08-04-002.jpg",
+        "sha256": "aaaf389dd2c21cb3fd6382f86c35fa48edc4b9da341b980d8ca403c8fce23b3f",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-04-003": {
+        "path": "chapters/08-04/review_390/08-04-003.jpg",
+        "sha256": "f5d135775855f5ed29f6e379d5fab1e9e1747d411964f3d718d6e51008076296",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      },
+      "08-04-004": {
+        "path": "chapters/08-04/review_390/08-04-004.jpg",
+        "sha256": "dcc34ffa31c3ea294ea4541c79575cf987a331d184ef659059731d3d12e2f1e0",
+        "width": 390,
+        "inspected": true,
+        "readable": true
+      }
+    },
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true
+  },
+  "publicationStatus": {
+    "state": "passed",
+    "jpgCount": 4,
+    "manifestRows": 4,
+    "completedAt": "2026-11-27"
+  }
 }

@@ -1,4 +1,4 @@
-﻿# 04-02 개념 해설
+# 04-02 개념 해설
 
 주식은 기대수익률이 높은 자산인 동시에 위험도 큰 편이다. 교재는 국내 주식과 채권의 상관관계가 0에 가깝고 해외주식과 국내주식의 상관성도 낮은 편이어서 분산투자 효과를 기대할 수 있다고 설명한다.
 
@@ -11,3 +11,7 @@
 - 인쇄 p.206: 주식투자의 기대수익·위험, 주식·채권·해외주식의 상관관계, 효율적 시장가설 세 형태
 - 인쇄 p.207: 강형 EMH의 함의 및 약형·준강형 개념 확인 문제
 - PDF 물리 pp.1051–1052
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

@@ -1,0 +1,272 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "reviewed_at": "2026-11-20",
+  "review_basis": "All nine final master PNGs were reviewed at full size and at 390px. All nine 690?1035 JPGs were visually reviewed at 390px in source order; values were reconciled to the visually checked printed pp.379?380.",
+  "per_cut": [
+    {
+      "cut": "07-05-001",
+      "status": "passed",
+      "note": "Benchmark shown as a prior operating guide and subsequent performance comparison."
+    },
+    {
+      "cut": "07-05-002",
+      "status": "passed",
+      "note": "Clarity, investability and measurability shown through action without invented values; rejected price/weight draft preserved in revisions."
+    },
+    {
+      "cut": "07-05-003",
+      "status": "passed",
+      "note": "Suitability, advance specification and reflection of current investment views shown through course-setting before outcome."
+    },
+    {
+      "cut": "07-05-004",
+      "status": "passed",
+      "note": "Market/style/composite and normal/custom portfolio types presented as categories whose actual design rules must be checked."
+    },
+    {
+      "cut": "07-05-005",
+      "status": "passed",
+      "note": "Textbook example A fund 15%, benchmark 10%, peer group 20%; differences +5pp and ?5pp are correct and not ratios."
+    },
+    {
+      "cut": "07-05-006",
+      "status": "passed",
+      "note": "Textbook absolute/relative evaluation wording distinguished from the prior episode?s absolute/relative risk classification."
+    },
+    {
+      "cut": "07-05-007",
+      "status": "passed",
+      "note": "Market-cap index formula is explicitly a textbook simplification; examples and adjustment caveat kept in source context."
+    },
+    {
+      "cut": "07-05-008",
+      "status": "passed",
+      "note": "KOBI30/120 values are labeled as textbook notation, not current specifications; duplicate duration bars removed."
+    },
+    {
+      "cut": "07-05-009",
+      "status": "passed",
+      "note": "Comparison conditions close the topic and lead to the next risk-adjusted performance measures."
+    }
+  ],
+  "composition_notes": "Uses time-transition hiking, three market actions, ship navigation, branching benchmark hall, running scene, two comparison windows, city-capital rooftop, open-book miniature sea, and a bridge handoff. Cut 005 was simplified to one set of source returns; cut 008 reduced duplicate duration labels.",
+  "limitations": "Some textbook category labels and KOBI values are necessarily text-dense; full-size PNGs and reduced-width exports were reviewed.",
+  "cuts_reviewed": {
+    "07-05-001": {
+      "script_and_labels": "visually checked against restored script and source scans",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-05-002": {
+      "script_and_labels": "visually checked against restored script and source scans",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-05-003": {
+      "script_and_labels": "visually checked against restored script and source scans",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-05-004": {
+      "script_and_labels": "visually checked against restored script and source scans",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-05-005": {
+      "script_and_labels": "visually checked against restored script and source scans",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-05-006": {
+      "script_and_labels": "visually checked against restored script and source scans",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-05-007": {
+      "script_and_labels": "visually checked against restored script and source scans",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-05-008": {
+      "script_and_labels": "visually checked against restored script and source scans",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    },
+    "07-05-009": {
+      "script_and_labels": "visually checked against restored script and source scans",
+      "phone_width_390px": "passed",
+      "speaker_and_tail": "passed",
+      "story_beat": "passed"
+    }
+  },
+  "noNewArtAudit": {
+    "mode": "frozen-art-reconciliation",
+    "status": "passed",
+    "artworkChanged": false,
+    "reviewedAt": "2026-11-28",
+    "sourceReviewBasis": "Directly viewed printed pp.379-380 and Topic 06 boundary p.381 scan images plus all nine existing PNGs. Restored script/storyboard matched visible lettering; all nine existing JPGs and 390px derivatives were checked. Percentage-point differences, six textbook benchmark attributes, index formula scope, and KOBI30/KOBI120 printed values were verified. No PNG was changed.",
+    "sourceImagePath": "책_투자자산운용사_p1476/1027.png",
+    "sourceImageSha256": "e6bd04e9dbcbfd0e240c4505c67d291caa129f35064de9efa9a0182de195e03e",
+    "additionalSourceImages": [
+      {
+        "path": "책_투자자산운용사_p1476/1028.png",
+        "sha256": "6ce4740dc201a1fd311b302cd1bce6142bf024297d0991402497feda479cf5b2"
+      },
+      {
+        "path": "책_투자자산운용사_p1476/1029.png",
+        "sha256": "58548b55392b3782b3f3221e066f3d9143ade166d7f8e2ca2545db40124586f8"
+      }
+    ],
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "perCut": {
+      "07-05-001": {
+        "sourcePage": "379",
+        "sourceClaims": "A benchmark is selected in advance to guide management and used after the period as an evaluation yardstick.",
+        "narrativeProgression": "Panel sequence and next-topic transition checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "b6986370f7fd1776661a876bc85f5deced20ad151bcb3a0286141b3b8cd79e07",
+        "jpgSha256": "63269cbbda683bdad84340abc7c761bddfb3c4f06a1eccfa9f41d27fea6c6df4",
+        "mobile390Sha256": "74a342c369192d7f237ae34af626b61443a6c459f00fccabe96af1dfc1659b18"
+      },
+      "07-05-002": {
+        "sourcePage": "379",
+        "sourceClaims": "The textbook lists clarity, investability, and measurability among its six benchmark attributes.",
+        "narrativeProgression": "Panel sequence and next-topic transition checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "6a761237ff8a1631d21fc7538f0edd153b41a36dc986ea4f74cb0b03437a52b3",
+        "jpgSha256": "70e4d0e764b7654b78505bb75980c60c07bc70a73fb79f27167233785cd7c8cf",
+        "mobile390Sha256": "b938fc3d63aa59616bae440a53802d0f3fda921fe9b9648f5b6e71597e271ead"
+      },
+      "07-05-003": {
+        "sourcePage": "379",
+        "sourceClaims": "The remaining listed attributes are appropriateness, specified in advance, and reflecting current investment opinions.",
+        "narrativeProgression": "Panel sequence and next-topic transition checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "9886ad0c36b00d88035e4e96b86fe4e49d2c82e5b5ae6da089dd126dcf32dd20",
+        "jpgSha256": "25c991e81277c7faf9100e1c2db220ba68a5f66373ba638c310f435394844516",
+        "mobile390Sha256": "8f7560a1c455cd59d38549dd0d93c181acbf87aa9095c39bcf5035339005fafb"
+      },
+      "07-05-004": {
+        "sourcePage": "379",
+        "sourceClaims": "Benchmark choice and portfolio design should fit the strategy; check composition, weights, liquidity, and measurement rules.",
+        "narrativeProgression": "Panel sequence and next-topic transition checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "249e5e44f0c5137f5e085fc6952bdfd267a3e37ae9bbb1535c9baccc6044be91",
+        "jpgSha256": "1d387c22884a8444331ef30200d2d75093aac6b6348cfed6dc3d97bf73295b09",
+        "mobile390Sha256": "bdfbf5e349cb40d1bb0d82bba5bc33340a0e20f031edc77bc99eb04643dcbe99"
+      },
+      "07-05-005": {
+        "sourcePage": "380",
+        "sourceClaims": "A 15% fund return is +5 percentage points versus a 10% benchmark and -5 percentage points versus a 20% peer group.",
+        "narrativeProgression": "Panel sequence and next-topic transition checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "60a8ef523b653217f997ab3d9f7a983902fdf280d18f0ee3182c99753c10ea68",
+        "jpgSha256": "87a667de872d5109a2af9884525649eaa18e45f29e4bb76c012dbda608ab9501",
+        "mobile390Sha256": "35f128d3ef4220d616149edb5cc4e0196e8daec21d260180b3e19a28708d82b4"
+      },
+      "07-05-006": {
+        "sourcePage": "379-380",
+        "sourceClaims": "In the textbook context, absolute/relative evaluation distinguishes benchmark comparison from peer-group comparison; do not conflate it with prior risk taxonomy.",
+        "narrativeProgression": "Panel sequence and next-topic transition checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "2c81b40336347cc34128fa80711e3675287363fba493bdfc4a3d20622de606c5",
+        "jpgSha256": "a1c76a0ed1bf78b111ef84540c482bc3092c8e6e75f875d7db2d053a9be9953e",
+        "mobile390Sha256": "e4268d954f7b947707f3605b764ccb824c9c7098dcf595ed3ddac8526fbb9102"
+      },
+      "07-05-007": {
+        "sourcePage": "380",
+        "sourceClaims": "The market-cap ratio is a simplified textbook index concept; real index calculations may apply corporate-action and divisor adjustments.",
+        "narrativeProgression": "Panel sequence and next-topic transition checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "fdb211223d17b20f5600a223bc268ed167edce2118c58350aa4d2d359f104475",
+        "jpgSha256": "3dc671b1a8225cf557a68053116f238b5bf5aeb5c9e56534811adf48b67e607c",
+        "mobile390Sha256": "9d7e94cb34dfcc8233798c78f53ba62a4571f488ac52b60bd74ed145b951e131"
+      },
+      "07-05-008": {
+        "sourcePage": "380",
+        "sourceClaims": "The textbook page prints KOBI30 as 30 constituents/duration 1.0 and KOBI120 as 120 constituents/duration 2.0; this is not asserted as a current index specification.",
+        "narrativeProgression": "Panel sequence and next-topic transition checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "d6cb392ad7114aa35eaa11a2b1b707baa45b0f143998190656614635ae02fa40",
+        "jpgSha256": "d87bb1846b724ae5ffa85d23262395fd3cc9b7f5fb218809daa46af10322dcba",
+        "mobile390Sha256": "dd96f833e792895d2fcc1817aa8eb681eb3c31853818b3736530c06fd775fbab"
+      },
+      "07-05-009": {
+        "sourcePage": "380",
+        "sourceClaims": "Align asset class, style, period, and cost before comparison; next topic is risk-adjusted performance.",
+        "narrativeProgression": "Panel sequence and next-topic transition checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "861f09342a7214ea5803805e5a0fca048daf1274d9cf441224e02b69a999fece",
+        "jpgSha256": "8d16a4cbb56e41e2f2be26a24cd594195924232bc7981e53913fac3b2362ce69",
+        "mobile390Sha256": "b5ce532611835f52ead70044f79cce1f6be8ffc8fdb465f40a0052a056dcb64b"
+      }
+    }
+  }
+}

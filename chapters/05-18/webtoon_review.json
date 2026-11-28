@@ -4,13 +4,15 @@
   "character_consistency": "passed",
   "source_accuracy": "passed",
   "naver_export_check": "passed",
-  "reviewedAt": "2026-11-16",
-  "notes": "11컷 PNG와 실제690px JPG를 전부 시각 검토했다. 원전302–303의 다섯전략·면역조건·듀레이션예제·69.62근사와 위험표현을 대조했다.006/009/010/011을 원전과 대본에 맞춰 교정하고 이전원화를보존했다. 출력파일규격과manifest도 확인했다.",
+  "reviewedAt": "2026-11-28",
+  "notes": "Frozen-art post-hoc reconciliation on 2026-11-28. Direct source mapping, all existing PNGs, 690px JPG exports, and 390px previews checked. No PNG was changed.",
   "sourceEvidence": "source_review.md",
   "visualReview": {
     "pngCuts": 11,
     "jpgCuts": 11,
-    "allActualJpgsOpened": true
+    "allJpgsOpened": true,
+    "mobile390Cuts": 11,
+    "allMobile390Inspected": true
   },
   "exportTotalBytes": 3175334,
   "corrections": [
@@ -35,5 +37,328 @@
       "change": "일반 투자습관 카드를 다섯 소극적 채권전략으로 교체"
     }
   ],
-  "naverOfficialGuide": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS"
+  "naverOfficialGuide": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "episode": "05-18",
+  "noNewArtAudit": {
+    "mode": "frozen-art-reconciliation",
+    "status": "passed",
+    "artworkChanged": false,
+    "reviewedAt": "2026-11-28",
+    "sourceReviewBasis": "Post-hoc reconciliation of existing frozen PNG masters against directly inspected source scan/PDF pages, synchronized script and storyboard, actual 690px JPG exports, and inspected 390px previews. This records current evidence and does not imply preproduction approval.",
+    "sourcePdfPath": "../../책_투자자산운용사_p1195.pdf",
+    "sourcePdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "printedPages": "302?303",
+    "physicalPages": "950?951",
+    "sourceScanSha256ByFilename": {
+      "0950.png": "e2f315c55ac79f71d4e3c9d0ec21cc6d10f0b97ce4ce730154753abc25e143b4",
+      "0948.png": "f24c794256479296e7c2c5c9cc05c5570a9c642c281558e3c5d13f57d92d5d43"
+    },
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "pngSha256": {
+      "05-18-001": "1eb98dbe5725cae928c32d0cd823271a8e5629a0d75fff0ffada5b90d978bc2e",
+      "05-18-002": "71c83366719b56fbeaa80900c4e015b170c53de26fdc6bf8221e0e0ee87a7b00",
+      "05-18-003": "363ff5f5e7695d86a15315c22f884cebf3d0c01d0451a7ae9fc0779b767f3908",
+      "05-18-004": "6973d583ac3fb28f58cefd08646b95581c88f6a5aeb9a818b8a2a0883ba55551",
+      "05-18-005": "367fcdd2a2b20cc8b9b1e7d420be8a1d5fcc86995d550b666e853e528a62806a",
+      "05-18-006": "16065678dc3bfa3aac2c2df403c3b5a3aa5c862926166c5a2541f4acbd918ee8",
+      "05-18-007": "40e8963e37dfd411477fa734cc3b422a879ce2c3623f953c21fad96605e35c47",
+      "05-18-008": "5f10614ced2db0634295d53f1e66a2cc9c11015350c04178dc69cab078b51490",
+      "05-18-009": "e7837f148b22e9e9a85734227d2d8cb3359780c0c306ba5479b24c39ff633259",
+      "05-18-010": "7bf70d487f1c1b7ce32f0cb925e85896514fcc658f872f13978d3a49b0d79966",
+      "05-18-011": "a1f101e36e64f9a4fe1e1a78b8290b21c2ef4d401976356b6f3789f184a4e3cd"
+    },
+    "jpgSha256": {
+      "05-18-001": "ef8d858c6f687e84eec77ab6184ac7e8fa818a605900b95fc6b6a68cc497315d",
+      "05-18-002": "ff79504700017f5417a1496ee390f40402b5e2509c561208a5c8239ca3a21d0b",
+      "05-18-003": "ca99b7eb6e7612cd6612ea82d168dd718c9d830608d1fa35a0b5635ea7e29e7b",
+      "05-18-004": "864b514c9bc137eb97ed0cc499279c5786899740b09002dcdfed9b749f7bf303",
+      "05-18-005": "5308b20b96902fb27882f8ff06686bea4243b0bafea6fd3d66bddb0c3fcea8a4",
+      "05-18-006": "2a06861b65e318d3f95da5fdcaff40b03f3958cb4c3e58ddff5d5c27491d857f",
+      "05-18-007": "c0e5fcfd87b6d927c8ac8ddbc9fb5f6c306341f2d1c7ce73a26e3f45d755eb67",
+      "05-18-008": "77a2060c52f0787f54480d626bdb93bcc911feae0faa12a217effe910b8fcb50",
+      "05-18-009": "517ad6843252df65d09fc50170d44bebcd86d806284c6918fab5854d4024cc11",
+      "05-18-010": "3529625dc6afc3e61417812e70fc64d099f342363646aaeb55bf85dc2f106a5e",
+      "05-18-011": "0cc903b912f72145f99dff36b085a3f8ca3cbb33df284e23af2e0846ae26e3ca"
+    },
+    "mobile390": {
+      "05-18-001": {
+        "sha256": "a5eb7d75c0e2c60b2dc0a4bbafa692619f278f2a285c0e0c36080a22cbd7e781",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-18-002": {
+        "sha256": "f26d2696bb69f59ffc002e33a715ee66b9d9eff52efcfbf8d4d666d2b8edb0a6",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-18-003": {
+        "sha256": "24f786c47c568b4148b8150f43ecff1e55e8bb14f92c316cfbccc398880ded1a",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-18-004": {
+        "sha256": "053e89cbf1131a8c1fa8cf09a910daa7fa9db7b51aef60dcc71907ee70626a85",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-18-005": {
+        "sha256": "c75b7d1f571cd24eb099c4fa97842bf045839712b316948d751b7e410fcdf723",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-18-006": {
+        "sha256": "fefe6a9cc308c261e05968284ebd8d7fee30aa001a16171137b4c7d33641cb0e",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-18-007": {
+        "sha256": "e43c722a91828b5bb76e3a2c44a3f99a0383dfc6b2c3380d1c059c0afbf62174",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-18-008": {
+        "sha256": "06dcaedb7dee611566bdea445e04509a7489cf5cbf75588ab8f0a70f60f569ef",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-18-009": {
+        "sha256": "fc0b9eab6cb11e727a8a5c3616425bbc695511ead69094420ee83b2e72c24f08",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-18-010": {
+        "sha256": "0c905fff60413d0acb2a1baa7041364b6e61300257a3534c48b44434413ce5c8",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-18-011": {
+        "sha256": "20bd5d215e2c67a9a61f6d9c3f02b600289baa56d8ce32bd492c89ef86fe744a",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      }
+    },
+    "perCut": {
+      "05-18-001": {
+        "printedPage": "302?303",
+        "sourceClaim": "Five passive strategy categories and goal framing, p.302",
+        "sourceScanFiles": [
+          "0950",
+          "0948"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "1eb98dbe5725cae928c32d0cd823271a8e5629a0d75fff0ffada5b90d978bc2e",
+          "jpgSha256": "ef8d858c6f687e84eec77ab6184ac7e8fa818a605900b95fc6b6a68cc497315d",
+          "mobile390Sha256": "a5eb7d75c0e2c60b2dc0a4bbafa692619f278f2a285c0e0c36080a22cbd7e781"
+        }
+      },
+      "05-18-002": {
+        "printedPage": "302?303",
+        "sourceClaim": "Buy-and-hold cash flows through maturity, p.302",
+        "sourceScanFiles": [
+          "0950",
+          "0948"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "71c83366719b56fbeaa80900c4e015b170c53de26fdc6bf8221e0e0ee87a7b00",
+          "jpgSha256": "ff79504700017f5417a1496ee390f40402b5e2509c561208a5c8239ca3a21d0b",
+          "mobile390Sha256": "f26d2696bb69f59ffc002e33a715ee66b9d9eff52efcfbf8d4d666d2b8edb0a6"
+        }
+      },
+      "05-18-003": {
+        "printedPage": "302?303",
+        "sourceClaim": "Laddering equal weights and reinvestment at the long end, p.302",
+        "sourceScanFiles": [
+          "0950",
+          "0948"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "363ff5f5e7695d86a15315c22f884cebf3d0c01d0451a7ae9fc0779b767f3908",
+          "jpgSha256": "ca99b7eb6e7612cd6612ea82d168dd718c9d830608d1fa35a0b5635ea7e29e7b",
+          "mobile390Sha256": "24f786c47c568b4148b8150f43ecff1e55e8bb14f92c316cfbccc398880ded1a"
+        }
+      },
+      "05-18-004": {
+        "printedPage": "302?303",
+        "sourceClaim": "Traditional immunization goal horizon/duration matching, p.302",
+        "sourceScanFiles": [
+          "0950",
+          "0948"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "6973d583ac3fb28f58cefd08646b95581c88f6a5aeb9a818b8a2a0883ba55551",
+          "jpgSha256": "864b514c9bc137eb97ed0cc499279c5786899740b09002dcdfed9b749f7bf303",
+          "mobile390Sha256": "053e89cbf1131a8c1fa8cf09a910daa7fa9db7b51aef60dcc71907ee70626a85"
+        }
+      },
+      "05-18-005": {
+        "printedPage": "302?303",
+        "sourceClaim": "Price risk vs reinvestment risk under rate changes, p.302",
+        "sourceScanFiles": [
+          "0950",
+          "0948"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "367fcdd2a2b20cc8b9b1e7d420be8a1d5fcc86995d550b666e853e528a62806a",
+          "jpgSha256": "5308b20b96902fb27882f8ff06686bea4243b0bafea6fd3d66bddb0c3fcea8a4",
+          "mobile390Sha256": "c75b7d1f571cd24eb099c4fa97842bf045839712b316948d751b7e410fcdf723"
+        }
+      },
+      "05-18-006": {
+        "printedPage": "302?303",
+        "sourceClaim": "Rebalancing and nonparallel-curve limitation, p.303",
+        "sourceScanFiles": [
+          "0950",
+          "0948"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "16065678dc3bfa3aac2c2df403c3b5a3aa5c862926166c5a2541f4acbd918ee8",
+          "jpgSha256": "2a06861b65e318d3f95da5fdcaff40b03f3958cb4c3e58ddff5d5c27491d857f",
+          "mobile390Sha256": "fefe6a9cc308c261e05968284ebd8d7fee30aa001a16171137b4c7d33641cb0e"
+        }
+      },
+      "05-18-007": {
+        "printedPage": "302?303",
+        "sourceClaim": "Net-asset immunization 100?DA=60?5; DA=3, p.303",
+        "sourceScanFiles": [
+          "0950",
+          "0948"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "40e8963e37dfd411477fa734cc3b422a879ce2c3623f953c21fad96605e35c47",
+          "jpgSha256": "c0e5fcfd87b6d927c8ac8ddbc9fb5f6c306341f2d1c7ce73a26e3f45d755eb67",
+          "mobile390Sha256": "e43c722a91828b5bb76e3a2c44a3f99a0383dfc6b2c3380d1c059c0afbf62174"
+        }
+      },
+      "05-18-008": {
+        "printedPage": "302?303",
+        "sourceClaim": "Asset200/liability120, DA4.5/DL3, rate4?6%, ?r=.02, ?K??10.38, equity?69.62, p.303",
+        "sourceScanFiles": [
+          "0950",
+          "0948"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "5f10614ced2db0634295d53f1e66a2cc9c11015350c04178dc69cab078b51490",
+          "jpgSha256": "77a2060c52f0787f54480d626bdb93bcc911feae0faa12a217effe910b8fcb50",
+          "mobile390Sha256": "06dcaedb7dee611566bdea445e04509a7489cf5cbf75588ab8f0a70f60f569ef"
+        }
+      },
+      "05-18-009": {
+        "printedPage": "302?303",
+        "sourceClaim": "Contingent immunization and changing floor, p.303",
+        "sourceScanFiles": [
+          "0950",
+          "0948"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "e7837f148b22e9e9a85734227d2d8cb3359780c0c306ba5479b24c39ff633259",
+          "jpgSha256": "517ad6843252df65d09fc50170d44bebcd86d806284c6918fab5854d4024cc11",
+          "mobile390Sha256": "fc0b9eab6cb11e727a8a5c3616425bbc695511ead69094420ee83b2e72c24f08"
+        }
+      },
+      "05-18-010": {
+        "printedPage": "302?303",
+        "sourceClaim": "Cash-flow matching and bond indexing, p.303",
+        "sourceScanFiles": [
+          "0950",
+          "0948"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "7bf70d487f1c1b7ce32f0cb925e85896514fcc658f872f13978d3a49b0d79966",
+          "jpgSha256": "3529625dc6afc3e61417812e70fc64d099f342363646aaeb55bf85dc2f106a5e",
+          "mobile390Sha256": "0c905fff60413d0acb2a1baa7041364b6e61300257a3534c48b44434413ce5c8"
+        }
+      },
+      "05-18-011": {
+        "printedPage": "302?303",
+        "sourceClaim": "Five passive strategy recap and risk assumptions, pp.302-303",
+        "sourceScanFiles": [
+          "0950",
+          "0948"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "a1f101e36e64f9a4fe1e1a78b8290b21c2ef4d401976356b6f3789f184a4e3cd",
+          "jpgSha256": "0cc903b912f72145f99dff36b085a3f8ca3cbb33df284e23af2e0846ae26e3ca",
+          "mobile390Sha256": "20bd5d215e2c67a9a61f6d9c3f02b600289baa56d8ce32bd492c89ef86fe744a"
+        }
+      }
+    }
+  }
 }

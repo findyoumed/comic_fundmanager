@@ -1,0 +1,50 @@
+{
+  "id": "07-10",
+  "title": "운용자의 지속할 힘",
+  "sourceChapter": 7,
+  "sourceTopic": "Topic 10 운용자의 지속할 힘",
+  "sourcePage": "394",
+  "sourcePhysicalPages": [
+    1042
+  ],
+  "sourcePdf": "책_투자자산운용사_p1476.pdf",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "성과평가 6단계의 목적과 정성평가 항목을 이해하고, 단기 결과와 장기 운용능력의 차이를 설명한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "preproductionGate": "preproduction_gate.json",
+  "sourceContentReview": "source_content_review.json",
+  "visualSourceAudit": "visual_source_audit.json",
+  "narrativeAudit": "webtoon_narrative_audit.json",
+  "plannedCutCount": 7,
+  "scrollAssets": [
+    "scroll/07-10-001.png",
+    "scroll/07-10-002.png",
+    "scroll/07-10-003.png",
+    "scroll/07-10-004.png",
+    "scroll/07-10-005.png",
+    "scroll/07-10-006.png",
+    "scroll/07-10-007.png"
+  ],
+  "status": "complete",
+  "reviewStatus": "all 7 cuts passed source, narrative, lettering, character and 390px review; Naver JPG export and manifest verified; scoped hook passed",
+  "exportDirectory": "../../upload_ready/naver_challenge/07-10",
+  "artworkReviewStatus": {
+    "state": "passed",
+    "assetCount": 7,
+    "completedAt": "2026-11-27"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-27",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-27"
+  }
+}

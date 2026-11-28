@@ -1,0 +1,9 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "reviewedAt": "2026-11-19",
+  "notes": "Reviewed all 7 source PNGs and actual 690x1035 JPG exports at 390px mobile width. Conversion/reversal signs, four-leg maturity sums, synthetic option payoffs, source sequence (physical 996/printed 348; next Topic boundary 997/printed 349), character consistency, and export dimensions/order checked. Corrected cut 003 to keep initial premium cashflow separate from bond maturity repayment; rejected prior mixed-time equation preserved in revisions. Corrected cut 007 theoretical parity c+B=p+S vs real-trading frictions; rejected Call=Put candidate preserved in revisions. Cut 006 graphs show option-combination terminal payoffs and explicitly distinguish these from exchange futures daily settlement."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "09-05",
+  "scope": "Part A candidate dialogue synchronization and visual equation labels only",
+  "sourceChapter": "제9장 분산투자기법",
+  "sourceTopic": "Topic 05 자본자산가격 결정모형(CAPM)-(2) 증권시장선(SML)",
+  "sourcePage": "인쇄 pp.448–451 (PDF 물리 pp.1355–1359)",
+  "sourceDetails": null,
+  "cuts": [
+    {
+      "cut": "09-05-007",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "다른 예시로 상관계수 0.5, 주식 표준편차 0.8, 시장 표준편차 0.5인 경우를 볼까? 이때 시장 분산은 0.25야."
+        }
+      ],
+      "labels": []
+    },
+    {
+      "cut": "09-05-003",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "시장 위험프리미엄에 이 자산의 베타를 곱하고, 무위험이자율을 더하면 CAPM의 기대수익률이 나와."
+        }
+      ],
+      "labels": [
+        "E(Ri)=Rf+βi[E(Rm)−Rf]"
+      ]
+    }
+  ]
+}

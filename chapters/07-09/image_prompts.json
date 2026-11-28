@@ -1,0 +1,542 @@
+[
+  {
+    "cut": "07-09-001",
+    "title": "포트폴리오 분석은 보유구성의 특성을 본다",
+    "sourcePage": "p.391",
+    "sourcePhysicalPage": 1039,
+    "claim": "Portfolio analysis studies the portfolio itself, not the performance outcome.",
+    "dialogue": [
+      [
+        "학생",
+        "포트폴리오 분석은 수익 결과를 보는 거야?"
+      ],
+      [
+        "선생님",
+        "결과 수익률만 보는 게 아니라 어떤 자산을 어떻게 담았는지, 포트폴리오 자체의 특성을 살펴보는 정성 분석이야."
+      ],
+      [
+        "학생",
+        "그러면 결과 수익률만 보는 게 아니라 포트폴리오 구성 자체를 살펴보는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "2 stacked panels; the learner asks whether portfolio analysis studies only returns; the teacher opens the portfolio cabinet to reveal holdings; the learner restates that the portfolio itself is analyzed.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 2 stacked panels; the learner asks whether portfolio analysis studies only returns; the teacher opens the portfolio cabinet to reveal holdings; the learner restates that the portfolio itself is analyzed. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "9c8c85689704e2a6ac8fff9a7686a060d9118730fcae98122ccab3d2d4240fc8"
+    }
+  },
+  {
+    "cut": "07-09-002",
+    "title": "주식 비중을 동류 펀드와 비교하기",
+    "sourcePage": "p.391",
+    "sourcePhysicalPage": 1039,
+    "claim": "Equity weight above the peer-group average signals a relatively optimistic outlook on the stock market.",
+    "dialogue": [
+      [
+        "학생",
+        "동류 펀드보다 주식 비중이 높으면 뭘 알 수 있어?"
+      ],
+      [
+        "선생님",
+        "같은 종류 펀드 평균보다 주식 비중이 높다면, 그 펀드가 주식시장에 상대적으로 낙관적이라는 신호로 볼 수 있어."
+      ],
+      [
+        "학생",
+        "주식 비중이 동류 평균보다 높으면 주식시장에 더 낙관적인 신호로 보는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "2 panels with labeled pie charts. Left “동류 평균” has a smaller red stock share; right “대상 펀드” has a larger red share. The learner compares them and states the relative outlook.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 2 panels with labeled pie charts. Left “동류 평균” has a smaller red stock share; right “대상 펀드” has a larger red share. The learner compares them and states the relative outlook. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "026337db83f5d6a44bd673f59b68cd6224bb86f732d48a731b67a66633b28437"
+    }
+  },
+  {
+    "cut": "07-09-003",
+    "title": "매매회전율이 높으면 위험도 크다",
+    "sourcePage": "p.391",
+    "sourcePhysicalPage": 1039,
+    "claim": "A fund with a higher turnover ratio has greater risk.",
+    "dialogue": [
+      [
+        "학생",
+        "매매회전율이 높은 펀드는 위험도 어때?"
+      ],
+      [
+        "선생님",
+        "이 비교에서는 매매회전율이 높은 펀드의 위험도 더 크다고 봐."
+      ],
+      [
+        "학생",
+        "매매회전율이 높으면 위험도 더 크다고 보는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "2 panels at a turnover/risk comparison station; teacher indicates the high-turnover fund and its higher risk marker; learner restates the comparison.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 2 panels at a turnover/risk comparison station; teacher indicates the high-turnover fund and its higher risk marker; learner restates the comparison. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "f6e76d075b81cdcd40f50863b3cce059f4c9d4a1bf67cb68319e64004ac417cb"
+    }
+  },
+  {
+    "cut": "07-09-004",
+    "title": "스타일 분석은 성과를 설명하는 요인을 찾는다",
+    "sourcePage": "p.391",
+    "sourcePhysicalPage": 1039,
+    "claim": "Style analysis classifies funds using factors that have the greatest influence on performance.",
+    "dialogue": [
+      [
+        "학생",
+        "스타일 분석은 어떤 기준으로 펀드를 나눠?"
+      ],
+      [
+        "선생님",
+        "성과에 큰 영향을 주는 요인을 기준으로 펀드를 분류해. 그렇게 투자 스타일이 성과에 어떻게 드러났는지 보는 거야."
+      ],
+      [
+        "학생",
+        "성과에 영향을 크게 주는 요인으로 스타일을 나누는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "2 panels with factor cards; teacher selects influential performance factors to classify the fund; learner restates the classification basis.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 2 panels with factor cards; teacher selects influential performance factors to classify the fund; learner restates the classification basis. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "2b11d6411ea51c482dc9587bec4f9431e2d414ceddda7d7bdce542e7a5d8d621"
+    }
+  },
+  {
+    "cut": "07-09-005",
+    "title": "스타일 분석은 성과특성을 설명한다",
+    "sourcePage": "p.391",
+    "sourcePhysicalPage": 1039,
+    "claim": "Style analysis helps explain portfolio characteristics or performance factors.",
+    "dialogue": [
+      [
+        "학생",
+        "스타일을 분석하면 뭐가 더 잘 보여?"
+      ],
+      [
+        "선생님",
+        "포트폴리오에서 어떤 특성이나 성과 요인이 결과를 가장 잘 설명하는지 더 분명하게 볼 수 있어."
+      ],
+      [
+        "학생",
+        "스타일을 보면 포트폴리오 특성이나 성과 요인을 더 잘 설명할 수 있구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "3 beats using a path of portfolio blocks; teacher traces factors to portfolio characteristics and performance drivers; learner summarizes the explanatory value.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 3 beats using a path of portfolio blocks; teacher traces factors to portfolio characteristics and performance drivers; learner summarizes the explanatory value. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "5cc03c3f09faf1d27b13489c8c9d1b92ab137377539ca0af6c292ee63c1a2595"
+    }
+  },
+  {
+    "cut": "07-09-006",
+    "title": "스타일 분석에는 두 가지 길이 있다",
+    "sourcePage": "p.392",
+    "sourcePhysicalPage": 1040,
+    "claim": "Style analysis has a return-based Sharpe method and a portfolio-based method.",
+    "dialogue": [
+      [
+        "학생",
+        "스타일 분석 방법은 하나뿐이야?"
+      ],
+      [
+        "선생님",
+        "아니. 수익률로 스타일을 추정하는 Sharpe 방법과 실제 보유 종목을 보는 포트폴리오 기반 방법이 있어."
+      ],
+      [
+        "학생",
+        "수익률 자료를 쓰는 Sharpe 방식과 실제 보유 종목을 보는 방식이 있구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "3 beats in a study room; teacher lays out return-based Sharpe and holdings-based portfolio methods; learner names both routes.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 3 beats in a study room; teacher lays out return-based Sharpe and holdings-based portfolio methods; learner names both routes. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "13cfe9474c96b2af69ad2ab2c047090f411a5cb767f5c76a3643bfe246efaab2"
+    }
+  },
+  {
+    "cut": "07-09-007",
+    "title": "Sharpe 방법은 수익률 관계로 스타일을 추정한다",
+    "sourcePage": "p.392",
+    "sourcePhysicalPage": 1040,
+    "claim": "Sharpe style analysis compares correlations between fund returns and style-index returns.",
+    "dialogue": [
+      [
+        "학생",
+        "Sharpe 방법은 뭘 비교해 스타일을 추정해?"
+      ],
+      [
+        "선생님",
+        "펀드 수익률이 여러 스타일지수 수익률과 얼마나 함께 움직였는지 비교해. 실제 보유 종목 목록을 꼭 알아야 하는 건 아니야."
+      ],
+      [
+        "학생",
+        "펀드와 스타일지수 수익률의 동행을 보고, 보유 종목은 꼭 몰라도 되는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "3 beats; learner searches a holdings drawer, teacher points to co-moving flat-average return waves, and learner concludes holdings lists are not required for this returns-based comparison.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 3 beats; learner searches a holdings drawer, teacher points to co-moving flat-average return waves, and learner concludes holdings lists are not required for this returns-based comparison. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "2d979cd993132bd32dfd83ac4f0fd466f9a21b1cc86195052dd9d05cdadf4bb9"
+    }
+  },
+  {
+    "cut": "07-09-008",
+    "title": "Sharpe 알파는 스타일 조합을 넘은 부분",
+    "sourcePage": "p.392",
+    "sourcePhysicalPage": 1040,
+    "claim": "Sharpe alpha is portfolio return minus the return explained by a style-index blend; positive alpha is above that blend.",
+    "dialogue": [
+      [
+        "학생",
+        "Sharpe 알파가 양수면 무슨 뜻이야?"
+      ],
+      [
+        "선생님",
+        "포트폴리오 수익률이 스타일지수 조합으로 설명되는 수익보다 높다는 뜻이야. 식은 αp=Rp−ΣbjFj로 나타내."
+      ],
+      [
+        "학생",
+        "양의 알파는 포트폴리오 수익률이 스타일지수 조합으로 설명되는 수익보다 높은 값이야."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "3 beats; teacher writes αp=Rp−ΣbjFj and explains how positive alpha compares with the style-index combination; learner paraphrases the result.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 3 beats; teacher writes αp=Rp−ΣbjFj and explains how positive alpha compares with the style-index combination; learner paraphrases the result. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "77282a2c0b01a7c757e16b99d4cc5f5b86965c84a4c8e8ddaf788210371e8f07"
+    }
+  },
+  {
+    "cut": "07-09-009",
+    "title": "Sharpe 분석은 보유종목 정보가 없어도 가능하다",
+    "sourcePage": "p.392",
+    "sourcePhysicalPage": 1040,
+    "claim": "Sharpe style analysis uses fund and style-index returns and does not require holdings composition information.",
+    "dialogue": [
+      [
+        "학생",
+        "보유 종목을 몰라도 Sharpe 분석을 할 수 있어?"
+      ],
+      [
+        "선생님",
+        "응. 펀드와 스타일지수의 수익률 관계를 이용하니까 종목 구성 정보를 꼭 알 필요는 없어."
+      ],
+      [
+        "학생",
+        "Sharpe 방식은 보유종목 대신 펀드와 지수의 수익률 관계를 쓰는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "3 beats; learner faces a locked holdings cabinet, teacher demonstrates co-moving fund/style-index return waves, learner points to returns instead of holdings.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 3 beats; learner faces a locked holdings cabinet, teacher demonstrates co-moving fund/style-index return waves, learner points to returns instead of holdings. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "351594fe89b2dbfd6189526d162fc9240ecca08ca521b099c1ac5c7bb0f15a44"
+    }
+  },
+  {
+    "cut": "07-09-010",
+    "title": "포트폴리오 기반 방법은 실제 보유 종목을 본다",
+    "sourcePage": "p.392",
+    "sourcePhysicalPage": 1040,
+    "claim": "Portfolio-based style analysis examines the actual securities in the portfolio to determine its style.",
+    "dialogue": [
+      [
+        "학생",
+        "포트폴리오 기반 방법은 뭘 직접 살펴봐?"
+      ],
+      [
+        "선생님",
+        "실제로 담고 있는 종목을 살펴봐. 종목 구성을 통해 어떤 스타일인지 판단하는 방식이야."
+      ],
+      [
+        "학생",
+        "포트폴리오 기반 방식은 실제 보유 종목을 살펴보는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "3 beats; teacher opens a holdings screen with generic A/B/C cards; learner identifies actual holdings as the evidence for the portfolio-based method.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 3 beats; teacher opens a holdings screen with generic A/B/C cards; learner identifies actual holdings as the evidence for the portfolio-based method. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "8c7e8805f69d7b6ef0b224e985c1584edc4cfcd6fafb58008ac82377fa0c9071"
+    }
+  },
+  {
+    "cut": "07-09-011",
+    "title": "보유 종목을 보면 스타일을 더 정확히 판단한다",
+    "sourcePage": "p.392",
+    "sourcePhysicalPage": 1040,
+    "claim": "Examining actual holdings allows more specific and accurate assessment of portfolio style.",
+    "dialogue": [
+      [
+        "학생",
+        "실제 보유 종목을 보면 뭐가 좋아?"
+      ],
+      [
+        "선생님",
+        "무슨 종목을 담았는지 직접 확인하니까 스타일 구성을 더 구체적이고 정확하게 판단할 수 있어."
+      ],
+      [
+        "학생",
+        "실제 보유 종목을 확인하면 스타일을 더 구체적이고 정확하게 판단할 수 있구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "3 beats; teacher groups generic holdings cards by style; learner recognizes the specific classification result.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 3 beats; teacher groups generic holdings cards by style; learner recognizes the specific classification result. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "bbec781c6834cb4b284b3c182c12e6a755e420465210323250687e6a87e24a2c"
+    }
+  },
+  {
+    "cut": "07-09-012",
+    "title": "주식 스타일은 규모와 가치·성장으로 본다",
+    "sourcePage": "p.393",
+    "sourcePhysicalPage": 1041,
+    "claim": "Equity style classification uses market capitalization size and value/growth characteristics.",
+    "dialogue": [
+      [
+        "학생",
+        "주식형 펀드의 스타일은 뭘로 나눠?"
+      ],
+      [
+        "선생님",
+        "기업의 시가총액 규모와 가치·성장주 특성을 기준으로 나눠. 두 축을 따로 기억하면 돼."
+      ],
+      [
+        "학생",
+        "주식형은 시가총액 규모와 가치·성장주 특성으로 나누는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "3 beats around a two-axis board; teacher demonstrates size and value/growth axes; learner places categories and restates both criteria.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 3 beats around a two-axis board; teacher demonstrates size and value/growth axes; learner places categories and restates both criteria. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "f1b2f10cb0237819d928c8c6ec2b916e18e00e9b50382546e78f577b7393a957"
+    }
+  },
+  {
+    "cut": "07-09-013",
+    "title": "채권 스타일은 신용도와 듀레이션으로 본다",
+    "sourcePage": "p.393",
+    "sourcePhysicalPage": 1041,
+    "claim": "Important bond-style classification factors are credit quality and duration.",
+    "dialogue": [
+      [
+        "학생",
+        "채권형 펀드의 스타일 기준은 뭐야?"
+      ],
+      [
+        "선생님",
+        "신용도와 듀레이션이야. 주식형의 규모·가치·성장 기준과 구분해서 외워."
+      ],
+      [
+        "학생",
+        "채권형은 신용도와 듀레이션으로 나누는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "3 beats around bond-style folders; teacher places credit-quality and duration cards under bond styles; learner restates both criteria.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 3 beats around bond-style folders; teacher places credit-quality and duration cards under bond styles; learner restates both criteria. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "5fef439f05d5c0e477193db4d9e35ee6319907fd8862af9bcdda31ca4a5d0e17"
+    }
+  },
+  {
+    "cut": "07-09-014",
+    "title": "성장·가치 펀드는 스타일지수로 평가한다",
+    "sourcePage": "p.392",
+    "sourcePhysicalPage": 1040,
+    "claim": "A broad market index does not accurately evaluate a style-specific fund; compare with an index suited to that style.",
+    "dialogue": [
+      [
+        "학생",
+        "가치주 펀드도 종합주가지수만 보면 정확히 평가돼?"
+      ],
+      [
+        "선생님",
+        "그렇지 않아. 성장·가치 스타일을 보는 펀드는 그 스타일에 맞는 지수로 비교해야 해."
+      ],
+      [
+        "학생",
+        "가치·성장 펀드는 스타일에 맞는 지수로 평가해야 하는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "3 beats; the broad-market index card does not match the style slot; teacher swaps in a style-index card; learner states the matching benchmark.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 3 beats; the broad-market index card does not match the style slot; teacher swaps in a style-index card; learner states the matching benchmark. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "d184a35c9f76afe7df69f14982965150a00b8a5e56e8e499da66afd0e474f8cc"
+    }
+  },
+  {
+    "cut": "07-09-015",
+    "title": "두 스타일 분석법은 성과특성 분석에 속한다",
+    "sourcePage": "p.393",
+    "sourcePhysicalPage": 1041,
+    "claim": "Both Sharpe and portfolio-based style analysis are performance-characteristic analysis, not performance-factor analysis.",
+    "dialogue": [
+      [
+        "학생",
+        "빈칸 문제에서 두 스타일 분석법은 어느 분석에 들어가?"
+      ],
+      [
+        "선생님",
+        "Sharpe 방식과 포트폴리오 기반 방식 모두 성과특성 분석에 들어가. 성과요인 분석과 구별해야 해."
+      ],
+      [
+        "학생",
+        "두 스타일 분석법은 성과특성 분석이고, 성과요인 분석과는 다르구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "student question, teacher explanation, student restatement in visible integrated speech balloons",
+    "scene": "3 beats with two category folders; teacher sorts Sharpe and portfolio-based methods under performance-characteristic analysis, apart from performance-factor analysis; learner restates the category.",
+    "generationPrompt": "Keep exact approved dialogue in student/teacher/student order. 3 beats with two category folders; teacher sorts Sharpe and portfolio-based methods under performance-characteristic analysis, apart from performance-factor analysis; learner restates the category. Maintain the approved same-episode character designs, correct speaker tails, source-accurate props and mobile-readable lettering.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "same-episode 07-09-001 compared",
+      "sha256": "f22b072a04ca5760f12c69d8ff7841d3f740788cdbb55e6ca51d8c66ce063dbc"
+    }
+  }
+]

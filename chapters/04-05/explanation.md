@@ -1,4 +1,4 @@
-﻿# 04-05 개념 해설
+# 04-05 개념 해설
 
 기대수익률은 미래에 실현된다고 확정된 수익률이 아니라, 투자 판단이나 자산배분에 활용하기 위해 추정하는 값이다. 교재는 다음 네 가지 접근법을 제시한다.
 
@@ -16,3 +16,7 @@ PER의 역수는 이익수익률의 단순 지표로 활용될 수 있지만, �
 - 인쇄 p.212: 기대수익률 네 가지 추정방법, 채권 계산 예제, PER 역수 설명
 - 인쇄 p.213: 추정방법 보충문제, GARCH와 기대수익률 추정방법 구분
 - PDF 물리 pp.1058–1060 (물리 p.1059는 인쇄 p.212 중복 스캔)
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

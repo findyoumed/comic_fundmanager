@@ -2,8 +2,8 @@
   "id": "05-17",
   "title": "채권운용전략 (1) 적극적인 전략",
   "format": "naver-webtoon-vertical-scroll",
-  "sourcePdf": "../../../책_투자자산운용사_p1195.pdf",
-  "sourcePage": "인쇄 pp.298–301 / 현재 p1195 PDF 물리 pp.945–947 및949 (948은 인쇄303). 보완301 원본은 sources/supplements/chapter05/printed-301.png에 보존.",
+  "sourcePdf": "../../책_투자자산운용사_p1195.pdf",
+  "sourcePage": "?? pp.298?301 / p1195 PDF ?? pp.945?947, 949",
   "sourceStatus": "source-verified",
   "status": "complete",
   "episodeGoal": "적극적 운용전략의 분류·전제·위험을 구분하고 스프레드 지수와 바벨·불릿 구성의 의미를 설명한다.",
@@ -134,5 +134,21 @@
   "provisionalReview": "provisional/webtoon_review.md",
   "sourceDetails": "2026-11-16 인쇄298–300의 원본 PNG0945–0947 및 사용자 보완0949.png의 인쇄301을 직접 시각 대조했다. 0950.png에서 Topic18 인쇄302 시작을 확인했다. PNG 파일명 순서는 쪽수 순서가 아니므로 별도 매핑한다. 보완 원전은 프로젝트 sources/supplements/chapter05에 보존했다.",
   "historicalSourcePage": "인쇄 pp.298–301: p1476 PDF 물리 pp.1168–1170(인쇄298–300) + 사용자 보완 PNG sources/supplements/chapter05/printed-301.png(인쇄301). PDF에 보완 면은 아직 포함되지 않음.",
-  "currentPdfMappingVerifiedAt": "2026-11-16"
+  "currentPdfMappingVerifiedAt": "2026-11-16",
+  "sourcePrintedPages": "298?301",
+  "sourcePhysicalPages": "945?947, 949",
+  "exportDirectory": "../../upload_ready/naver_challenge/05-17",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "sourceEvidence2026-11-28": {
+    "pdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "printedPages": "298?301",
+    "physicalPages": "945?947, 949",
+    "sourceScanSha256ByFilename": {
+      "0945.png": "7eae75402fdfe94d0da9b0799a4c5b998323d5b97656f4035704c611ebfde728",
+      "0946.png": "a76e6f1c5805222c25560b638a9837e4d69a0e07e780023ae27cbb0eefc6e079",
+      "0947.png": "7ece6b882084dd2c477a04a8c243cec34ae5148f4db2ceb57cec0be78e0da633",
+      "0949.png": "7014d86245e61bdb4d7145bba50106837772133551ed2f25bb3c2cfc49012bec"
+    },
+    "verifiedAgainst": "visually inspected page footer/content and per-cut claims"
+  }
 }

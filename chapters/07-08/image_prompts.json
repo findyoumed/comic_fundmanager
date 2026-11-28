@@ -1,0 +1,655 @@
+[
+  {
+    "cut": "07-08-001",
+    "title": "시장을 넘은 수익은 어디서 왔을까",
+    "sourcePage": "p.389",
+    "sourcePhysicalPage": 1037,
+    "claim": "P는 포트폴리오 수익률, B는 기준지표 수익률, M은 시장지수 수익률이다. S=B−M은 스타일 효과, A=P−B는 종목선택 효과이며 P−M=S+A다.",
+    "learningPurpose": "시장 초과수익과 종목선택 효과를 구분하고 성과분해의 세 항목을 이해한다.",
+    "dialogue": [
+      [
+        "학생",
+        "시장지수 M보다 수익이 높으면, 전부 종목을 잘 골라서야?"
+      ],
+      [
+        "선생님",
+        "아니야. 포트폴리오와 시장의 전체 차이는 P−M이야."
+      ],
+      [
+        "선생님",
+        "이 차이는 스타일 효과 S=B−M과 종목선택 효과 A=P−B를 더한 값이야."
+      ],
+      [
+        "학생",
+        "아, P−M에는 스타일과 종목선택 두 효과가 함께 있구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명",
+    "balloonTailCheck": "390px visually inspected; each tail points to its speaker",
+    "scene": "비대칭 유리판에 M→B→P 수익 계단을 그린다. 주황 후드 학생이 계단을 가리키며 묻고, 베이지 재킷 선생님이 두 구간을 색으로 나눠 설명한다.",
+    "visualReview": "Two sequential beats, source formulas, exact dialogue, roles/tails and 390px legibility verified.",
+    "generationPrompt": "Two sequential panels, exact dialogue from script. Panel 1 compares P with M and marks total excess P−M. Panel 2 breaks it into S=B−M and A=P−B, with P−M=S+A. Orange-hoodie student asks/restates; beige-blazer teacher explains; tails and reading order correct."
+  },
+  {
+    "cut": "07-08-002",
+    "title": "세 차이를 더해 포트폴리오 수익을 만든다",
+    "sourcePage": "p.389",
+    "sourcePhysicalPage": 1037,
+    "claim": "성과분해식은 P=M+(B−M)+(P−B)=M+S+A다.",
+    "learningPurpose": "식의 각 항이 어떤 비교 차이를 나타내는지 순서대로 풀어 말한다.",
+    "dialogue": [
+      [
+        "학생",
+        "P를 M, S, A 세 조각으로 나눈다는 게 무슨 뜻이야?"
+      ],
+      [
+        "선생님",
+        "먼저 시장수익 M을 놓고, 기준지표와 시장의 차이 B−M을 더해. 이 차이가 스타일 효과 S야."
+      ],
+      [
+        "선생님",
+        "여기에 포트폴리오와 기준지표의 차이 P−B, 즉 A를 더하면 P=M+S+A가 돼."
+      ],
+      [
+        "학생",
+        "아, 시장수익에 S와 A를 차례로 더해 P를 만드는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드 / 학생",
+      "teacher": "누나 / 베이지 재킷 / 선생님"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명",
+    "balloonTailCheck": "390px visually inspected; each tail points to its speaker",
+    "scene": "Two sequential vertical comic panels: separate M, S=B−M, A=P−B ribbons are connected in order, ending at P. Panel one introduces M and S; panel two student and teacher finish with A and P and the student restates the complete formula.",
+    "visualReview": "new art generated and visually inspected at 390px; final full-episode review pending",
+    "generationPrompt": "Use two clear sequential panels and the exact dialogue and labels in this entry. Panel one: student asks and teacher lays M then connects S. Panel two: both connect A to reach P and student restates. Preserve large integrated Korean balloons, visible panel gutter, varied poses and framing, and exact speaker-tail mapping."
+  },
+  {
+    "cut": "07-08-003",
+    "title": "스타일 효과는 기준지표에서 시장을 뺀 값",
+    "sourcePage": "p.389",
+    "sourcePhysicalPage": 1037,
+    "claim": "S=B−M; B is benchmark return and M is market-index return.",
+    "dialogue": [
+      [
+        "학생",
+        "스타일 효과 S는 기준지표 B와 시장 M의 차이로 계산해?"
+      ],
+      [
+        "선생님",
+        "맞아. 기준지표 수익률 B에서 시장지수 수익률 M을 빼."
+      ],
+      [
+        "선생님",
+        "그래서 S=B−M이야. B가 M보다 낮으면 S는 음수도 될 수 있어."
+      ],
+      [
+        "학생",
+        "아, 기준지표에서 시장을 빼는 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명; 390px tails checked",
+    "scene": "Diagonal rooftop glass rail with generic B and M markers; no numerical values.",
+    "generationPrompt": "Two sequential panels. Exact dialogue from script. Orange-hoodie student asks and handles B/M markers in panel 1; beige-blazer sister explains and reveals B<M, S=B−M<0 in panel 2; student restates. Correct tails, readable formulas, no other numbers.",
+    "visualReview": "Two sequential beats, exact dialogue/formula, canonical student/teacher, speaker tails and 390px text checked."
+  },
+  {
+    "cut": "07-08-004",
+    "title": "종목선택 효과는 포트폴리오와 기준지표의 차이",
+    "sourcePage": "p.389",
+    "sourcePhysicalPage": 1037,
+    "claim": "A=P−B; P is portfolio return and B benchmark return.",
+    "dialogue": [
+      [
+        "학생",
+        "종목선택 효과 A는 기준지표에서 포트폴리오를 빼?"
+      ],
+      [
+        "선생님",
+        "방향이 반대야. 먼저 포트폴리오 수익률 P에서 기준지표 B를 빼."
+      ],
+      [
+        "선생님",
+        "그래서 A=P−B야. 기준지표에서 P를 빼는 게 아니야."
+      ],
+      [
+        "학생",
+        "아, P에서 B를 빼야 A구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명; 390px tails checked",
+    "scene": "Two sequential vertical comic panels. Panel one shows the student pointing along the wrong B-to-P subtraction arrow while the teacher turns it around. Panel two shows the corrected P-to-B arrow and A=P−B as the student restates the direction.",
+    "generationPrompt": "Use two clear sequential panels and exactly the dialogue and labels in this entry. Show a wrong subtraction direction in panel one and the corrected P−B direction with student restatement in panel two. Render large integrated balloons, varied poses, clear gutter, exact speaker tails.",
+    "visualReview": "Fresh art generated and checked at 390px; speaker identity and tail placement match the dialogue; full-episode review pending"
+  },
+  {
+    "cut": "07-08-005",
+    "title": "기준지표와 시장이 같으면 스타일 차이는 0",
+    "sourcePage": "p.389",
+    "sourcePhysicalPage": 1037,
+    "claim": "B=M이면 S=B−M=0이며 A는 별도로 계산한다.",
+    "dialogue": [
+      [
+        "학생",
+        "B와 M이 같으면, 성과가 전부 0이 되는 거야?"
+      ],
+      [
+        "선생님",
+        "S=B−M에서 B=M이면 S=0이야. 같은 두 수익률을 빼니까 차이가 0이 되는 거지."
+      ],
+      [
+        "선생님",
+        "그렇다고 종목선택 효과 A까지 0인 건 아니야. A=P−B로 따로 봐."
+      ],
+      [
+        "학생",
+        "아, 0인 건 스타일 효과 S뿐이고, A는 따로 계산하는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명; 390px에서 꼬리 방향 확인",
+    "scene": "Two clearly separated vertical comic panels with visible action progression: in panel one the student points to equal B and M markers while the teacher shows S=B−M=0; in panel two the teacher separates an A=P−B card and the student restates that only S is zero and A is separate.",
+    "generationPrompt": "Two-panel vertical comic with student question, teacher explaining why equal B and M make S zero, teacher distinguishing A, and student restating. Render only the exact dialogue and labels from this prompt entry, verbatim. Change poses and framing between panels; keep speech tails attached to speakers.",
+    "visualReview": "Fresh art checked at 390px; only S is zero; A is visually separate; roles and tails checked; episode review pending"
+  },
+  {
+    "cut": "07-08-006",
+    "title": "인덱스 운용은 시장을 기준으로 삼는다",
+    "sourcePage": "p.389",
+    "sourcePhysicalPage": 1037,
+    "claim": "Index fund benchmark B is market index M, so S=B−M=0.",
+    "dialogue": [
+      [
+        "학생",
+        "지수를 그대로 따라가면 기준지표 B는 시장지수 M이 돼?"
+      ],
+      [
+        "선생님",
+        "인덱스펀드는 따라가는 시장지수를 기준지표로 삼아."
+      ],
+      [
+        "선생님",
+        "그러면 B=M이니 스타일 효과 S=B−M은 0이야."
+      ],
+      [
+        "학생",
+        "아, 시장지수를 따라가서 B=M이고 S=0이 되는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명; balloon tails checked at 390px",
+    "scene": "Two sequential vertical comic panels: an index train enters the market-index track in panel one; in panel two the student and teacher align B and M cards and confirm S=B−M=0. Distinct pose and framing changes.",
+    "generationPrompt": "Use two clear sequential panels and the exact dialogue and labels in this entry. Show the index train choosing the market-index track, then the characters align B and M cards and student restates why S=0. Large integrated balloons, exact speaker tails, no extra text.",
+    "visualReview": "Fresh art; production header removed; 390px text, roles and tails checked."
+  },
+  {
+    "cut": "07-08-007",
+    "title": "P와 B가 같으면 종목선택 효과는 0",
+    "sourcePage": "p.389",
+    "sourcePhysicalPage": 1037,
+    "claim": "For index fund P=B, hence A=P−B=0.",
+    "dialogue": [
+      [
+        "학생",
+        "지수를 그대로 따라가면 종목선택 효과 A는 얼마야?"
+      ],
+      [
+        "선생님",
+        "인덱스펀드는 포트폴리오 수익률 P가 기준지표 B와 같아."
+      ],
+      [
+        "선생님",
+        "그러니 기준지표보다 더한 종목선택 성과는 없어."
+      ],
+      [
+        "학생",
+        "아, P와 B가 같으면 A는 0이구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "Student asks; teacher explains; teacher states implication; student restates. Speaker tails checked at 390px.",
+    "scene": "Low-angle glass display of suspended P and B bars aligned exactly; A bracket collapses to zero.",
+    "generationPrompt": "Use canonical student and teacher. Two-panel sequence: P and B coincide, then A=P−B=0 is shown. Exact dialogue from script; correct speaker tails; preserve labels P=B and A=P−B=0 only. No other numbers or percentages.",
+    "visualReview": "Replacement lettering visually checked: exact dialogue, P=B and A=P−B=0; tails and two-step visual sequence clear at 390px."
+  },
+  {
+    "cut": "07-08-008",
+    "title": "액티브여도 시장 기준이면 스타일 효과는 0",
+    "sourcePage": "p.389",
+    "sourcePhysicalPage": 1037,
+    "claim": "An active fund benchmark equal to the market index yields B=M and S=0, meaning no style investment.",
+    "dialogue": [
+      [
+        "학생",
+        "액티브 펀드인데도 스타일 효과가 0일 수 있어?"
+      ],
+      [
+        "선생님",
+        "그럴 수 있어. 기준지표가 시장과 같으면 스타일 효과는 없어."
+      ],
+      [
+        "선생님",
+        "하지만 이것만으로 패시브 운용이라고 단정할 수는 없어."
+      ],
+      [
+        "학생",
+        "아, 스타일 효과가 0이어도 액티브 운용일 수 있구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "Student asks; teacher explains; teacher distinguishes active/passive status; student restates.",
+    "scene": "Outdoor circular market compass with active-fund map; B=M aligns, S=0.",
+    "generationPrompt": "Two-panel vertical sequence with orange-hoodie student and beige-blazer teacher. Show B=M and S=0. Preserve distinct active holdings and market benchmark imagery. Exact dialogue from script; correct speaker tails. No unsupported claim that S=0 proves passive management.",
+    "visualReview": "Replacement art checked at native resolution and 390px; exact dialogue, B=M/S=0 labels, roles, tails, and teacher-before-student progression verified.",
+    "claimVerifiedAgainstPhysicalPage": 1037
+  },
+  {
+    "cut": "07-08-009",
+    "title": "종목선택 효과가 음수여도 전체 초과수익은 양수일 수 있다",
+    "sourcePage": "p.389",
+    "sourcePhysicalPage": 1037,
+    "claim": "From P−M=S+A, a positive style effect can exceed a negative selection effect, leaving positive total excess return.",
+    "dialogue": [
+      [
+        "학생",
+        "시장보다 더 벌었는데, 종목선택 효과 A는 마이너스일 수도 있어?"
+      ],
+      [
+        "선생님",
+        "가능해. 전체 초과수익 P−M은 스타일 효과 S와 종목선택 효과 A를 더한 값이야."
+      ],
+      [
+        "선생님",
+        "S가 충분히 크면, A가 음수여도 P−M은 양수일 수 있어."
+      ],
+      [
+        "학생",
+        "아, 전체 수익이 시장보다 높아도 A는 마이너스일 수 있구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명; tails visually verified",
+    "scene": "Suspended balance bridge: positive S outweighs negative A, leaving P−M above baseline.",
+    "generationPrompt": "Two sequential panels. Exact script dialogue and P−M=S+A. Panel 1 decomposes total excess return; panel 2 shows positive S larger than negative A, leaving P−M positive. No numerical values. Canonical characters, correct tails and reading order.",
+    "visualReview": "Two sequential beats; equation, sign relation, exact dialogue, tails, canonical characters and 390px readability checked."
+  },
+  {
+    "cut": "07-08-010",
+    "title": "P=M이면 S와 A의 합이 0",
+    "sourcePage": "p.389",
+    "sourcePhysicalPage": 1037,
+    "claim": "P=M implies P−M=0, therefore S+A=0; individual terms need not each be zero.",
+    "dialogue": [
+      [
+        "학생",
+        "P와 M이 같으면 S와 A도 각각 0이야?"
+      ],
+      [
+        "선생님",
+        "P와 M이 같으면 전체 차이가 없어."
+      ],
+      [
+        "선생님",
+        "S와 A는 서로 상쇄될 수 있어. 합이 같다고 두 효과가 각각 없는 건 아니야."
+      ],
+      [
+        "학생",
+        "아, 전체 차이가 없어도 두 효과가 각각 남을 수 있구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명; tails checked at 390px",
+    "scene": "Circular balance gauge with opposing S and A components; combined pointer at zero.",
+    "generationPrompt": "Two sequential panels; preserve P=M, P−M=0 and S+A=0 on the board. Exact dialogue from script, no extra numerical text in balloons. Panel 1 states the total difference is zero. Panel 2 shows opposing S and A effects cancelling; teacher explains then student restates. Correct tails and reading order.",
+    "visualReview": "Two sequential beats, exact lettering, opposing-effect diagram, role/tails and 390px legibility verified."
+  },
+  {
+    "cut": "07-08-011",
+    "title": "인덱스펀드 선택지에서 틀린 설명 찾기",
+    "sourcePage": "p.389",
+    "sourcePhysicalPage": 1037,
+    "claim": "The statement that an index fund can have positive selection effect is false because P=B and A=0.",
+    "dialogue": [
+      [
+        "학생",
+        "인덱스펀드의 A가 양수라는 설명이 왜 틀려?"
+      ],
+      [
+        "선생님",
+        "지수를 따라가면 포트폴리오 P와 기준지표 B가 같아."
+      ],
+      [
+        "선생님",
+        "그러니 종목선택 효과는 남지 않아. 그 선택지는 틀렸어."
+      ],
+      [
+        "학생",
+        "아, 인덱스펀드의 A가 양수라는 선택지는 틀렸구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명; tails checked at 390px",
+    "scene": "Over-shoulder exam card; transparent P/B cards align, option ② receives an X.",
+    "generationPrompt": "Two sequential panels, exact dialogue from script. Show the false option claiming index-fund A may be positive; teacher aligns P and B, reveals A=P−B=0, and crosses the false option. Correct tails and reading order, no duplicated zeros.",
+    "visualReview": "Two sequential beats, A=P−B=0 board, false option correction, exact dialogue, tails and 390px readability verified."
+  },
+  {
+    "cut": "07-08-012",
+    "title": "Jensen 알파는 종목선택을 본다",
+    "sourcePage": "p.390",
+    "sourcePhysicalPage": 1038,
+    "claim": "Jensen alpha indicates stock-selection ability but cannot distinguish market-timing ability.",
+    "dialogue": [
+      [
+        "학생",
+        "Jensen 알파가 크면 종목도 잘 고르고 시장도 잘 맞힌 거야?"
+      ],
+      [
+        "선생님",
+        "종목선택 능력이 크다고 볼 수 있어."
+      ],
+      [
+        "선생님",
+        "하지만 시장예측 능력까지 따로 가려내진 못해."
+      ],
+      [
+        "학생",
+        "아, 종목선택 능력은 보지만 시장예측 능력은 따로 못 보는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 답; 390px tails checked",
+    "scene": "Jensen alpha lens focuses on stock-selection cards; market chart remains behind frosted glass.",
+    "generationPrompt": "Two sequential panels. Exact dialogue from script; Jensen αp indicates selection ability, not separately market-timing ability. Show selected stock cards in first beat; keep a separate timing path unmeasured in second. Canonical characters, correct tails and reading order.",
+    "visualReview": "Two sequential beats, selection versus timing distinction, exact dialogue, canonical roles/tails and 390px readability checked."
+  },
+  {
+    "cut": "07-08-013",
+    "title": "수익률 기호 세 개부터 구별하기",
+    "sourcePage": "p.390",
+    "sourcePhysicalPage": 1038,
+    "claim": "RP=fund return, Rf=risk-free return, RB=benchmark return; RB−Rf is benchmark excess return over risk-free.",
+    "dialogue": [
+      [
+        "학생",
+        "Rp, Rf, Rb는 각각 무슨 수익률이야?"
+      ],
+      [
+        "선생님",
+        "RP는 펀드수익률, Rf는 무위험수익률, RB는 기준지표수익률이야."
+      ],
+      [
+        "선생님",
+        "RB−Rf는 기준지표의 무위험 초과수익이야."
+      ],
+      [
+        "학생",
+        "아, RB에서 Rf를 빼면 기준지표의 초과수익이구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명; 390px legibility/tails checked",
+    "scene": "Angled library lightbox sorts three symbol cards into channels and slots.",
+    "generationPrompt": "Two sequential panels. Exact dialogue and notation. First sort RP, Rf, RB into fund, risk-free, benchmark return. Second show RB−Rf as benchmark excess over risk-free. Canonical characters, correct tails and reading order; no numeric returns.",
+    "visualReview": "Two sequential beats; numbered teacher-first/student-second reading order, all return symbols, dialogue and 390px readability checked.",
+    "visibleLabels": [
+      "RP",
+      "Rf",
+      "RB",
+      "펀드수익률",
+      "무위험수익률",
+      "기준지표수익률",
+      "RB−Rf",
+      "읽기 순서 1",
+      "읽기 순서 2"
+    ]
+  },
+  {
+    "cut": "07-08-014",
+    "title": "Treynor–Mazuy는 제곱항으로 시장예측을 본다",
+    "sourcePage": "p.390",
+    "sourcePhysicalPage": 1038,
+    "claim": "Treynor–Mazuy uses a squared benchmark excess-return term to explain market-timing ability; the ability’s contribution is not measured.",
+    "dialogue": [
+      [
+        "학생",
+        "Treynor–Mazuy 모형의 제곱항은 왜 넣어?"
+      ],
+      [
+        "선생님",
+        "제곱항은 기준지표 초과수익의 곡선 변화를 담아."
+      ],
+      [
+        "선생님",
+        "그래서 시장예측 능력은 설명하지만, 성과 기여도까지는 측정하지 못해."
+      ],
+      [
+        "학생",
+        "아, 제곱항은 시장예측 능력을 보여도 성과에 보탠 몫까지 알려 주진 않는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 답; tails checked at 390px",
+    "scene": "Outdoor curved sculpture with formula board; γp(RB−Rf)^2 highlighted.",
+    "generationPrompt": "Two sequential panels. Exact script dialogue. Preserve formula R_p−R_f = α_p + β_p(R_B−R_f) + γ_p(R_B−R_f)^2. Show curve response and separate unmeasured contribution gauge; canonical student/teacher; correct tails and reading order.",
+    "visualReview": "Two sequential beats; formula and curved response, unmeasured contribution indicator, exact dialogue, roles/tails and 390px checked."
+  },
+  {
+    "cut": "07-08-015",
+    "title": "HM 모형의 Max(0,x)는 0과 x 중 큰 값",
+    "sourcePage": "p.390",
+    "sourcePhysicalPage": 1038,
+    "claim": "Henriksson–Merton uses the option-style Max(0,RB−Rf) term to model market-timing ability.",
+    "dialogue": [
+      [
+        "학생",
+        "HM 모형의 Max(0,x)는 어떻게 움직여?"
+      ],
+      [
+        "선생님",
+        "0과 x 중 큰 값을 골라."
+      ],
+      [
+        "선생님",
+        "x가 음수면 0, 양수면 x가 돼. 상승 구간만 옵션처럼 반영하는 항이야."
+      ],
+      [
+        "학생",
+        "아, x가 음수면 바닥에 머물고 양수일 때만 따라가는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 답; 390px tails checked",
+    "scene": "Single glass-floor curve stays at zero for x<0, rises for x>0.",
+    "generationPrompt": "Two sequential panels. Exact dialogue from script. Preserve Max(0,x), x and 0 labels. Panel 1 demonstrates the zero floor when x is negative; panel 2 shows flat negative segment and rising positive segment. Canonical characters, correct tails and reading order.",
+    "visualReview": "Two sequential beats, Max(0,x) behavior, exact dialogue, speaker roles/tails, and 390px readability checked."
+  },
+  {
+    "cut": "07-08-016",
+    "title": "능력 존재와 성과 기여도는 다르다",
+    "sourcePage": "p.390",
+    "sourcePhysicalPage": 1038,
+    "claim": "TM and HM can indicate existence of market-timing ability but cannot measure its contribution to performance.",
+    "dialogue": [
+      [
+        "학생",
+        "능력이 있다고 판별하면, 그 능력이 성과를 얼마나 만들었는지도 나온 거야?"
+      ],
+      [
+        "선생님",
+        "TM·HM 모형은 능력이 있는지를 설명할 수 있어."
+      ],
+      [
+        "선생님",
+        "하지만 그 능력이 성과에 보탠 기여도까지 측정하진 못해."
+      ],
+      [
+        "학생",
+        "아, 능력이 있는지와 성과에 보탠 정도는 따로 보는구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명; tails checked at 390px",
+    "scene": "Tilted performance audit station: ability check present, contribution meter remains empty.",
+    "generationPrompt": "Two sequential panels; exact script dialogue. Ability-existence indicator checked, contribution gauge unmeasured. Canonical student/teacher; correct speaker tails, reading order, no numerical data.",
+    "visualReview": "Two sequential beats; exact text, separate ability/contribution indicators, roles/tails and 390px readability checked."
+  },
+  {
+    "cut": "07-08-017",
+    "title": "알파는 종목선택, 감마는 시장예측",
+    "sourcePage": "p.390",
+    "sourcePhysicalPage": 1038,
+    "claim": "αp>0 indicates stock-selection ability; γp>0 indicates market-timing ability.",
+    "dialogue": [
+      [
+        "학생",
+        "αp와 γp가 모두 양수면 같은 능력이야?"
+      ],
+      [
+        "선생님",
+        "αp는 종목선택 능력을 뜻해."
+      ],
+      [
+        "선생님",
+        "γp는 시장예측 능력을 뜻해."
+      ],
+      [
+        "학생",
+        "아, αp는 종목선택, γp는 시장예측이구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명; tails checked at 390px",
+    "scene": "Rooftop fork to stock-selection cards and a market-forecast observatory.",
+    "generationPrompt": "Two sequential panels. Exact script dialogue. First shows αp>0 path to stock selection; second shows γp>0 path to market prediction. Canonical characters, correct tails and reading order; no other numeric examples.",
+    "visualReview": "Two sequential beats; αp/γp meanings and labels, exact dialogue, role/tails and 390px readability verified."
+  },
+  {
+    "cut": "07-08-018",
+    "title": "가상 포트폴리오는 능력 존재와 기여도를 측정한다",
+    "sourcePage": "p.390",
+    "sourcePhysicalPage": 1038,
+    "claim": "Virtual portfolios can measure the existence and contribution of both selection and timing ability.",
+    "dialogue": [
+      [
+        "학생",
+        "TM·HM은 기여도 못 본다는데 다른 방법은 있어?"
+      ],
+      [
+        "선생님",
+        "가상 포트폴리오로 종목선택·시장예측 능력이 있는지 살펴볼 수 있어."
+      ],
+      [
+        "선생님",
+        "성과에 보탠 정도까지 따로 측정할 수 있어."
+      ],
+      [
+        "학생",
+        "아, 가상 포트폴리오로 능력의 존재와 기여도를 각각 볼 수 있구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "남자친구 / 주황 후드",
+      "teacher": "누나 / 베이지 재킷"
+    },
+    "dialogueOrder": "학생 질문 → 선생님 설명; tails checked at 390px",
+    "scene": "Virtual trading lab with simulation display and separate ability/contribution gauges.",
+    "generationPrompt": "Two sequential panels in a virtual portfolio lab. Exact dialogue and labels from script. First shows ability existence; second separately shows contribution measurement. Preserve simulation-only disclaimer. Canonical characters, correct tails and reading order; no numerical returns.",
+    "visualReview": "Two sequential beats; exact dialogue, all virtual simulation labels/disclaimer, roles/tails, and 390px readability checked.",
+    "visibleLabels": [
+      "가상 포트폴리오 시뮬레이션 랩",
+      "가상 포트폴리오 시뮬레이션 (가상 실험)",
+      "능력 존재 여부",
+      "성과 기여도",
+      "※ 가상 실험(시뮬레이션)으로, 실제 포트폴리오 결과가 아닙니다."
+    ]
+  },
+  {
+    "cut": "07-08-019",
+    "title": "제곱항이 있는 식은 Treynor–Mazuy 모형",
+    "sourcePage": "p.390",
+    "sourcePhysicalPage": 1038,
+    "claim": "The printed p.390 quiz equation containing γp(RB−Rf)^2 is the Treynor–Mazuy model; choice ④ incorrectly calls it Henriksson–Merton.",
+    "dialogue": [
+      [
+        "학생",
+        "제곱항이 있는 식은 HM 모형이야?"
+      ],
+      [
+        "선생님",
+        "아니. 제곱항이 들어간 식은 Treynor–Mazuy 모형이야. 그래서 HM이라고 한 ④가 틀렸어."
+      ],
+      [
+        "학생",
+        "제곱항이면 TM이고, HM이라고 한 ④가 틀린 거구나."
+      ]
+    ],
+    "speakerRoles": {
+      "student": "주황 후드 남자친구 / 학생",
+      "teacher": "베이지 재킷 누나 / 선생님"
+    },
+    "dialogueOrder": "two panels; student question then teacher correction and learner restatement in separate correctly attributed balloons",
+    "scene": "The learner first puts the squared-term equation by the HM door. The teacher moves it to TM. The learner identifies HM statement ④ as wrong.",
+    "generationPrompt": "Exact final Korean dialogue in order. Two large panels: question/misclassification, then teacher correction plus learner restatement. Show the equation Rp−Rf=αp+βp(RB−Rf)+γp(RB−Rf)^2 on the chalkboard; labels TM, HM, ④. Orange hoodie student, beige blazer teacher. Keep all speech and equation legible at 390px, correct balloon tails.",
+    "visualReview": {
+      "reviewed": true,
+      "previewWidth": 390,
+      "readable": true,
+      "sourceAndDialogueChecked": true,
+      "characterReference": "compared against current Topic 08 character art",
+      "sha256": "eb858b4a732cec231cbbfd38092a0422bc240f085d78c862afe0df82e37f704a"
+    }
+  }
+]

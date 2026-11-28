@@ -1,0 +1,9 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": "All 10 actual 690x1035 JPGs visually reviewed at 390px viewport on 2026-11-19. 001, 006 and 010 are new/corrected; all cuts 001-010 read in source order and match the approved script/source. Cut 006 keeps only the source-verified equal-condition at-the-money time-value comparison; removed unrelated equivalence/exercise/payoff-table material. 002-005 and 007-009 retained from existing art and passed mobile/source/character inspection. Current Naver Challenge limits rechecked: width 690px, JPG/GIF, <=5MB per file, <=50MB per episode.",
+  "reviewedAt": "2026-11-19"
+}

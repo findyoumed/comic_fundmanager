@@ -1,0 +1,366 @@
+{
+  "episode": "07-09",
+  "status": "passed",
+  "reviewedAt": "2026-11-28",
+  "sourceEvidence": "Per-cut review records directly rendered alternate p1195 PDF physical pages 1039-1041, cross-matched to the available p1476 scan PNGs and printed pp.391-393; all current master, JPG, and 390px evidence is hash-matched.",
+  "sourcePdfAvailable": false,
+  "alternateSourcePdfUsed": "p1195 alternate source PDF, physical pages 1039-1041",
+  "printedPages": [
+    391,
+    392,
+    393
+  ],
+  "physicalPages": [
+    1039,
+    1040,
+    1041
+  ],
+  "cuts": [
+    {
+      "cut": "07-09-001",
+      "sourcePage": "printed p.391",
+      "sourcePhysicalPage": 1039,
+      "sourceScan": "책_투자자산운용사_p1476/1039.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Portfolio analysis studies the portfolio itself, not the performance outcome.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → cabinet opens to reveal assets → learner distinguishes holdings from return outcome",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "9c8c85689704e2a6ac8fff9a7686a060d9118730fcae98122ccab3d2d4240fc8",
+      "jpgSha256": "d4836b70ac9252a14a4a15450a42af0030bb2215675d6499ff7fc58f113b1258",
+      "mobile390Sha256": "bd47b042d01848de88d8172cd63dbdd6596d3f6aa2bca8403ac24bdd4863b903",
+      "sourceScanSha256": "448a4a408d9cb9a07e7ec7d93dac053176180a7af84a024600718ec6158d7a14"
+    },
+    {
+      "cut": "07-09-002",
+      "sourcePage": "printed p.391",
+      "sourcePhysicalPage": 1039,
+      "sourceScan": "책_투자자산운용사_p1476/1039.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Equity weight above the peer-group average signals a relatively optimistic outlook on the stock market.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → compare two labeled equity-share pies → learner interprets the higher target share as a relatively optimistic signal",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "026337db83f5d6a44bd673f59b68cd6224bb86f732d48a731b67a66633b28437",
+      "jpgSha256": "fd6ed19dad0b6142369427b9fc5313a96f98ce848ef04fa8f9749d98208f2d8f",
+      "mobile390Sha256": "63b1cd6c942b503b9804e801584592f29d679a5f726229f07fa5665866cbb5b6",
+      "sourceScanSha256": "448a4a408d9cb9a07e7ec7d93dac053176180a7af84a024600718ec6158d7a14"
+    },
+    {
+      "cut": "07-09-003",
+      "sourcePage": "printed p.391",
+      "sourcePhysicalPage": 1039,
+      "sourceScan": "책_투자자산운용사_p1476/1039.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "A fund with a higher turnover ratio has greater risk.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → teacher links the high-turnover case to the higher risk marker → learner states the risk comparison",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "f6e76d075b81cdcd40f50863b3cce059f4c9d4a1bf67cb68319e64004ac417cb",
+      "jpgSha256": "8e46414d1c3159681b1d38c936c41945258176b540d5baf9305ec4c323a98af9",
+      "mobile390Sha256": "58d9501ca3afad9d0b73706c46995d0899d6089c83328b31fb6e47e12ad10f17",
+      "sourceScanSha256": "448a4a408d9cb9a07e7ec7d93dac053176180a7af84a024600718ec6158d7a14"
+    },
+    {
+      "cut": "07-09-004",
+      "sourcePage": "printed p.391",
+      "sourcePhysicalPage": 1039,
+      "sourceScan": "책_투자자산운용사_p1476/1039.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Style analysis classifies funds using factors that have the greatest influence on performance.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → select factors with large performance influence → learner names factor-based style classification",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "2b11d6411ea51c482dc9587bec4f9431e2d414ceddda7d7bdce542e7a5d8d621",
+      "jpgSha256": "33dfd6268420655322b5c36b8481165a87c0f2b50c4d5cd7ac5295137cdff924",
+      "mobile390Sha256": "10eebcd2b2240e0bb58f3f8ca2a0ccc86c4b78062904882edc2177f57e6234f5",
+      "sourceScanSha256": "448a4a408d9cb9a07e7ec7d93dac053176180a7af84a024600718ec6158d7a14"
+    },
+    {
+      "cut": "07-09-005",
+      "sourcePage": "printed p.391",
+      "sourcePhysicalPage": 1039,
+      "sourceScan": "책_투자자산운용사_p1476/1039.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Style analysis helps explain portfolio characteristics or performance factors.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → trace factors through portfolio and result → learner restates the explanatory purpose",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "5cc03c3f09faf1d27b13489c8c9d1b92ab137377539ca0af6c292ee63c1a2595",
+      "jpgSha256": "1a2dadb04ab042084127a335b5ac0db36c896c98614712e5405d5ad33ea36cc1",
+      "mobile390Sha256": "64181cee4db6e96636bfa6b9c404b70ad765a3191b3bb5bacfec906c195392d3",
+      "sourceScanSha256": "448a4a408d9cb9a07e7ec7d93dac053176180a7af84a024600718ec6158d7a14"
+    },
+    {
+      "cut": "07-09-006",
+      "sourcePage": "printed p.392",
+      "sourcePhysicalPage": 1040,
+      "sourceScan": "책_투자자산운용사_p1476/1040.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Style analysis has a return-based Sharpe method and a portfolio-based method.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → teacher sets two method cards side by side → learner restates the distinction",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "13cfe9474c96b2af69ad2ab2c047090f411a5cb767f5c76a3643bfe246efaab2",
+      "jpgSha256": "10725734d55945598530f5df66de37a549a8738766d5a89e37b6278d46f32501",
+      "mobile390Sha256": "5a57b5e9c2f00933eeed7fabe3a8f7165d12ce2f177e87dacf4b682c5d657b7b",
+      "sourceScanSha256": "46e2b6208875e20410492b906b85b25906ed16d2960aff1f4ea4826a99e51117"
+    },
+    {
+      "cut": "07-09-007",
+      "sourcePage": "printed p.392",
+      "sourcePhysicalPage": 1040,
+      "sourceScan": "책_투자자산운용사_p1476/1040.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Sharpe style analysis compares correlations between fund returns and style-index returns.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → paired series move together without net upward trend → learner identifies co-movement and unnecessary holdings list",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "2d979cd993132bd32dfd83ac4f0fd466f9a21b1cc86195052dd9d05cdadf4bb9",
+      "jpgSha256": "b6f273f8a3e5bc55c09deed22bdf4acdbd9a03a13661359c096dcb8b98756502",
+      "mobile390Sha256": "b316f8946c1030c33d02e0dce25b493c14462bf658ea609341663d9f52aafbc6",
+      "sourceScanSha256": "46e2b6208875e20410492b906b85b25906ed16d2960aff1f4ea4826a99e51117"
+    },
+    {
+      "cut": "07-09-008",
+      "sourcePage": "printed p.392",
+      "sourcePhysicalPage": 1040,
+      "sourceScan": "책_투자자산운용사_p1476/1040.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Sharpe alpha is portfolio return minus the return explained by a style-index blend; positive alpha is above that blend.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → equation and return comparison shown → learner restates what positive alpha means",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "77282a2c0b01a7c757e16b99d4cc5f5b86965c84a4c8e8ddaf788210371e8f07",
+      "jpgSha256": "8e9743468bb880c553551ef8ea49c16563da3ecf54d3e60fee291855defcd0a7",
+      "mobile390Sha256": "38ab0bc66c15cfd3ffb1a44e2c936e22a3f99bd68d4d3393541fa36fd6d1b1a3",
+      "sourceScanSha256": "46e2b6208875e20410492b906b85b25906ed16d2960aff1f4ea4826a99e51117"
+    },
+    {
+      "cut": "07-09-009",
+      "sourcePage": "printed p.392",
+      "sourcePhysicalPage": 1040,
+      "sourceScan": "책_투자자산운용사_p1476/1040.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Sharpe style analysis uses fund and style-index returns and does not require holdings composition information.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → return paths move together while holdings stay locked → learner restates composition data are unnecessary",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "351594fe89b2dbfd6189526d162fc9240ecca08ca521b099c1ac5c7bb0f15a44",
+      "jpgSha256": "9877be289de0c1d6ae1d9c4b3b0f7b45ab3059c532e8974db8f80fe26463095b",
+      "mobile390Sha256": "36bee4403bb852a0e8bdeaa591e78faeba642b1a8b1ca9316a4e094aa4001562",
+      "sourceScanSha256": "46e2b6208875e20410492b906b85b25906ed16d2960aff1f4ea4826a99e51117"
+    },
+    {
+      "cut": "07-09-010",
+      "sourcePage": "printed p.392",
+      "sourcePhysicalPage": 1040,
+      "sourceScan": "책_투자자산운용사_p1476/1040.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Portfolio-based style analysis examines the actual securities in the portfolio to determine its style.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → inspect generic actual-holding cards → learner names holdings review as the method",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "8c7e8805f69d7b6ef0b224e985c1584edc4cfcd6fafb58008ac82377fa0c9071",
+      "jpgSha256": "627d537b9bdadd1eb16aa52f6db0676bf8014fc05c2719ff561cd31e2660381a",
+      "mobile390Sha256": "dc26fce72657e036c339329dc9ec3cba40aa598e834b2eb3fa54087c8c534240",
+      "sourceScanSha256": "46e2b6208875e20410492b906b85b25906ed16d2960aff1f4ea4826a99e51117"
+    },
+    {
+      "cut": "07-09-011",
+      "sourcePage": "printed p.392",
+      "sourcePhysicalPage": 1040,
+      "sourceScan": "책_투자자산운용사_p1476/1040.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Examining actual holdings allows more specific and accurate assessment of portfolio style.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → teacher groups actual holdings into styles → learner restates greater detail and accuracy",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "bbec781c6834cb4b284b3c182c12e6a755e420465210323250687e6a87e24a2c",
+      "jpgSha256": "7ba82b29d093bcccd4a083bd1c27294684bb0b88a57b769338e7c3b096093ce8",
+      "mobile390Sha256": "68966f7a610bbbca6a7c5798b576f54e949956eacd57e96d269cb69d660e3633",
+      "sourceScanSha256": "46e2b6208875e20410492b906b85b25906ed16d2960aff1f4ea4826a99e51117"
+    },
+    {
+      "cut": "07-09-012",
+      "sourcePage": "printed p.393",
+      "sourcePhysicalPage": 1041,
+      "sourceScan": "책_투자자산운용사_p1476/1041.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Equity style classification uses market capitalization size and value/growth characteristics.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → sort style cards on size and value/growth axes → learner names both dimensions",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "f1b2f10cb0237819d928c8c6ec2b916e18e00e9b50382546e78f577b7393a957",
+      "jpgSha256": "0125123ceb221d1d7ff7026095a82fe785e11a22a6d0518cc1f1b15fe2d96d66",
+      "mobile390Sha256": "8c0161762a2c1934d850a3762008a0a2041723e5fa3652c5468af8919c7e37e3",
+      "sourceScanSha256": "501e4ec744731785859c0d0681b59afde47841d491a73a361f7b0612fec0a660"
+    },
+    {
+      "cut": "07-09-013",
+      "sourcePage": "printed p.393",
+      "sourcePhysicalPage": 1041,
+      "sourceScan": "책_투자자산운용사_p1476/1041.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Important bond-style classification factors are credit quality and duration.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → classify bond cards by credit quality and duration → learner distinguishes bond criteria",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "5fef439f05d5c0e477193db4d9e35ee6319907fd8862af9bcdda31ca4a5d0e17",
+      "jpgSha256": "23d94ab54fcfdc9deb0ccdb491de3ee1e859415df4dfe0d993101cdc49775b83",
+      "mobile390Sha256": "70ed8f8d84d2a02d815e8473381b010973b453b16071d18a96a5da632cc4c34c",
+      "sourceScanSha256": "501e4ec744731785859c0d0681b59afde47841d491a73a361f7b0612fec0a660"
+    },
+    {
+      "cut": "07-09-014",
+      "sourcePage": "printed p.392",
+      "sourcePhysicalPage": 1040,
+      "sourceScan": "책_투자자산운용사_p1476/1040.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "A broad market index does not accurately evaluate a style-specific fund; compare with an index suited to that style.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → broad index does not match style slot → swap to style index and learner states result",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "d184a35c9f76afe7df69f14982965150a00b8a5e56e8e499da66afd0e474f8cc",
+      "jpgSha256": "2626956b8accd2679788aad6d4838ca1694e39096142c32f1be74150ed5c6a33",
+      "mobile390Sha256": "c9146df939fd4257ebb623fd7695e3d05519dd7a48c1b65a7f437f1fe56c4427",
+      "sourceScanSha256": "46e2b6208875e20410492b906b85b25906ed16d2960aff1f4ea4826a99e51117"
+    },
+    {
+      "cut": "07-09-015",
+      "sourcePage": "printed p.393",
+      "sourcePhysicalPage": 1041,
+      "sourceScan": "책_투자자산운용사_p1476/1041.png",
+      "status": "passed",
+      "claims": [
+        {
+          "claim": "Both Sharpe and portfolio-based style analysis are performance-characteristic analysis, not performance-factor analysis.",
+          "status": "passed"
+        }
+      ],
+      "directScanInspected": true,
+      "scriptAndStoryboardAligned": true,
+      "visibleLetteringCheckedAt390px": true,
+      "speakerAndTailChecked": true,
+      "narrativeProgression": "question → method cards placed under correct analysis folder → learner distinguishes characteristics from factors",
+      "sequentialPanelBeats": 2,
+      "pngSha256": "f22b072a04ca5760f12c69d8ff7841d3f740788cdbb55e6ca51d8c66ce063dbc",
+      "jpgSha256": "5aba2a2e4609f8ca0e9662b2ed6e935c12fcb380927dc7d7ff0062e7e329c6e3",
+      "mobile390Sha256": "3fe69145a3d46df694e5561ec032cd00e3a49d3cede29c11bd8cee7caad4dd33",
+      "sourceScanSha256": "501e4ec744731785859c0d0681b59afde47841d491a73a361f7b0612fec0a660"
+    }
+  ],
+  "uncoveredSourceClaims": []
+}

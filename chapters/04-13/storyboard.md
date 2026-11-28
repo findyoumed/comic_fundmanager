@@ -9,3 +9,7 @@
 7. 운용목표·벤치마크·추적오차·종목선정 방식을 확인하자는 요약으로 끝낸다.
 
 원전 범위: 인쇄 pp.228–230, PDF 물리 pp.1080–1085(중복 스캔 포함).
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

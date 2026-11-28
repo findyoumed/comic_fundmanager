@@ -1,4 +1,4 @@
-﻿# 04-08 개념 해설
+# 04-08 개념 해설
 
 전술적 자산배분은 시장 전망에 따라 전략적 자산배분으로 결정된 포트폴리오를 중·단기적으로 바꾸는 실행과정이며 허용범위 안에서 이루어진다. 운용자가 자산의 과대·과소평가를 판단하기 어렵다면 처음 수립된 전략적 자산배분을 유지한다. 변경에 따른 운용성과의 책임은 해당 의사결정자가 진다.
 
@@ -11,3 +11,7 @@
 - 인쇄 p.217: 전술적 자산배분, 허용범위, 초기 전략배분 유지, 성과책임, 역투자전략
 - 인쇄 p.218: 과잉반응·과소반응, 평균반전, 랜덤워크 및 효율적 시장 가정
 - PDF 물리 pp.1065–1068(물리 p.1066은 p.217 중복 스캔)
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

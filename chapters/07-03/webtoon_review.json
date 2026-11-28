@@ -1,0 +1,308 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "cuts_reviewed": {
+    "07-03-001": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-002": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-003": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-004": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-005": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-006": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-007": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-008": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-009": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-010": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-011": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-012": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    },
+    "07-03-013": {
+      "script_and_labels": "visually checked against restored script",
+      "phone_width_390px": "passed",
+      "composition": "passed",
+      "story_beat": "passed"
+    }
+  },
+  "noNewArtAudit": {
+    "mode": "frozen-art-reconciliation",
+    "status": "passed",
+    "artworkChanged": false,
+    "reviewedAt": "2026-11-28",
+    "sourceReviewBasis": "Direct visual inspection of printed pp.373-375 scan images and all 13 existing PNGs; script and storyboard restored from visible text and checked against source claims. Existing JPGs and 390px derivatives reviewed. Return calculations independently checked. The under-one-year GIPS statement was cross-checked against the current official GIPS Standards Handbook for Firms. No PNG was altered.",
+    "sourceImagePath": "책_투자자산운용사_p1476/1021.png",
+    "sourceImageSha256": "c05e29b6e5c4bece81d754f51b5a4916834c69097d1bbf2ce0697ad8d01a48a2",
+    "additionalSourceImages": [
+      {
+        "path": "책_투자자산운용사_p1476/1022.png",
+        "sha256": "fde678001f9165f3007259ed571fb5f6e42c997c5c80f89f922b10ca3a5bf06a"
+      },
+      {
+        "path": "책_투자자산운용사_p1476/1023.png",
+        "sha256": "62fd9856f56baf02ef70c3f80ba4d6abe4f2ef71af6d3ea0d8874f912f748fac"
+      }
+    ],
+    "currentStandardReferences": [
+      "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+    ],
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "perCut": {
+      "07-03-001": {
+        "sourcePage": "373",
+        "sourceClaims": "Distinguish investment performance from the effect of the amount and timing of external cash flows.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "7b9f9e798bdcb86b7dc842fc40893a9e12ff67e7bfbc59ac4cc153821cf194c4",
+        "jpgSha256": "9e3dfbc0e89d817104bbd860e7458ce6b3ab9c114d362e05cb71a39b01833155",
+        "mobile390Sha256": "6dd84bd2ccfa594e12f29f9bc4b62442262b3197aa328a7ba9286fd0487b1d25"
+      },
+      "07-03-002": {
+        "sourcePage": "373",
+        "sourceClaims": "Money-weighted return reflects the investor cash-flow pattern and is computed as an IRR.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "d96b2c0a28de49465b8d329c792b95910076bc3af6967121f0ee6385eb36c62a",
+        "jpgSha256": "0a6bd2f63cc930957af33f4e61f07695bfad0618e208e81af758b545ab893786",
+        "mobile390Sha256": "357280a84937d3b5e6f51e23464c68c58a433be0c43a39d2f61719fc836cb542"
+      },
+      "07-03-003": {
+        "sourcePage": "373",
+        "sourceClaims": "Time-weighted return adjusts for external cash flows and geometrically links subperiod returns.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "ec0c0af6cf7b9e4092e4e7621ac2b96843bd314969b8a214519e1ebd1f6dfea9",
+        "jpgSha256": "68b9ee6fd6f5e3f6c64b2a1dd576ba176c1aea871ac865a89aebd50fd951346b",
+        "mobile390Sha256": "323e79ba6d366168da30a5225c590468349ad696db882f8f5d0361cf31dbbf40"
+      },
+      "07-03-004": {
+        "sourcePage": "373-374",
+        "sourceClaims": "Choose a return measure suited to the comparison purpose; GIPS permits MWR only in defined contexts.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "d5a573258129e687a99a078b93ed089353eda983b8fe3e60891b7890e8e1e07c",
+        "jpgSha256": "ccb26bdea1268de1d13089194ed04d6b7832cb67bffb0b84e046c9b63da1a1a8",
+        "mobile390Sha256": "2b4e6bb9efddf03f21da18e944036e234f3e7fb64dbfe1b693cf9a78f7c8c3cb"
+      },
+      "07-03-005": {
+        "sourcePage": "374-375",
+        "sourceClaims": "The arithmetic mean of 20% and 60% for two equal-length periods is 40%.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "3ca8145ef87659886caa43299535b4b9bebe74394fd8d8801f8183d1fc4ec8c2",
+        "jpgSha256": "4c6595f1a789e00ae5ce3b7e7a110797c1e5c7615df352b52908d6c0258a5839",
+        "mobile390Sha256": "082ce216dbf95b57a3d0bb090728a91c2a1d043ff5285c7382a238cba44f188a"
+      },
+      "07-03-006": {
+        "sourcePage": "374-375",
+        "sourceClaims": "The two-period cumulative return is 92%; the geometric mean per period is approximately 38.56%.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "74436da49417da4c5606772b65e5bd48e2d95f84d2973bf5d75fd99e3a0addaf",
+        "jpgSha256": "2ba5204cfd394c5b7aa1b06a4e14d5e1b87185357bb60b1b9b1a8d6ad5dfdcf0",
+        "mobile390Sha256": "b174af3113a1a516adeb1edce1139bd4e6a6e33200f38dcd45b198930bd04d4b"
+      },
+      "07-03-007": {
+        "sourcePage": "374-375",
+        "sourceClaims": "Current GIPS reporting standards do not permit annualizing returns for periods shorter than one year in the applicable report contexts; the 3-month 4% simple annualization is not a realized annual return.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "501f555f5d1566b2ad9add13de5777f3262bde54524b253fb5a5a2d684905b45",
+        "jpgSha256": "3cc2e2f61ea6bae514aaed08fd49106318667cc247bbc8e9c04857f6acb13582",
+        "mobile390Sha256": "6e473990564e2089e56b245decf1de5e775e7a6a04153d8c1dab6c1267044d96"
+      },
+      "07-03-008": {
+        "sourcePage": "374-375",
+        "sourceClaims": "Avoid representative-account cherry-picking and survivorship bias; consistently define the included strategy-group population.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "cb3ff26c64e8fd3aadcaecb04daa962902ab8879926a6283ea8477cc43624409",
+        "jpgSha256": "50d50cc430bee214e29e294fadac103b9408788ccfec4a056ac6b5138ab05ff3",
+        "mobile390Sha256": "add1510420b8af80168061d02cbfeff3bf60f7a03fa708e6805fec8f2496dff6"
+      },
+      "07-03-009": {
+        "sourcePage": "375",
+        "sourceClaims": "For the 2021 example, total beginning assets 2,000 and ending assets 3,000 yield an asset-weighted composite return of 50%.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "d4115d45d332c8d186d828ce7fad68126a6bb32d895a8ac7e3c54d8c756d2621",
+        "jpgSha256": "4c8ed857ff849877abac63e10b947f0948c1fc31c0db1c694b522b2351e86635",
+        "mobile390Sha256": "3ff2d4463becaa13b7d224aae620a0169d9f9ce563624a98188f714f4cc5a73c"
+      },
+      "07-03-010": {
+        "sourcePage": "375",
+        "sourceClaims": "For 2022, total beginning assets 3,000 and ending assets 4,200 yield a 40% period return.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "5fb16b2349c6008b96ddd99855518bc7c9b2e18998e4fa6f19303184c1474ea1",
+        "jpgSha256": "4f009e5cdb82108b53b88c19f4ba6b3183be6a9e9c8c3c0b9734fe7b03d1f0e7",
+        "mobile390Sha256": "97fefcc7a0d1352aa7e8b53712c864c98f7e81f91ac3a38c1f83c517592e34b3"
+      },
+      "07-03-011": {
+        "sourcePage": "375",
+        "sourceClaims": "Two-period cumulative return is 110%; annualized geometric return is sqrt(2.1)-1, approximately 44.91%, rounded in the textbook to 45%.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "pngSha256": "085ab432df0e961ef1b1ce644e9d509c3791f66534136c01b4b8d8325cab6ae8",
+        "jpgSha256": "23c4a6a96d64d6f7cc4f222d9d18a5c196f3381ab5ff4b873fe0d14b099770aa",
+        "mobile390Sha256": "7a2ec718b8fe5b409e7ac0ee8a85712d4b6c5bc8b5a161e7bff36dc81036f1fc"
+      },
+      "07-03-012": {
+        "sourcePage": "375",
+        "sourceClaims": "Account for external cash flows appropriately before linking period returns; asset-weighted aggregation differs from an unweighted average.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 3,
+        "pngSha256": "f79feaea3182fe00ee72bad200541bdd118e893317b672256be1657a5ebdf48e",
+        "jpgSha256": "09cf048e0107952f5d0d60820acd554b59ccd1f8570465050050a8f58ef47319",
+        "mobile390Sha256": "2ca6be69f6d0a297ba1188cdd82e664f8a99153f0cb70af7524639c50a5cc0c0"
+      },
+      "07-03-013": {
+        "sourcePage": "375",
+        "sourceClaims": "Select and interpret a return measure using the measurement period, cash flows, and evaluation scope.",
+        "narrativeProgression": "Panel sequence checked against the next cut and the episode learning objective.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "b75e60b523c39138d5f5594331cb08ed31c9fa72eeda677f697f68dd25d726e5",
+        "jpgSha256": "51ff70a18fd4e2df0e582f78c82f1a08bf9b300f1df0976f39742416658bafe3",
+        "mobile390Sha256": "c2dd81cb888d70df9ba36734760a7581d9e1d59e36f10a09c7af821057243c68"
+      }
+    }
+  }
+}

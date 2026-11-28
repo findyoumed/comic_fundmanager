@@ -4,13 +4,15 @@
   "character_consistency": "passed",
   "source_accuracy": "passed",
   "naver_export_check": "passed",
-  "reviewedAt": "2026-11-16",
-  "notes": "11컷 PNG와 실제690px JPG를 모두 시각 확인했다. 인쇄298–301 전체 대조. 기존7컷 해시 불변,003 방향 및005 작은 곡선만 교정하고 원본 보존,010–011 추가. 스프레드 지수4와%p 단위, 교체 방향, 바벨/불릿 금리·가격·구성, 손실 가능성 및 승인 캐릭터를 확인했다.",
+  "reviewedAt": "2026-11-28",
+  "notes": "Frozen-art post-hoc reconciliation on 2026-11-28. Direct source mapping, all existing PNGs, 690px JPG exports, and 390px previews checked. No PNG was changed.",
   "sourceEvidence": "source_review.md",
   "visualReview": {
     "pngCuts": 11,
     "jpgCuts": 11,
-    "allJpgsOpened": true
+    "allJpgsOpened": true,
+    "mobile390Cuts": 11,
+    "allMobile390Inspected": true
   },
   "preservation": {
     "unchangedOriginals": 7,
@@ -24,5 +26,352 @@
     ]
   },
   "exportTotalBytes": 3013640,
-  "naverOfficialGuide": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS"
+  "naverOfficialGuide": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "episode": "05-17",
+  "noNewArtAudit": {
+    "mode": "frozen-art-reconciliation",
+    "status": "passed",
+    "artworkChanged": false,
+    "reviewedAt": "2026-11-28",
+    "sourceReviewBasis": "Post-hoc reconciliation of existing frozen PNG masters against directly inspected source scan/PDF pages, synchronized script and storyboard, actual 690px JPG exports, and inspected 390px previews. This records current evidence and does not imply preproduction approval.",
+    "sourcePdfPath": "../../책_투자자산운용사_p1195.pdf",
+    "sourcePdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "printedPages": "298?301",
+    "physicalPages": "945?947, 949",
+    "sourceScanSha256ByFilename": {
+      "0945.png": "7eae75402fdfe94d0da9b0799a4c5b998323d5b97656f4035704c611ebfde728",
+      "0946.png": "a76e6f1c5805222c25560b638a9837e4d69a0e07e780023ae27cbb0eefc6e079",
+      "0947.png": "7ece6b882084dd2c477a04a8c243cec34ae5148f4db2ceb57cec0be78e0da633",
+      "0949.png": "7014d86245e61bdb4d7145bba50106837772133551ed2f25bb3c2cfc49012bec"
+    },
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "pngSha256": {
+      "05-17-001": "d01040708f59fcaab51dd8c57536daf044fc6640b94884cf65c3ad2f59b52560",
+      "05-17-002": "26abce9c78f5947d900a83d6da897d47bc9c8056cb0b71fd69721d0c68b1f1c8",
+      "05-17-003": "95abd32ebc81bd4b7d38ccb3d89775a97ab1d4171506c2f7d8e6642b92761c93",
+      "05-17-004": "546d9a643b6808aef30187342fe0460b8be73878bad2e7f3646c459350d60714",
+      "05-17-005": "3fffbe3c6ac876553364d8260357d05e01728bf53fda499256e34cc526cc100c",
+      "05-17-006": "b78d03c4be3c64021a67f03cdf69fa03491e99815489338aaaf02878b2ff99aa",
+      "05-17-007": "405121c07ad766b7a11c378235366a05b46ac82c72c0315342d80086d311ae76",
+      "05-17-008": "043674110b8b0e3e417513a4ebd71da4a0172e85a96fb8ba09abaea752ebca0e",
+      "05-17-009": "f68e3e1d8084865589620e8d55348239ffcf15b4e0d1ff241480e04263091d1f",
+      "05-17-010": "f3618e5acd2554fc2fe37879a81f7b6a02f812afcf8191169b313f59d22d8284",
+      "05-17-011": "b1bfe91ce362a1deca9f78af7b93789f1bd61b77cfb6ecb5f45a6213475a48e2"
+    },
+    "jpgSha256": {
+      "05-17-001": "1bbb59d6b4a22fbd0328e6288dceddeeafe2f6eaf9dd55c76e66d31a320aad9e",
+      "05-17-002": "08dbd8413531f2e18f4817d6148fdeb93774809a993f03980454433632254945",
+      "05-17-003": "5bb781dd3d885130daae001cb5a989038c291f6e27bdfefe61f411d9af0e4b30",
+      "05-17-004": "0f85c7eedef62a04797616ee82c4c41106ceabebfe6c7a015aea8a7a093d1739",
+      "05-17-005": "2c808bd8c76966b01202e44066a8d6109f75a974bab3d738ce674ff0d050d90c",
+      "05-17-006": "532ed9121b69d8afda41c158f08edcca56b8fc8f711e9ed9b5e9a98d9484c43a",
+      "05-17-007": "72683a54aa72eec1676f14992b78473771730c9c626819ac8254969fda65b6ba",
+      "05-17-008": "eb0888609fc14a67b1ec551bfed156e201c4ff66bd0855bd48a1a5f5942666b8",
+      "05-17-009": "12d78d7c1b51088f528ecc85263bc7158900726984d666cee94264c01e592814",
+      "05-17-010": "91b28539b0c40cafc1de607d4e6111ee3a144446acff9f7f431666154b9702f0",
+      "05-17-011": "09de6827b096781f1b88995dfdc1992e3bc0b355f591f3d83c3191a96c183f2d"
+    },
+    "mobile390": {
+      "05-17-001": {
+        "sha256": "d26bacf4d35798fff6164090929036907c4e312919b2114b96b290509e70c24c",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-17-002": {
+        "sha256": "7bb7ec3fb0b8d49cfa7281449f96549a04abbf00bd4654508588dfc7c90f3561",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-17-003": {
+        "sha256": "842181a505e5a72ab7a316b05f6c4abe3a7accc28f7384e7194eab59168aeb56",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-17-004": {
+        "sha256": "dba25fa681ba8a924a0ee5c7abbcb691f3aaec0c29eb19a0e1a949f83d4ed938",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-17-005": {
+        "sha256": "2e0d8333b93fd88efec6b7f6f16b6ec5c057d22ed1d547e3c2232fe12d31d1fb",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-17-006": {
+        "sha256": "873450e0a53ec44ca6428aa075f61390a8d57ba8aacd63d4db1688e644fa1bfd",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-17-007": {
+        "sha256": "a38e778e8797a1df4aa8a84e6537443002474ed75bc89de247f4c0a49d37fcef",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-17-008": {
+        "sha256": "70c570bbb8c9044a64599dc6ec31efe118a4251fa5a70768215bc1cd83347371",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-17-009": {
+        "sha256": "3daa591b74ac9ce85c72ac78662893b5d01a2cf270af5bcc702227f146b35fcd",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-17-010": {
+        "sha256": "d212de905b1e0c22b8667c5ef0c3da9ed8929b951aade1ce3f1230488e40eda9",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      },
+      "05-17-011": {
+        "sha256": "7d3c2ef4d4a24749fe538391d35d49f0b6f2a8f40160c34961ab7a0d39e1873e",
+        "inspected": true,
+        "readable": true,
+        "width": 390,
+        "notes": "390px cut inspected on contact sheet; main dialogue and learning labels legible."
+      }
+    },
+    "perCut": {
+      "05-17-001": {
+        "printedPage": "298?301",
+        "sourceClaim": "Five active strategy categories, printed p.298",
+        "sourceScanFiles": [
+          "0945",
+          "0946",
+          "0947",
+          "0949"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "d01040708f59fcaab51dd8c57536daf044fc6640b94884cf65c3ad2f59b52560",
+          "jpgSha256": "1bbb59d6b4a22fbd0328e6288dceddeeafe2f6eaf9dd55c76e66d31a320aad9e",
+          "mobile390Sha256": "d26bacf4d35798fff6164090929036907c4e312919b2114b96b290509e70c24c"
+        }
+      },
+      "05-17-002": {
+        "printedPage": "298?301",
+        "sourceClaim": "Yield-curve riding: holding period 1 year vs bond maturity 3 years, p.298",
+        "sourceScanFiles": [
+          "0945",
+          "0946",
+          "0947",
+          "0949"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "26abce9c78f5947d900a83d6da897d47bc9c8056cb0b71fd69721d0c68b1f1c8",
+          "jpgSha256": "08dbd8413531f2e18f4817d6148fdeb93774809a993f03980454433632254945",
+          "mobile390Sha256": "7bb7ec3fb0b8d49cfa7281449f96549a04abbf00bd4654508588dfc7c90f3561"
+        }
+      },
+      "05-17-003": {
+        "printedPage": "298?301",
+        "sourceClaim": "Rolling/shoulder effects, p.298",
+        "sourceScanFiles": [
+          "0945",
+          "0946",
+          "0947",
+          "0949"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "95abd32ebc81bd4b7d38ccb3d89775a97ab1d4171506c2f7d8e6642b92761c93",
+          "jpgSha256": "5bb781dd3d885130daae001cb5a989038c291f6e27bdfefe61f411d9af0e4b30",
+          "mobile390Sha256": "842181a505e5a72ab7a316b05f6c4abe3a7accc28f7384e7194eab59168aeb56"
+        }
+      },
+      "05-17-004": {
+        "printedPage": "298?301",
+        "sourceClaim": "Upward curve premise and possible loss if rates rise, p.299",
+        "sourceScanFiles": [
+          "0945",
+          "0946",
+          "0947",
+          "0949"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "546d9a643b6808aef30187342fe0460b8be73878bad2e7f3646c459350d60714",
+          "jpgSha256": "0f85c7eedef62a04797616ee82c4c41106ceabebfe6c7a015aea8a7a093d1739",
+          "mobile390Sha256": "dba25fa681ba8a924a0ee5c7abbcb691f3aaec0c29eb19a0e1a949f83d4ed938"
+        }
+      },
+      "05-17-005": {
+        "printedPage": "298?301",
+        "sourceClaim": "Same-duration bond substitution and convexity, p.299",
+        "sourceScanFiles": [
+          "0945",
+          "0946",
+          "0947",
+          "0949"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "3fffbe3c6ac876553364d8260357d05e01728bf53fda499256e34cc526cc100c",
+          "jpgSha256": "2c808bd8c76966b01202e44066a8d6109f75a974bab3d738ce674ff0d050d90c",
+          "mobile390Sha256": "2e0d8333b93fd88efec6b7f6f16b6ec5c057d22ed1d547e3c2232fe12d31d1fb"
+        }
+      },
+      "05-17-006": {
+        "printedPage": "298?301",
+        "sourceClaim": "Recession/expansion swap directions, p.299",
+        "sourceScanFiles": [
+          "0945",
+          "0946",
+          "0947",
+          "0949"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "b78d03c4be3c64021a67f03cdf69fa03491e99815489338aaaf02878b2ff99aa",
+          "jpgSha256": "532ed9121b69d8afda41c158f08edcca56b8fc8f711e9ed9b5e9a98d9484c43a",
+          "mobile390Sha256": "873450e0a53ec44ca6428aa075f61390a8d57ba8aacd63d4db1688e644fa1bfd"
+        }
+      },
+      "05-17-007": {
+        "printedPage": "298?301",
+        "sourceClaim": "Spread widening/narrowing and exit on normal reversion, p.299",
+        "sourceScanFiles": [
+          "0945",
+          "0946",
+          "0947",
+          "0949"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "405121c07ad766b7a11c378235366a05b46ac82c72c0315342d80086d311ae76",
+          "jpgSha256": "72683a54aa72eec1676f14992b78473771730c9c626819ac8254969fda65b6ba",
+          "mobile390Sha256": "a38e778e8797a1df4aa8a84e6537443002474ed75bc89de247f4c0a49d37fcef"
+        }
+      },
+      "05-17-008": {
+        "printedPage": "298?301",
+        "sourceClaim": "Barbell/Bullet rate expectations, p.300",
+        "sourceScanFiles": [
+          "0945",
+          "0946",
+          "0947",
+          "0949"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "043674110b8b0e3e417513a4ebd71da4a0172e85a96fb8ba09abaea752ebca0e",
+          "jpgSha256": "eb0888609fc14a67b1ec551bfed156e201c4ff66bd0855bd48a1a5f5942666b8",
+          "mobile390Sha256": "70c570bbb8c9044a64599dc6ec31efe118a4251fa5a70768215bc1cd83347371"
+        }
+      },
+      "05-17-009": {
+        "printedPage": "298?301",
+        "sourceClaim": "Price directions and maturity compositions, p.300",
+        "sourceScanFiles": [
+          "0945",
+          "0946",
+          "0947",
+          "0949"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "f68e3e1d8084865589620e8d55348239ffcf15b4e0d1ff241480e04263091d1f",
+          "jpgSha256": "12d78d7c1b51088f528ecc85263bc7158900726984d666cee94264c01e592814",
+          "mobile390Sha256": "3daa591b74ac9ce85c72ac78662893b5d01a2cf270af5bcc702227f146b35fcd"
+        }
+      },
+      "05-17-010": {
+        "printedPage": "298?301",
+        "sourceClaim": "Spread index values 4%, 2%, 0.5%p; result 4, p.301",
+        "sourceScanFiles": [
+          "0945",
+          "0946",
+          "0947",
+          "0949"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "f3618e5acd2554fc2fe37879a81f7b6a02f812afcf8191169b313f59d22d8284",
+          "jpgSha256": "91b28539b0c40cafc1de607d4e6111ee3a144446acff9f7f431666154b9702f0",
+          "mobile390Sha256": "d212de905b1e0c22b8667c5ef0c3da9ed8929b951aade1ce3f1230488e40eda9"
+        }
+      },
+      "05-17-011": {
+        "printedPage": "298?301",
+        "sourceClaim": "Active strategy recap; Barbell short/long, Bullet intermediate, pp.300-301",
+        "sourceScanFiles": [
+          "0945",
+          "0946",
+          "0947",
+          "0949"
+        ],
+        "directSourceChecked": true,
+        "scriptAndStoryboardAligned": true,
+        "dialogueTailAndCharacterChecked": true,
+        "mobile390Readable": true,
+        "narrativeProgression": "Current frozen cut checked against its authored script and ordered neighboring cuts.",
+        "publicationArtifacts": {
+          "pngSha256": "b1bfe91ce362a1deca9f78af7b93789f1bd61b77cfb6ecb5f45a6213475a48e2",
+          "jpgSha256": "09de6827b096781f1b88995dfdc1992e3bc0b355f591f3d83c3191a96c183f2d",
+          "mobile390Sha256": "7d3c2ef4d4a24749fe538391d35d49f0b6f2a8f40160c34961ab7a0d39e1873e"
+        }
+      }
+    }
+  }
 }

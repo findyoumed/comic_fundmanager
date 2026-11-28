@@ -4,5 +4,13 @@
   "character_consistency": "passed",
   "source_accuracy": "passed",
   "naver_export_check": "passed",
-  "notes": "8컷 PNG와 690px JPG를 폰 폭에서 순서대로 확인했다. 벤치마크·위험감내도·유니버스, MP/RP 구성 단계, 하향식·상향식, 매매비용·시장충격비용, 이상현상 분류를 인쇄 pp.238–239와 대조했다. 이상현상은 교재상 분류이며 반복 수익을 보장하지 않는다고 표현했다. 캐릭터는 승인 기준 이미지 chapters/14/014.png와 비교했고, 네이버 형식 690x1035 JPG와 각 파일 5MB 이하를 확인했다."
+  "notes": "8컷 PNG와 690px JPG를 폰 폭에서 순서대로 확인했다. 벤치마크·위험감내도·유니버스, MP/RP 구성 단계, 하향식·상향식, 매매비용·시장충격비용, 이상현상 분류를 인쇄 pp.238–239와 대조했다. 이상현상은 교재상 분류이며 반복 수익을 보장하지 않는다고 표현했다. 캐릭터는 승인 기준 이미지 chapters/14/014.png와 비교했고, 네이버 형식 690x1035 JPG와 각 파일 5MB 이하를 확인했다.",
+  "sourceMappingClarification": {
+    "verifiedAt": "2026-11-28",
+    "activePdf": "../../책_투자자산운용사_p1195.pdf",
+    "pdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "printedPages": "238–239",
+    "physicalPages": "885–886",
+    "note": "Legacy review notes are retained. Active mapping uses the selected p1195 PDF and CHAPTER_04_SOURCE_CROSSWALK.md."
+  }
 }

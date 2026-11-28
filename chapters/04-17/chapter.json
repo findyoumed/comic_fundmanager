@@ -3,7 +3,7 @@
   "title": "주식포트폴리오의 구성",
   "sourceChapter": "제3과목 제4장 주식투자운용/투자전략",
   "sourceTopic": "Topic 17 주식포트폴리오의 구성",
-  "sourcePage": "인쇄 pp.238–239 (PDF 물리 pp.1094–1095)",
+  "sourcePage": "Printed pp.238-239 / p1195 PDF physical pp.885-886",
   "sourceStatus": "source-verified",
   "format": "naver-webtoon-vertical-scroll",
   "episodeGoal": "주식 포트폴리오 구성 기준·단계와 하향식·상향식 접근, 이상현상 분류를 이해한다.",
@@ -24,5 +24,17 @@
   "exportDirectory": "../../upload_ready/naver_challenge/04-17",
   "review": "webtoon_review.json",
   "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
-  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS"
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "plannedCutCount": 8,
+  "sourcePrintedPages": "238–239",
+  "sourcePhysicalPages": "885–886",
+  "historicalSourceMapping": {
+    "sourcePage": "인쇄 pp.238–239 (PDF 물리 pp.1094–1095)",
+    "sourcePhysicalPages": "1094–1095",
+    "supersededOn": "2026-11-28",
+    "reason": "Prior physical values do not match available p1195 PDF; physical 885-886 directly shows printed 238-239."
+  },
+  "sourcePdf": "../../책_투자자산운용사_p1195.pdf",
+  "currentPdfMappingVerifiedAt": "2026-11-28",
+  "sourceDetails": "Chapter 4 crosswalk verified 2026-11-28: available PDF 책_투자자산운용사_p1195.pdf, SHA-256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd; printed pages 238-239 match physical pages 885-886. Physical pages 851-890 were rendered in four visual contact sheets and footer/topic order checked. Corresponding scan filenames are 0885-0886.png."
 }

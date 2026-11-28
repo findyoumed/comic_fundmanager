@@ -1,4 +1,4 @@
-﻿# 04-04 개념 해설
+# 04-04 개념 해설
 
 자산집단의 다섯 요건은 다음과 같다.
 
@@ -15,3 +15,7 @@
 - 인쇄 p.210: 다섯 요건, 분산가능성 및 샤프비율 조건식
 - 인쇄 p.211: 후보 자산집단 추가 예제와 풀이
 - PDF 물리 pp.1056–1057
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

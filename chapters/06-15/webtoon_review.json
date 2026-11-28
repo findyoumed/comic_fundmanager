@@ -1,0 +1,361 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "reviewedAt": "2026-11-28",
+  "notes": "Reviewed all 9 ordered master PNGs and actual 690x1035 JPG exports at 390px mobile width. Source sequence checked against printed pp.349-350/current PDF physical pp.997-998 and next Topic boundary physical999/printed351. Confirmed protective-put and bond-plus-call maturity values max(S_T,K); B=PV(K) distinguished from maturity K; product analogy not presented as universal principal guarantee; dynamic weights, transaction/liquidity/futures risks, 60/40 spot-cash vs futures-notional example, and conditional model floor are accurately labeled. Character identity and scroll order consistent. Verified Naver 690px JPG dimensions and per-file/episode limits. 2026-11-28: source-wording replacement artwork reviewed. Originals archived under revisions/source-wording-replacement-2026-11-28; replacements synced to scripts, storyboards, production metadata and image prompts; current 690px exports regenerated. 2026-11-28: corrected source-wording art was reviewed; original PNGs and replacement artifacts are preserved in revisions/source-wording-replacement-2026-11-28; scripts/storyboards/production/image prompts and 690px exports are synchronized.",
+  "currentReviewStatus": "passed",
+  "currentReviewReason": "Corrected replacement art was inspected against the canonical character reference, source claims, exact dialogue, speaker tails, and 390px previews. Original PNGs are archived with hashes; reader-facing source wording has been removed from all identified blocked art.",
+  "noNewArtAudit": {
+    "mode": "replacement-art-reconciliation",
+    "status": "passed",
+    "artworkChanged": true,
+    "reviewedAt": "2026-11-28",
+    "sourceReviewBasis": "Post-hoc review of current frozen PNGs against p1195 source PDF physical pages and matching project page scans. All ordered mobile 390px previews, JPG exports, visible lettering, dialogue attribution/tails, character identity, and storyboard progression were visually inspected. This is a current-state audit, not preproduction approval.",
+    "sourcePdf": "../../책_투자자산운용사_p1195.pdf",
+    "sourcePdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "sourceImagePath": "책_투자자산운용사_p1476/0997.png",
+    "sourceImageSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+    "sourceScanSha256ByPhysicalPage": {
+      "997": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+      "998": "2545d97bc5c4506a79c58ff42e8b9e6d475b92afa38e2109af923f73701b6678",
+      "999": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+      "1000": "bd3e5118b67108e700d406154493a728ca10cc9f65fa70ed9585ba0c6c4f7390",
+      "1001": "adf7d98c73ba69f08ed5b133c33671156f5913a6cfc39531e4284ba2de150851",
+      "1002": "95d134cbd670009b5e355b037cf90acbf680f5eb3725ee3dec85a441058b2f3a",
+      "1003": "78d28c00534beb58a99af13a94bd276f6d07654237c25ce21d95e694334deffa",
+      "1004": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+      "1005": "249ddee90d5472aa8af5cbda9803d13c73eba144353f963a7eacb43edcfc2845",
+      "1006": "d9a07f9231db039d5863910f79399b03a3cc08745c39106f1b4ea5063908fa7e",
+      "1007": "e8b283f970e2c88ed3d162ac50b1fa97779a1562250b4b27d444c7000a44f995",
+      "1008": "a6cc561f224ef0033d465b36bc4b44eb3ff4730f564848a9f0f22fa9a635ae1b",
+      "1009": "c76cdca766888cf7cbb385fc9dd6499bc8e535331cddf696d7b8a6ef3b993a52",
+      "1010": "9b63773a020df327ae44efba6a92851c7d37a4d87350098084123c0074146e78"
+    },
+    "printedPages": "349–350",
+    "physicalPages": "997–998",
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "pngSha256": {
+      "06-15-001": "883c947923d9c4505883508e3beaa04e1ffda85a8d41edc94e349b7cad305c24",
+      "06-15-002": "0045b06c54fa79ab7a4bda1e598bc324893b8e2c4c6f742d42af793d7a250bf8",
+      "06-15-003": "7ac9e03252be78ed8758ae586b55ed84e38df221ea8aede0c451366bdd8d5156",
+      "06-15-004": "123c69e8d26cad11ed5d462994bc9b24a2a5a0a47eca4c09d0c57566927fa146",
+      "06-15-005": "98d807d09cb064529470955c65d563e64212f73a2001a0d0d2fd5e7604c251ca",
+      "06-15-006": "3a2035709e50a6be5391c4af0eb0f2b86fe0734acab169960347517ec4f265c6",
+      "06-15-007": "939bf95bb612e288b36ac539c2cc1114e707d1fd572ab385788cad8a2c4d2368",
+      "06-15-008": "0601125b85d12cf6364f13e67e5830f1c046fbdc968345d51c2dcc4af16e8746",
+      "06-15-009": "47128d33c2eb992b3c4ccc80e3626db99ccc9bd9e972bfb0b2475602274db06a"
+    },
+    "mobile390": {
+      "06-15-001": {
+        "sha256": "2913ceabd717ef33a07e5f27fdac6e6f4a84ca28f08a7b403309240a66425bad",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-15-002": {
+        "sha256": "472bddd601a2c54e3fad7c7ffb07e74fbc23fd23bd55aa27f0c76fbfcf3af76c",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-15-003": {
+        "sha256": "69f2458b8918d9a15ab8e230cdf6a04378ae74efaa601045b6681311f4264b71",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-15-004": {
+        "sha256": "26df1171fbbf62b19425f2099ca57b7526e81474445a89df1b4f3b9919c2478a",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-15-005": {
+        "sha256": "b9c7b469a2ad7ab764d89bef30837abd943aeba71335c39c25e8f3d07ffb2003",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-15-006": {
+        "sha256": "00e2d1ffbac8299a9102d59d1f3c42bf2bf4d775b6abec18c4dbb912ca7534de",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-15-007": {
+        "sha256": "b90dbaae3538a45119609369a9a919c51aa9b8935a4297d00184421f533cc066",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-15-008": {
+        "sha256": "844d2f7797f63dbd44048d76686aeefc2a448ed80fdd977a22cb2e5939df7632",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "06-15-009": {
+        "sha256": "9a3d324c13e56b3360abe4497cb0cd5c944952b6c015f3e75894fd5956d85771",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      }
+    },
+    "perCut": {
+      "06-15-001": {
+        "sourcePage": "printed p.349 / p1195 PDF physical p.997",
+        "sourceClaims": [
+          "포트폴리오보험의 의미",
+          "만기 자산가치=max(S_T,K)",
+          "Floor: 모형상 만기 하한K",
+          "프리미엄·초기비용 차감 후 순수익과 구별"
+        ],
+        "narrativeProgression": "만기 자산가치의하한과순수익카드를따로나눈다.돈이무조건늘어나는그림은넣지않는다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "남자 친구: 하한을 만든다는 말이 언제나 순이익이라는 뜻은 아니구나.",
+        "sourceScanSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+        "pngSha256": "883c947923d9c4505883508e3beaa04e1ffda85a8d41edc94e349b7cad305c24",
+        "jpgSha256": "fc5fe8aba98d4f816d009486acf8053cae182a1fb9ebee8405c800d4f23427e3",
+        "mobile390Sha256": "2913ceabd717ef33a07e5f27fdac6e6f4a84ca28f08a7b403309240a66425bad"
+      },
+      "06-15-002": {
+        "sourcePage": "printed p.349 / p1195 PDF physical p.997",
+        "sourceClaims": [
+          "보호적 풋",
+          "보호적 풋: 현물+풋 매수",
+          "S_T+max(K−S_T,0)=max(S_T,K)",
+          "풋 프리미엄 비용 고려"
+        ],
+        "narrativeProgression": "현물과풋매수카드를결합하고보험프리미엄지출을별도로표시한다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "누나: 현물에 풋을 더하면 하락을 방어해. 대신 풋을 사는 비용이 있어.",
+        "sourceScanSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+        "pngSha256": "0045b06c54fa79ab7a4bda1e598bc324893b8e2c4c6f742d42af793d7a250bf8",
+        "jpgSha256": "78c5ff5fa0bf3ff34bc47610ef7c0c61d09af138df94eec9285bc841b003ca22",
+        "mobile390Sha256": "472bddd601a2c54e3fad7c7ffb07e74fbc23fd23bd55aa27f0c76fbfcf3af76c"
+      },
+      "06-15-003": {
+        "sourcePage": "printed p.349 / p1195 PDF physical p.997",
+        "sourceClaims": [
+          "채권과 콜로 만드는 구조",
+          "이자추출전략: 채권+콜 매수",
+          "현재 채권가치B=PV(K)",
+          "만기: K+max(S_T−K,0)=max(S_T,K)"
+        ],
+        "narrativeProgression": "현재채권가치B와만기K를달력으로잇고콜매수카드를더한다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "여자 친구: 채권은 만기 하한을, 콜은 상승 참여를 담당하네.",
+        "sourceScanSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+        "pngSha256": "7ac9e03252be78ed8758ae586b55ed84e38df221ea8aede0c451366bdd8d5156",
+        "jpgSha256": "0435ca87f7d38ad0aa4ac5b7d0e41be75a24ff18fad594044c54501684a0c1b3",
+        "mobile390Sha256": "69f2458b8918d9a15ab8e230cdf6a04378ae74efaa601045b6681311f4264b71"
+      },
+      "06-15-004": {
+        "sourcePage": "printed p.349 / p1195 PDF physical p.997",
+        "sourceClaims": [
+          "구조 비유의 범위",
+          "교재의 구조 비유",
+          "상품 조건과 신용위험은 별도",
+          "모든 ELS·전환사채의 원금 보장 뜻 아님"
+        ],
+        "narrativeProgression": "ELS·전환사채 메모 옆에 구조를 이해하기 위한 비유 표지를 둔다. 보장 도장이나 확정 수익 아이콘은 그리지 않는다. Replacement art visually inspected at full size and 390px. Source claim, teaching/action/response sequence, and panel order were checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "dialogueChecked": "누나: 이 비유를 모든 상품의 원금 보장으로 읽으면 안 돼.",
+        "sourceScanSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+        "pngSha256": "123c69e8d26cad11ed5d462994bc9b24a2a5a0a47eca4c09d0c57566927fa146",
+        "jpgSha256": "e4c789f6dec221d0e108670f1699f5656c63172571c6d7675470459bf55de9eb",
+        "mobile390Sha256": "26df1171fbbf62b19425f2099ca57b7526e81474445a89df1b4f3b9919c2478a"
+      },
+      "06-15-005": {
+        "sourcePage": "printed p.349 / p1195 PDF physical p.997",
+        "sourceClaims": [
+          "동적으로 비중 조절",
+          "상승: 주식비중↑ / 채권비중↓",
+          "하락: 주식비중↓ / 채권비중↑",
+          "현물 비중합: w_S+w_B=1"
+        ],
+        "narrativeProgression": "상승과하락두상황에서주식/채권편입방향을각각큰화살표로표시한다.정해진비율숫자는추가하지않는다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "여자 친구: 오를 때 주식비중을 늘리고, 내릴 때 채권비중을 늘리는 추세 추종형 조정이네.",
+        "sourceScanSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+        "pngSha256": "98d807d09cb064529470955c65d563e64212f73a2001a0d0d2fd5e7604c251ca",
+        "jpgSha256": "795dbce4a9c16146730a15d0399867cc2901a22a8fec13a34c3e036644e30b4e",
+        "mobile390Sha256": "b9c7b469a2ad7ab764d89bef30837abd943aeba71335c39c25e8f3d07ffb2003"
+      },
+      "06-15-006": {
+        "sourcePage": "printed p.349 / p1195 PDF physical p.997",
+        "sourceClaims": [
+          "프리미엄이 없다고 비용도 없을까",
+          "별도 옵션 프리미엄과 전체 비용은 다름",
+          "반복 재조정·거래비용·유동성",
+          "공짜 보험이 아님"
+        ],
+        "narrativeProgression": "옵션프리미엄과반복매매비용을서로다른영수증으로구별한다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "남자 친구: 옵션 프리미엄을 따로 안 내도 거래비용과 유동성 문제는 남겠네.",
+        "sourceScanSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+        "pngSha256": "3a2035709e50a6be5391c4af0eb0f2b86fe0734acab169960347517ec4f265c6",
+        "jpgSha256": "a61b247bf67a6033c30dfa9dbd1cda37fbd9c1f231ee50b86a8bfc5a6121bb25",
+        "mobile390Sha256": "00e2d1ffbac8299a9102d59d1f3c42bf2bf4d775b6abec18c4dbb912ca7534de"
+      },
+      "06-15-007": {
+        "sourcePage": "printed p.349 / p1195 PDF physical p.997",
+        "sourceClaims": [
+          "동적 헤징의 선물 사용",
+          "주식 보유+선물 매도",
+          "동일 기초자산·수량·만기 등 조건 확인",
+          "증거금·일일정산·롤 위험은 별도"
+        ],
+        "narrativeProgression": "주식 현물과 선물 매도 카드를 결합해 채권형 구조를 만들고 비중 조정을 보여준다. 계약 수나 현행 승수는 추가하지 않는다. Replacement art visually inspected at full size and 390px. Source claim, teaching/action/response sequence, and panel order were checked.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 4,
+        "dialogueChecked": "누나: 현물과 선물 매도로 채권형 구조를 만들고, 비중 조정을 구현할 수 있어.",
+        "sourceScanSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+        "pngSha256": "939bf95bb612e288b36ac539c2cc1114e707d1fd572ab385788cad8a2c4d2368",
+        "jpgSha256": "fd05355e20e16f2141558a47264eb73b56f8c3455d02ba098d754b1e98949c29",
+        "mobile390Sha256": "b90dbaae3538a45119609369a9a919c51aa9b8935a4297d00184421f533cc066"
+      },
+      "06-15-008": {
+        "sourcePage": "printed p.349 / p1195 PDF physical p.997",
+        "sourceClaims": [
+          "교재60·40 예제 읽기",
+          "교재 예제: 채권60%+주식40%",
+          "모형적 변환: 주식100%+선물매도 명목60%",
+          "순 주식방향 노출: 100−60=40",
+          "현물 자금배분과 선물 명목노출을 구별"
+        ],
+        "narrativeProgression": "왼쪽현물자금배분60채권40주식,오른쪽주식100과선물매도명목60을현물/파생노출두행으로나눈다.파이차트로합치지않는다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "여자 친구: 선물매도60은 현금60을 쓴다는 뜻이 아니라 명목노출 비교네.",
+        "sourceScanSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+        "pngSha256": "0601125b85d12cf6364f13e67e5830f1c046fbdc968345d51c2dcc4af16e8746",
+        "jpgSha256": "26d8355626d6d9037cc203f818f99c14139d3deb4fccff87eae491e43bd519df",
+        "mobile390Sha256": "844d2f7797f63dbd44048d76686aeefc2a448ed80fdd977a22cb2e5939df7632"
+      },
+      "06-15-009": {
+        "sourcePage": "printed p.349 / p1195 PDF physical p.997",
+        "sourceClaims": [
+          "모형과 실행의 차이",
+          "가격 점프·재조정 간격·실행 위험",
+          "하한은 조건부 모형 결과",
+          "다음: 이항모형"
+        ],
+        "narrativeProgression": "급격한가격변화와재조정간격을달력사이점프로보여주고다음가격결정모형으로연결한다. Observed in the frozen mobile preview: setup, teaching/action, and response beats are sequential.",
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "dialogueChecked": "누나: 재조정 전에 가격이 뛰면 계획한 하한을 지키지 못할 수도 있어. 모형과 실행 조건을 함께 보자.",
+        "sourceScanSha256": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+        "pngSha256": "47128d33c2eb992b3c4ccc80e3626db99ccc9bd9e972bfb0b2475602274db06a",
+        "jpgSha256": "894281d11fdc2d103f46ea6f8c7814b38cbe7bddea3ca522bf12e45936f10fe7",
+        "mobile390Sha256": "9a3d324c13e56b3360abe4497cb0cd5c944952b6c015f3e75894fd5956d85771"
+      }
+    },
+    "releaseBlockers": [],
+    "replacementCuts": {
+      "06-15-004": {
+        "originalArchive": "chapters/06-15/revisions/source-wording-replacement-2026-11-28/06-15-004-original.png",
+        "replacementArtifact": "chapters/06-15/revisions/source-wording-replacement-2026-11-28/06-15-004-replacement.png",
+        "originalPngSha256": "2a26219859e22e822b39dc535367886da27195851608263c3fd3465becf2a7d0",
+        "replacementPngSha256": "123c69e8d26cad11ed5d462994bc9b24a2a5a0a47eca4c09d0c57566927fa146",
+        "generatedBy": "built-in image_gen",
+        "sourceClaimPreserved": true,
+        "exactTextVerified": true,
+        "characterConsistency": true,
+        "speakerTailVerified": true,
+        "mobile390Inspected": true,
+        "reviewedAt": "2026-11-28"
+      },
+      "06-15-007": {
+        "originalArchive": "chapters/06-15/revisions/source-wording-replacement-2026-11-28/06-15-007-original.png",
+        "replacementArtifact": "chapters/06-15/revisions/source-wording-replacement-2026-11-28/06-15-007-replacement.png",
+        "originalPngSha256": "ad34531448180c500cd7a0b19a8273cd38eff35cbd21e740f19f4f1a9e46e1e7",
+        "replacementPngSha256": "939bf95bb612e288b36ac539c2cc1114e707d1fd572ab385788cad8a2c4d2368",
+        "generatedBy": "built-in image_gen",
+        "sourceClaimPreserved": true,
+        "exactTextVerified": true,
+        "characterConsistency": true,
+        "speakerTailVerified": true,
+        "mobile390Inspected": true,
+        "reviewedAt": "2026-11-28"
+      }
+    }
+  },
+  "sourceReviewBasis2026-11-28": {
+    "pdfSha256": "b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd",
+    "scanPhysicalPages": [
+      997
+    ],
+    "scanSha256ByPhysicalPage": {
+      "997": "50688e118ffdac2f17c2e214c2623a2151dac1514571083d1334e92b2e6afcb8",
+      "998": "2545d97bc5c4506a79c58ff42e8b9e6d475b92afa38e2109af923f73701b6678",
+      "999": "3272aa367ad0e60235be16c656674ef93766ef1547151528db7c81e13a6b596c",
+      "1000": "bd3e5118b67108e700d406154493a728ca10cc9f65fa70ed9585ba0c6c4f7390",
+      "1001": "adf7d98c73ba69f08ed5b133c33671156f5913a6cfc39531e4284ba2de150851",
+      "1002": "95d134cbd670009b5e355b037cf90acbf680f5eb3725ee3dec85a441058b2f3a",
+      "1003": "78d28c00534beb58a99af13a94bd276f6d07654237c25ce21d95e694334deffa",
+      "1004": "b8e83ffa0cc04924a65a44cf1e4a8a600eccc21068e433c41f2e309af4753d62",
+      "1005": "249ddee90d5472aa8af5cbda9803d13c73eba144353f963a7eacb43edcfc2845",
+      "1006": "d9a07f9231db039d5863910f79399b03a3cc08745c39106f1b4ea5063908fa7e",
+      "1007": "e8b283f970e2c88ed3d162ac50b1fa97779a1562250b4b27d444c7000a44f995",
+      "1008": "a6cc561f224ef0033d465b36bc4b44eb3ff4730f564848a9f0f22fa9a635ae1b",
+      "1009": "c76cdca766888cf7cbb385fc9dd6499bc8e535331cddf696d7b8a6ef3b993a52",
+      "1010": "9b63773a020df327ae44efba6a92851c7d37a4d87350098084123c0074146e78"
+    }
+  }
+}

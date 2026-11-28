@@ -1,0 +1,23 @@
+{
+  "chapter": "07-10",
+  "sourcePages": [
+    {
+      "printed": "394",
+      "physical": 1042,
+      "verifiedVisually": true
+    }
+  ],
+  "scriptStatus": "source-mapped; sequential three-utterance dialogue approved",
+  "plannedCuts": 7,
+  "artworkStatus": "7 rebuilt cuts inspected at 390px; exact text/tails/source checked",
+  "requirements": {
+    "everyClaimHasSource": true,
+    "studentQuestionTeacherAnswer": true,
+    "noInventedNumbersOrClaims": true,
+    "allTextbookRelevantPageAreaReviewed": true,
+    "twoSequentialPanelBeats": true,
+    "twoExplanatoryStepsAndLearnerRestatement": true,
+    "dialogueFirstIntegratedLettering": true
+  },
+  "releaseGate": "pending full narrative audit, official export, manifest, reader refresh and scoped hook"
+}

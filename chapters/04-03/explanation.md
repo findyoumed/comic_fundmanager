@@ -1,4 +1,4 @@
-﻿# 04-03 개념 해설
+# 04-03 개념 해설
 
 자산배분은 위험 특성이 다른 여러 자산집단을 대상으로 투자자금을 배분해 포트폴리오를 구성하는 의사결정 과정이다. 거시경제 분석을 바탕으로 먼저 자산배분을 정하고, 펀드매니저는 자산별로 배분된 범위에서 포트폴리오를 구성하므로 자산배분은 운용행위보다 상위 개념이다.
 
@@ -9,3 +9,7 @@
 - 인쇄 p.208: 자산배분의 정의, 운용절차에서의 상위 개념, 광의·협의 자산배분
 - 인쇄 p.209: 전략적·전술적 자산배분 및 허용한계 예시 문제
 - PDF 물리 pp.1053–1055
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

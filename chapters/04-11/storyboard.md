@@ -9,3 +9,7 @@
 7. 내재변동성 과소추정에서 위험 과소평가→주식 과대편입→하락 때 Floor 조기 도달 및 반등 기회 상실을 설명하고 CPPI Topic으로 연결한다.
 
 원전 범위: 인쇄 pp.224–225, PDF 물리 pp.1075–1077(물리 p.1077은 p.225 중복 스캔).
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

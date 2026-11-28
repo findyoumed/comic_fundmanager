@@ -1,0 +1,183 @@
+{
+  "episode": "07-07",
+  "status": "passed",
+  "sourceScanSet": "p1476 printed pages; physical scan files 1034-1037",
+  "sourcePdfAvailableInWorkspace": false,
+  "directScanPagesInspected": [
+    1034,
+    1035,
+    1036,
+    1037
+  ],
+  "printedPagesInspected": [
+    386,
+    387,
+    388,
+    389
+  ],
+  "topic07PrintedPages": [
+    386,
+    387,
+    388
+  ],
+  "topic08Boundary": {
+    "printedPage": 389,
+    "physicalPage": 1037
+  },
+  "cuts": [
+    {
+      "cut": "07-07-001",
+      "sourcePage": "printed p.386",
+      "sourcePhysicalPage": 1034,
+      "sourceScan": "책_투자자산운용사_p1476\\1034.png",
+      "sourceClaims": [
+        "Information Ratio is average active return divided by tracking error."
+      ],
+      "status": "passed",
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "fcc352ac2756d8514cd471662173ac7e8b970ab0347e4bf5a060e4b601399ab1",
+      "reviewMethod": "Direct visual comparison of the current master with the printed-page source scan and cut review notes."
+    },
+    {
+      "cut": "07-07-002",
+      "sourcePage": "printed p.386",
+      "sourcePhysicalPage": 1034,
+      "sourceScan": "책_투자자산운용사_p1476\\1034.png",
+      "sourceClaims": [
+        "Tracking error is benchmark-relative variation, not market beta; a high past ratio does not establish future skill."
+      ],
+      "status": "passed",
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "c79800e73e7dfa28286e0d5d8f6c65ce1cebbe9129be112e1afc1ddd5a8c9cf3",
+      "reviewMethod": "Direct visual comparison of the current master with the printed-page source scan and cut review notes."
+    },
+    {
+      "cut": "07-07-003",
+      "sourcePage": "printed p.386",
+      "sourcePhysicalPage": 1034,
+      "sourceScan": "책_투자자산운용사_p1476\\1034.png",
+      "sourceClaims": [
+        "Appraisal ratio uses regression alpha divided by residual standard deviation; this denominator is not generally identical to IR tracking error."
+      ],
+      "status": "passed",
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "4bbecd49a7498faf6e55370960ca275625f77fd3329fe79d83bfa2d3a4717a74",
+      "reviewMethod": "Direct visual comparison of the current master with the printed-page source scan and cut review notes."
+    },
+    {
+      "cut": "07-07-004",
+      "sourcePage": "printed p.386",
+      "sourcePhysicalPage": 1034,
+      "sourceScan": "책_투자자산운용사_p1476\\1034.png",
+      "sourceClaims": [
+        "When Rp=alpha+beta*Rb+epsilon, active return is alpha+(beta-1)*Rb+epsilon; beta exposure may contribute to active-return variation."
+      ],
+      "status": "passed",
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "a0043e420a020b6b22a331966d39080ca874afdad2adc1632eca9bfbc0318c16",
+      "reviewMethod": "Direct visual comparison of the current master with the printed-page source scan and cut review notes."
+    },
+    {
+      "cut": "07-07-005",
+      "sourcePage": "printed p.386",
+      "sourcePhysicalPage": 1034,
+      "sourceScan": "책_투자자산운용사_p1476\\1034.png",
+      "sourceClaims": [
+        "Monthly-to-annual IR scaling by square-root 12 requires aligned periods and assumptions."
+      ],
+      "status": "passed",
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "4e7e8d5829f4176cddbd007923a9bdf2bc7f2f2a9927f7f58ab62bfe9f30466c",
+      "reviewMethod": "Direct visual comparison of the current master with the printed-page source scan and cut review notes."
+    },
+    {
+      "cut": "07-07-006",
+      "sourcePage": "printed p.387",
+      "sourcePhysicalPage": 1035,
+      "sourceScan": "책_투자자산운용사_p1476\\1035.png",
+      "sourceClaims": [
+        "Sortino ratio is (mean portfolio return minus MAR) divided by downside deviation; MAR is minimum acceptable return."
+      ],
+      "status": "passed",
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "d634f4024a52fdd6b81721b1f1cd80dd6a1f049cb7af8a1f047bca465dc071f0",
+      "reviewMethod": "Direct visual comparison of the current master with the printed-page source scan and cut review notes."
+    },
+    {
+      "cut": "07-07-007",
+      "sourcePage": "printed p.387",
+      "sourcePhysicalPage": 1035,
+      "sourceScan": "책_투자자산운용사_p1476\\1035.png",
+      "sourceClaims": [
+        "The displayed downside-deviation formula follows the n-1 sample convention and defines n as the total observation count."
+      ],
+      "status": "passed",
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "cc7dbf4c5f8a4974f65e750d74a53801f216ef6e4103c2838f9199f416f5b497",
+      "reviewMethod": "Direct visual comparison of the current master with the printed-page source scan and cut review notes."
+    },
+    {
+      "cut": "07-07-008",
+      "sourcePage": "printed p.387",
+      "sourcePhysicalPage": 1035,
+      "sourceScan": "책_투자자산운용사_p1476\\1035.png",
+      "sourceClaims": [
+        "A high Sortino does not guarantee a lower probability of a large loss; numerator and downside deviation both affect the ratio, and DD=0 needs defined handling."
+      ],
+      "status": "passed",
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "1d28bc36d5b6d63c1f84376e616c998547a4897100456c1217cc86e2614f3f1d",
+      "reviewMethod": "Direct visual comparison of the current master with the printed-page source scan and cut review notes."
+    },
+    {
+      "cut": "07-07-009",
+      "sourcePage": "printed p.387",
+      "sourcePhysicalPage": 1035,
+      "sourceScan": "책_투자자산운용사_p1476\\1035.png",
+      "sourceClaims": [
+        "The printed RAROC formula is a simple form; VaR is not an absolute maximum-loss cap and institutions may define capital differently."
+      ],
+      "status": "passed",
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "1ee5959430e8c24cbde918f87eb46e58e721aed74db7bc3690896d65d75ad9e6",
+      "reviewMethod": "Direct visual comparison of the current master with the printed-page source scan and cut review notes."
+    },
+    {
+      "cut": "07-07-010",
+      "sourcePage": "printed p.388",
+      "sourcePhysicalPage": 1036,
+      "sourceScan": "책_투자자산운용사_p1476\\1036.png",
+      "sourceClaims": [
+        "The A and B worked examples use different risk denominators and cannot be directly ranked as one common measure."
+      ],
+      "status": "passed",
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "d238a5a4f5569e1dfd308d70376613aa4709579080bdb37089ff5811559a0abb",
+      "reviewMethod": "Direct visual comparison of the current master with the printed-page source scan and cut review notes."
+    },
+    {
+      "cut": "07-07-011",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "sourceScan": "책_투자자산운용사_p1476\\1037.png",
+      "sourceClaims": [
+        "This cut signals only the boundary to Topic 08 performance-factor analysis."
+      ],
+      "status": "passed",
+      "imageVisualMatches": true,
+      "inspectedAt": "2026-11-27",
+      "pngSha256": "c83e263a9ccc3af3e3895adcf1bad9885edee9b68a612e55095a5c8f9444996b",
+      "reviewMethod": "Direct visual comparison of the current master with the printed-page source scan and cut review notes."
+    }
+  ]
+}

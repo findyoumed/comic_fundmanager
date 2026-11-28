@@ -1,11 +1,20 @@
-# 05-18 원전·계산 검토
+# 05-18 source and frozen-art reconciliation
 
-인쇄302(보완PNG)·303(p1476물리1171)를 전체 시각 대조했다. 대본의 각컷 source가 근거면을 가리킨다. 교재문제의 선택지를 그대로 복제하지 않고 계산예제와 조건 설명으로 재구성했다.
+- Printed pages: 302?303; PDF physical pages: 950?951.
+- Source PDF SHA-256: `b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd`.
+- Source scans (SHA-256):
+  - `0950.png`: `e2f315c55ac79f71d4e3c9d0ec21cc6d10f0b97ce4ce730154753abc25e143b4`
+  - `0948.png`: `f24c794256479296e7c2c5c9cc05c5570a9c642c281558e3c5d13f57d92d5d43`
 
-Decimal 검산: DA=60×5/100=3. ΔK=-10.38461538461538461538461538; K=80+ΔK=69.61538461538461538461538462→69.62. 듀레이션 근사이며 수익 보장 아님.
+The page footer and content were visually checked. Each existing PNG was matched to its authored script, source claim, exported JPG, and opened 390px preview. Source claims reviewed:
 
-JPG·캐릭터·모바일 검토는 그림 생성 후 시행하며 아직 통과로 표시하지 않는다.
+- 001?004 ???? ?? ??? ????? ??
+- 005 ?? ??/?? ? ???????? ??? ??? ?? ??
+- 006 ???? ???????? ? ????? ??
+- 007 ???????:100?DA=60?5, DA=3
+- 008 ??200/??120, DA4.5/DL3, ??4?6%, ?r=.02, ?K??10.38, ???69.62
+- 009 ???? ??? ???? Floor
+- 010 ??????? ?????
+- 011 ?? ???? ??? ??? ??
 
-## 현재 PDF 대응
-
-인쇄 pp.302–303 / 현재 p1195 PDF 물리 pp.950–951. 보완302 원본은 sources/supplements/chapter05/printed-302.png에 보존. 원전 갱신 전 p1476 쪽수는 과거 검토 기록으로 유지하고 현재 파일 쪽수와 혼합하지 않는다.
+All 22 existing PNG masters are unchanged. This is a post-hoc evidence reconciliation, not pre-drawing approval.

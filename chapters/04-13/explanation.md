@@ -12,3 +12,7 @@
 - 인쇄 p.229: 준액티브·Enhanced Index·혼합전략
 - 인쇄 p.230: 전략별 특성·추적오차와 비용 예시
 - PDF 물리 pp.1080–1085(중복 스캔 포함)
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

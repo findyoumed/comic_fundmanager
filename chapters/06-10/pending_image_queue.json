@@ -1,0 +1,32 @@
+{
+  "notBefore": "2026-11-17T15:23:56+09:00",
+  "tool": "built-in image_gen only",
+  "state": "not-started;quota-limited",
+  "instructions": "Check actual target files first. Never regenerate new-missing-only if file already exists. View correction/reference images before editing. Save old006 in revisions before replacing only after visual QA. Then inspect all actual690px JPG and mobile reader; do not mark complete from metadata checks.",
+  "cuts": [
+    {
+      "cut": "06-10-001",
+      "operation": "new-missing-only",
+      "prompt": "Use case: illustration-story. Finished Korean vertical-scroll educational webtoon, portrait 1024x1536. Approved reference is character identity and warm hand-drawn ink/watercolor art style ONLY, never copy its text. Sister: long low ponytail, beige jacket, black top, brown wide pants, NO freckles. Boy: short stocky body, spiky brown-black hair, thick eyebrows, orange hoodie, dark cargo pants. Girl: short bob, freckles, half-lidded eyes, cream shirt, teal overalls. 2-4 spacious vertically stacked scenes with clear gutters, large accurate Korean lettering legible at phone width. No chapter labels, episode IDs, watermarks, speaker name prefixes, production instructions, or invented numbers. All economic arrows and visual metaphors must agree with labels; no guaranteed returns.  Create exactly 2 or 3 spacious scenes with approved characters. Scene: 당장 행사할 때의 이득과 옵션을 산 전체손익을 다른 칸으로 분리한다. Render ONLY this dialogue and these labels, no other content. {\"dialogue\": [{\"speaker\": \"누나\", \"text\": \"내재가치와 순손익은 달라. 내재가치는 음수가 되지 않도록 0과 비교해.\"}], \"labels\": [\"콜 IV=max(S−K,0)\", \"풋 IV=max(K−S,0)\"]}. No extra tables, payoff charts, quiz, checklist, American/European comparisons, exercise-rule captions, premiums, prices or invented examples. Use mathematical formulas only when explicitly supplied above. Do not copy text from reference. First title: 내재가치는 무엇일까. ",
+      "reference": "chapters/14/014.png",
+      "existingTarget": "scroll/06-10-001.png",
+      "preserveBeforeReplacement": false
+    },
+    {
+      "cut": "06-10-006",
+      "operation": "correction",
+      "prompt": "Use case: illustration-story. Finished Korean vertical-scroll educational webtoon, portrait 1024x1536. Approved reference is character identity and warm hand-drawn ink/watercolor art style ONLY, never copy its text. Sister: long low ponytail, beige jacket, black top, brown wide pants, NO freckles. Boy: short stocky body, spiky brown-black hair, thick eyebrows, orange hoodie, dark cargo pants. Girl: short bob, freckles, half-lidded eyes, cream shirt, teal overalls. 2-4 spacious vertically stacked scenes with clear gutters, large accurate Korean lettering legible at phone width. No chapter labels, episode IDs, watermarks, speaker name prefixes, production instructions, or invented numbers. All economic arrows and visual metaphors must agree with labels; no guaranteed returns.  Create exactly 2 or 3 spacious scenes with approved characters. Scene: 등가격예시를강조하되다른조건동일이라는꼬리표.만기전과만기순간을구별하는달력. Render ONLY this dialogue and these labels, no other content. {\"dialogue\": [{\"speaker\": \"여자 친구\", \"text\": \"이 교재의 비교에서는 등가격의 시간가치가 크네. 비교 조건도 같아야겠어.\"}], \"labels\": [\"교재의 다른 조건 동일한 비교\", \"남은 시간과 가격 변화 가능성\", \"모든 상품의 무조건적 순위로 일반화하지 않기\"]}. No extra tables, payoff charts, quiz, checklist, American/European comparisons, exercise-rule captions, premiums, prices or invented examples. Use mathematical formulas only when explicitly supplied above. Do not copy text from reference. No title banner. Replace all incorrect lower content of old006 with a calm conversation and a simple before-expiry/at-expiry calendar. At expiry label only 시간가치0; do not claim underlying prices stop changing after expiry. Keep girls freckles on bob-haired girl only; sister nofreckles.",
+      "reference": "chapters/14/014.png",
+      "existingTarget": "scroll/06-10-006.png",
+      "preserveBeforeReplacement": true
+    },
+    {
+      "cut": "06-10-010",
+      "operation": "new-missing-only",
+      "prompt": "Use case: illustration-story. Finished Korean vertical-scroll educational webtoon, portrait 1024x1536. Approved reference is character identity and warm hand-drawn ink/watercolor art style ONLY, never copy its text. Sister: long low ponytail, beige jacket, black top, brown wide pants, NO freckles. Boy: short stocky body, spiky brown-black hair, thick eyebrows, orange hoodie, dark cargo pants. Girl: short bob, freckles, half-lidded eyes, cream shirt, teal overalls. 2-4 spacious vertically stacked scenes with clear gutters, large accurate Korean lettering legible at phone width. No chapter labels, episode IDs, watermarks, speaker name prefixes, production instructions, or invented numbers. All economic arrows and visual metaphors must agree with labels; no guaranteed returns.  Create exactly 2 or 3 spacious scenes with approved characters. Scene: 세메모IV/TV/순손익을분리하고다음합성전략으로연결한다. Render ONLY this dialogue and these labels, no other content. {\"dialogue\": [{\"speaker\": \"여자 친구\", \"text\": \"내가격이라고 이미 순이익이 확정된 건 아니네. 지급 프리미엄과 시점도 봐야겠어.\"}], \"labels\": [\"가치의 구성과 거래 손익을 구별\", \"서로 다른 교재 예제의 수치를 섞지 않기\", \"다음: 옵션 방향성 전략\"]}. No extra tables, payoff charts, quiz, checklist, American/European comparisons, exercise-rule captions, premiums, prices or invented examples. Use mathematical formulas only when explicitly supplied above. Do not copy text from reference. No title banner. ",
+      "reference": "chapters/14/014.png",
+      "existingTarget": "scroll/06-10-010.png",
+      "preserveBeforeReplacement": false
+    }
+  ]
+}

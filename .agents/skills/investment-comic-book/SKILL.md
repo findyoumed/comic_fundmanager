@@ -1,47 +1,31 @@
----
-name: investment-comic-book
-description: Produce a Korean investment education textbook as source-aligned Naver Webtoon episodes, including planning, scripts, art, explanations, and review records.
----
+﻿# Investment Comic Textbook Skill
 
-# Investment Comic Textbook Skill
+Read `GOAL.md`, `.codex/production_state.json`, `chapters/canonical_character_reference.png`, and scoped hook instructions before production. Treat source maps, OCR, inventories, and proposed corrections as navigation clues, not evidence. Verify claims against source scans.
 
-Read `GOAL.md`, `CHARACTER_SHEET.md`, the relevant chapter goal, and the scoped hook output before production. Read `SOURCE_TOC_MAP.md` and `SOURCE_VARIANT_NOTE.md` before changing source mappings or episode content.
+## No-new-art finish workflow
 
-## Workflow
+When the active goal says to finish using existing art, freeze all PNG masters. Do not invoke image generation, redraw, overwrite, or retouch artwork. Identify active episodes only in directories matching `NN-NN`; suffix folders such as `04-01b` are backups and must not enter inventories.
 
-1. Verify the source edition, chapter/topic title, printed page range, and PDF physical page range. Visually inspect scanned pages; do not infer the table of contents from a prior adaptation plan.
-2. Map each source Topic to its episode ID and record the exact source range in `SOURCE_TOC_MAP.md`, the chapter plan, and the episode metadata. Keep confirmed facts separate from provisional mappings.
-3. Set one concrete learning outcome and a relatable character conflict for the episode before writing dialogue.
-4. Write the scroll-ordered script and storyboard. Use the recurring cast and build an explanation around what the reader sees happen. Keep examples clearly identified as examples; do not turn the comic into personal investment advice.
-5. Add a concise concept explanation only where it helps the episode. Do not add repeated generic review questions, an artificial “reading order” label, or redundant links to the same explanation.
-6. Generate sequential vertical-scroll artwork only after script and storyboard are stable. Use the approved character reference `chapters/14/014.png`; reproduce the character sheet consistently. Do not treat another generated episode as a new reference without user approval.
-7. Put the episode title in its first cut only when needed. Do not put chapter labels or episode IDs inside the artwork. Name cuts `NN-TT-SSS.png`, for example `08-01-001.png`, under `chapters/<episode-id>/scroll/`.
-8. Review every cut at phone width for lettering, contrast, panel order, spacing, and scroll rhythm. Check source accuracy, economic direction, risk language, Korean readability, character consistency, and whether every visual symbol agrees with its label and explanation.
-   - Inspect the actual 690px JPG export as well as the PNG master. Regenerate a cut if lettering, bubble attribution, character design, or economic meaning becomes unclear at mobile width.
-   - Do not invent share prices, return percentages, asset-allocation ratios, or thresholds. If a fictional numerical example is necessary, label it as an example and keep it separate from sourced facts.
-   - Compare every generated label, dialogue bubble, formula, quiz prompt, choice, and answer against the approved script and source. If a source question is adapted or its choices are changed, label it as a reconstructed practice question; never present it as a verbatim source question.
-9. Preserve earlier fixed-page drawings as drafts. Do not count them as complete vertical-scroll episodes and do not delete them.
-10. Export separate Naver upload files only after checking the current official creator upload requirements. Keep the high-quality PNG scroll masters. Record export files and review status; never claim platform readiness from assumed limits.
-11. Run `.codex/hooks/book_hooks.py --scope NN-` for the chapter being produced. Fix scoped errors and warnings before moving to its next Topic. Global legacy warnings may be reported separately and must not be hidden.
+For each episode, reconcile the actual ordered PNG cut IDs with the current script and storyboard. Backfill missing non-art records only from visible current artwork, existing production records, and verified source material. Do not invent missing dialogue, claims, source checks, or review evidence. Keep source printed and physical page numbers separately. Preserve the script, production metadata, review files, chapter manifest, export manifest, and reader in sync.
 
-## Completion gate
+Generate mobile previews and JPG exports only from the existing approved PNGs. Export eligible episodes individually; never use a whole-repository export command for a scoped finish. Preserve unrelated rows in `upload_ready/NAVER_EXPORT_MANIFEST.csv`. Refresh each supported chapter reader from its root `CHAPTER_NN_PLAN.md`. A reader may list only completed sequential-prefix episodes.
 
-An episode is complete only when its source mapping, learning goal, script, storyboard, explanation, ordered scroll art, mobile review, source/character review, and current Naver export check are present. A conceptually accurate draft may proceed while source mapping is pending, but it must be labeled provisional and cannot be marked source-verified or complete.
+Set an episode to `complete` only when its source/content evidence, current review evidence, export files, manifest rows, and sequential order all pass. Missing source pages, unresolved claims, stale hashes, or failed reviews keep the episode pending. Historical review labels can support frozen-art packaging only when their scope is clear and files/hashes still match; do not fabricate claim-level, story, visual, or mobile audits. Distinguish release-ready packaged chapters from unfinished future source or production work.
 
-## Chapter-specific references
+## Source and character requirements
 
-- `GOAL.md` defines the currently authorized chapter scope. Use that chapter's `CHAPTER_NN_PLAN.md` as its authoritative episode map and `CHAPTER_NN_GOAL.md` for its completion criteria.
-- Keep printed page numbers separate from PDF physical page numbers. Check the actual selected PDF visually; do not transfer a Topic map from another edition or assume a constant page offset.
-- Preserve existing chapter folders and legacy drafts. New episodes use IDs and paths matching their source chapter, such as `05-01/scroll/05-01-001.png`.
-- Run the matching scoped check, for example `python .codex/hooks/book_hooks.py --scope 05-`. The hook compares planned Topic order and episode source-topic metadata, checks ordered assets and review status, and validates exported JPG records.
-- Chapter 4 is complete at `04-01`–`04-19`; its legacy `chapters/04/` exchange-rate draft remains separate from those episodes.
+Before generating any future art, verify every relevant source claim directly against the selected scan. Leave uncertain claims pending. For each planned cut, record exact source support, learning purpose, dialogue, and storyboard action before art generation. Never reuse archived or explicitly rejected assets as current evidence.
 
-## Editorial rules
+For any future new art, keep comic dialogue in-world and do not mention a textbook or source. Generate Korean lettering and illustration together in one image. Preserve approved designs using `chapters/canonical_character_reference.png` and current per-cut character reviews. The orange-hoodie boyfriend is the student who asks; the beige-blazer sister is the teacher who explains. Verify exact text, speaker, dialogue order, balloon tail, and reading sequence together.
 
-- Naver Webtoon vertical scroll is the sole target format; do not create page-based book variants.
-- A chapter is organized in the exact source Topic order. One Topic normally maps to one episode; split a dense Topic only when necessary and retain its source identifier.
-- Each chapter should have an opening, development, and closing takeaway across its episodes, without forcing the same episode template repeatedly.
-- Keep textbook facts, illustrative examples, and fictional dialogue distinguishable.
-- Avoid guaranteed-return claims and personalized recommendations.
-- Save source page references for definitions, graphs, formulas, thresholds, and claims, not just for the episode title.
-- State whether claims are source facts, illustrative examples, or theoretical assumptions. Keep model conclusions conditional on the assumption that produces them.
+## Source-first production gate
+
+Before image generation, write one source-backed claim and one learning purpose for every planned cut. Draft matching dialogue and storyboard actions. Verify that every story beat teaches the named claim without adding unsupported financial facts. Explain symbols, conditions, exceptions, and results in plain Korean. Store this in `chapters/<episode>/preproduction_gate.json`, listing all planned cut IDs in order, printed and physical source pages, source claim, learning purpose, script/storyboard alignment, and direct verification. Do not generate art until approved.
+
+For comic episodes, plan sequential visual beats with character action and interaction. Labels and teaching boards should support the scene rather than replace it. Lock exact dialogue and line breaks, shape balloons around the text, then compose characters and scene around that layout. If lettering or attribution fails, correct the whole cut; do not patch balloons or text onto finished art.
+
+## Records, validation, and publication
+
+Use UTF-8 Markdown and JSON. Validate JSON after every metadata edit. Keep review hooks scoped to actual active episode folders and evidence already present; a hook must not demand preproduction records for frozen legacy art unless those records are an explicit release condition for that episode. Do not weaken a source or review gate merely to obtain a pass.
+
+Before publication, verify current platform requirements. Keep temporary renders outside the repository. Never overwrite source scans. Do not describe an episode as complete until its source, content, visual review, export, and relevant scoped hook gates pass. Git remains user-managed unless explicitly requested.

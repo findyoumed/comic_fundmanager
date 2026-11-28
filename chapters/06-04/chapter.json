@@ -1,0 +1,50 @@
+{
+  "id": "06-04",
+  "title": "선물(Futures)거래의 경제적 기능",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 04 선물(Futures)거래의 경제적 기능",
+  "sourcePage": "Printed pp. 317-318 / p1195 physical PDF pp. 965-966",
+  "sourceDetails": "Visually checked the full Topic 04 passage on p1195 physical pp.965-966 (printed pp.317-318). Physical p.967 begins Topic 05, printed p.319. Verified futures economic functions, exporter/importer hedge directions, margin example, off-balance wording, and F/S definitions directly against the PDF.",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "선물시장의 경제적기능을 구분하고 헤지방향·교재의콘탱고정의·회계서술의적용범위를 설명한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 8,
+  "scrollAssets": [
+    "scroll/06-04-001.png",
+    "scroll/06-04-002.png",
+    "scroll/06-04-003.png",
+    "scroll/06-04-004.png",
+    "scroll/06-04-005.png",
+    "scroll/06-04-006.png",
+    "scroll/06-04-007.png",
+    "scroll/06-04-008.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-04",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 8,
+    "completedAt": "2026-11-16",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-16",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-16"
+  },
+  "sourcePrintedPages": "317-318",
+  "sourcePhysicalPages": "965-966"
+}

@@ -1,4 +1,4 @@
-﻿# 04-06 개념 해설
+# 04-06 개념 해설
 
 전략적 자산배분은 장기적으로 자산집단별 편입비중을 정하고, 중기적으로 각 자산집단의 비중이 달라질 수 있는 허용범위를 결정하는 과정이다. 교재의 실행 순서는 투자목적과 제약조건 파악, 자산집단 선택, 자산별 기대수익·위험·상관관계 추정과 효율적 투자기회선 도출, 최적 자산배분 선택이다.
 
@@ -11,3 +11,7 @@
 - 인쇄 p.214: 전략적 자산배분의 개념과 실행과정, 마코위츠 포트폴리오 이론, 효율적 투자기회선
 - 인쇄 p.215: 최적화 입력변수의 추정오차, 자산배분 편중, 퍼지 투자기회선
 - PDF 물리 pp.1061–1062
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

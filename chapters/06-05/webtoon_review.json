@@ -1,0 +1,8 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "notes": "All 10 ordered PNG masters and their actual 690x1035 JPG exports visually inspected. Source p1195 physical pp.967-968 (printed pp.319-320) checked directly; p969 confirms Topic 06 / printed p321 boundary. Verified the KRW/USD rate formula, 1,224/1,230 example, 1.02 USD forward-sale cash flow, 1,254.6-1,248=6.6 calculation, F=S+CC definitions, and 100-point/6%/2%/3-month result of 101. Official Naver Challenge requirements checked 2026-11-17: 690px width, JPG/GIF, 5MB per file, 50MB total. This export has 10 JPGs, total 2,884,659 bytes; all are below per-file and total limits. Source: https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS"
+}

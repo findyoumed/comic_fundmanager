@@ -1,4 +1,4 @@
-﻿# 04-02 주식투자와 효율적 시장가설
+# 04-02 주식투자와 효율적 시장가설
 
 ## 학습 목표
 
@@ -34,3 +34,7 @@
 ## 원전 출처
 
 인쇄 pp.206–207 (PDF 물리 pp.1051–1052). 보충문제의 약형·준강형 구분을 대조에 참고했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

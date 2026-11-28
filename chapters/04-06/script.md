@@ -1,4 +1,4 @@
-﻿# 04-06 전략적 자산배분-(1) 개념 및 이론적 배경
+# 04-06 전략적 자산배분-(1) 개념 및 이론적 배경
 
 ## 학습 목표
 
@@ -47,3 +47,7 @@
 ## 원전 출처
 
 인쇄 pp.214–215 (PDF 물리 pp.1061–1062). p.214 전략적 자산배분의 개념·실행과정, 마코위츠 포트폴리오 이론과 효율적 투자기회선, p.215 최적화 입력변수의 추정오차·극단적 편중·퍼지 투자기회선을 대조했다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

@@ -1,0 +1,622 @@
+{
+  "mobile_readability": "passed",
+  "scroll_flow": "passed",
+  "character_consistency": "passed",
+  "source_accuracy": "passed",
+  "naver_export_check": "passed",
+  "reviewed_at": "2026-11-27",
+  "review_basis": "All 11 current masters were compared full-size with the p1476 source scan images for printed pp.386-388 and the p.389 Topic 08 boundary. Four evidenced defects were corrected (004, 008, 009, 010); all 11 390px previews were regenerated, with the four edited cuts visually rechecked at 390px. Current hashes are recorded per cut.",
+  "per_cut": [
+    {
+      "cut": "07-07-001",
+      "status": "passed",
+      "note": "Information ratio is mean active return divided by tracking error; no invented values.",
+      "pngSha256": "fcc352ac2756d8514cd471662173ac7e8b970ab0347e4bf5a060e4b601399ab1",
+      "sourcePage": "printed p.386",
+      "sourcePhysicalPage": 1034,
+      "exactVisibleDialogue": [
+        "정보비율은 기준보다 얻은 평균 성과를 그 초과수익의 변동성과 비교해."
+      ],
+      "speakerTailOrder": "Verified against the current PNG at full size; ordered by visible speech balloon and tail.",
+      "characterConsistency": "Compared with chapters/canonical_character_reference.png; role identities match.",
+      "narrativeProgression": "Current panels and action inspected full-size; see the v2 per-cut narrative record.",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true,
+        "sha256": "ef718d9bc5d7ecf37c59ca7bdbf76e2d35220b22a3b2173ea24b5e2ae4cd5822"
+      },
+      "publicationArtifacts": {
+        "pngSha256": "fcc352ac2756d8514cd471662173ac7e8b970ab0347e4bf5a060e4b601399ab1",
+        "mobile390Sha256": "ef718d9bc5d7ecf37c59ca7bdbf76e2d35220b22a3b2173ea24b5e2ae4cd5822",
+        "mobile390Width": 390,
+        "jpgSha256": "5f1329350aef77c2291889a88d66564b2cbbde25a14aa9adef060b2a45ea1453"
+      }
+    },
+    {
+      "cut": "07-07-002",
+      "status": "passed",
+      "note": "Distinguishes market beta/systematic risk from benchmark-relative tracking error; past ratio is not a skill guarantee.",
+      "pngSha256": "c79800e73e7dfa28286e0d5d8f6c65ce1cebbe9129be112e1afc1ddd5a8c9cf3",
+      "sourcePage": "printed p.386",
+      "sourcePhysicalPage": 1034,
+      "exactVisibleDialogue": [
+        "여기 분모는 시장베타가 아니라 기준 대비 성과의 흔들림이네."
+      ],
+      "speakerTailOrder": "Verified against the current PNG at full size; ordered by visible speech balloon and tail.",
+      "characterConsistency": "Compared with chapters/canonical_character_reference.png; role identities match.",
+      "narrativeProgression": "Current panels and action inspected full-size; see the v2 per-cut narrative record.",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true,
+        "sha256": "16498d6429151453cd8d8a1ccafed96c6486d562d314350b96adf591f80e1104"
+      },
+      "publicationArtifacts": {
+        "pngSha256": "c79800e73e7dfa28286e0d5d8f6c65ce1cebbe9129be112e1afc1ddd5a8c9cf3",
+        "mobile390Sha256": "16498d6429151453cd8d8a1ccafed96c6486d562d314350b96adf591f80e1104",
+        "mobile390Width": 390,
+        "jpgSha256": "bffa2d505e43bd9e592cd3e91d2e195f60e41cb57598f8dddf524ba6145fb529"
+      }
+    },
+    {
+      "cut": "07-07-003",
+      "status": "passed",
+      "note": "Separates appraisal ratio alpha/sd(epsilon) from IR and explicitly notes denominator definitions can differ.",
+      "pngSha256": "4bbecd49a7498faf6e55370960ca275625f77fd3329fe79d83bfa2d3a4717a74",
+      "sourcePage": "printed p.386",
+      "sourcePhysicalPage": 1034,
+      "exactVisibleDialogue": [
+        "회귀알파를 잔차 표준편차로 나누는 평가비율과 정보비율은 식을 구분해서 읽자."
+      ],
+      "speakerTailOrder": "Verified against the current PNG at full size; ordered by visible speech balloon and tail.",
+      "characterConsistency": "Compared with chapters/canonical_character_reference.png; role identities match.",
+      "narrativeProgression": "Current panels and action inspected full-size; see the v2 per-cut narrative record.",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true,
+        "sha256": "b35873f15c2eca4a557c2753bc313f223ef66b8859abc1dbe1215644270c2525"
+      },
+      "publicationArtifacts": {
+        "pngSha256": "4bbecd49a7498faf6e55370960ca275625f77fd3329fe79d83bfa2d3a4717a74",
+        "mobile390Sha256": "b35873f15c2eca4a557c2753bc313f223ef66b8859abc1dbe1215644270c2525",
+        "mobile390Width": 390,
+        "jpgSha256": "e4e758314f6cf1dad4853725663e47c31cc77ccbf11596a3d581fc16739175ab"
+      }
+    },
+    {
+      "cut": "07-07-004",
+      "status": "passed",
+      "note": "Shows active return alpha+(beta−1)Rb+epsilon; beta exposure difference can contribute to active-return variability. Reader-facing source-meta wording removed; corrected exact text and all retained formulas/numbers rechecked at 390px.",
+      "pngSha256": "a0043e420a020b6b22a331966d39080ca874afdad2adc1632eca9bfbc0318c16",
+      "sourcePage": "printed p.386",
+      "sourcePhysicalPage": 1034,
+      "exactVisibleDialogue": [
+        "베타 노출 차이가 있으면 활성수익의 변동에 그 차이도 들어가."
+      ],
+      "speakerTailOrder": "Verified against the current PNG at full size; ordered by visible speech balloon and tail.",
+      "characterConsistency": "Compared with chapters/canonical_character_reference.png; role identities match.",
+      "narrativeProgression": "Current panels and action inspected full-size; see the v2 per-cut narrative record.",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true,
+        "sha256": "1d8c575e465b714e0f9bc8e648d31fb73a72da5823f3f0d65a8269e9e7a6a5fb"
+      },
+      "publicationArtifacts": {
+        "pngSha256": "a0043e420a020b6b22a331966d39080ca874afdad2adc1632eca9bfbc0318c16",
+        "mobile390Sha256": "1d8c575e465b714e0f9bc8e648d31fb73a72da5823f3f0d65a8269e9e7a6a5fb",
+        "mobile390Width": 390,
+        "jpgSha256": "231b6f6eb87a24add93869b578650dc54a3c98daed068fe411ffadbe45b05ef8"
+      }
+    },
+    {
+      "cut": "07-07-005",
+      "status": "passed",
+      "note": "Annual IR approximately monthly IR times square-root12 under period and dependence assumptions.",
+      "pngSha256": "4e7e8d5829f4176cddbd007923a9bdf2bc7f2f2a9927f7f58ab62bfe9f30466c",
+      "sourcePage": "printed p.386",
+      "sourcePhysicalPage": 1034,
+      "exactVisibleDialogue": [
+        "제곱근 스케일링은 기간이 일치하고 가정도 같은 경우에만 적용돼. 기간과 가정이 달라지면 성립하지 않을 수 있어.",
+        "제곱근 12도 무조건 붙이는 값은 아니네."
+      ],
+      "speakerTailOrder": "Verified against the current PNG at full size; ordered by visible speech balloon and tail.",
+      "characterConsistency": "Compared with chapters/canonical_character_reference.png; role identities match.",
+      "narrativeProgression": "Current panels and action inspected full-size; see the v2 per-cut narrative record.",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true,
+        "sha256": "5a065bc93c97a0093c000fcc73f2773388d483be992458ee1f890f4b14b6f08b"
+      },
+      "publicationArtifacts": {
+        "pngSha256": "4e7e8d5829f4176cddbd007923a9bdf2bc7f2f2a9927f7f58ab62bfe9f30466c",
+        "mobile390Sha256": "5a065bc93c97a0093c000fcc73f2773388d483be992458ee1f890f4b14b6f08b",
+        "mobile390Width": 390,
+        "jpgSha256": "58de090a19b266caf01128bad5109da7e38381eab3473074a55a3058a04f380f"
+      }
+    },
+    {
+      "cut": "07-07-006",
+      "status": "passed",
+      "note": "Sortino mean return minus MAR divided by downside deviation; no invented return series.",
+      "pngSha256": "d634f4024a52fdd6b81721b1f1cd80dd6a1f049cb7af8a1f047bca465dc071f0",
+      "sourcePage": "printed p.387",
+      "sourcePhysicalPage": 1035,
+      "exactVisibleDialogue": [
+        "소티노는 목표보다 얼마나 더 벌었는지를 목표 미달의 하락편차로 나눠."
+      ],
+      "speakerTailOrder": "Verified against the current PNG at full size; ordered by visible speech balloon and tail.",
+      "characterConsistency": "Compared with chapters/canonical_character_reference.png; role identities match.",
+      "narrativeProgression": "Current panels and action inspected full-size; see the v2 per-cut narrative record.",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true,
+        "sha256": "b0eb16595d62361695b89968b1df863a637f8eefb4d96eed53cda8175b9afe97"
+      },
+      "publicationArtifacts": {
+        "pngSha256": "d634f4024a52fdd6b81721b1f1cd80dd6a1f049cb7af8a1f047bca465dc071f0",
+        "mobile390Sha256": "b0eb16595d62361695b89968b1df863a637f8eefb4d96eed53cda8175b9afe97",
+        "mobile390Width": 390,
+        "jpgSha256": "dc0ec44788db8d73bb214ba3ba7b8b7554de088cb193044dbba7281fc0f99e02"
+      }
+    },
+    {
+      "cut": "07-07-007",
+      "status": "passed",
+      "note": "Uses textbook d_i=min(0,R_i−MAR), DD denominator n−1, with n as total observations.",
+      "pngSha256": "cc7dbf4c5f8a4974f65e750d74a53801f216ef6e4103c2838f9199f416f5b497",
+      "sourcePage": "printed p.387",
+      "sourcePhysicalPage": 1035,
+      "exactVisibleDialogue": [
+        "분모의 기준과 관측수 규칙을 맞춰야 다른 자료와 비교할 수 있겠네."
+      ],
+      "speakerTailOrder": "Verified against the current PNG at full size; ordered by visible speech balloon and tail.",
+      "characterConsistency": "Compared with chapters/canonical_character_reference.png; role identities match.",
+      "narrativeProgression": "Current panels and action inspected full-size; see the v2 per-cut narrative record.",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true,
+        "sha256": "01ed89c0bfc4b81e59adcd4fc4511ef18414dc36ace749907b41f7966affdd3e"
+      },
+      "publicationArtifacts": {
+        "pngSha256": "cc7dbf4c5f8a4974f65e750d74a53801f216ef6e4103c2838f9199f416f5b497",
+        "mobile390Sha256": "01ed89c0bfc4b81e59adcd4fc4511ef18414dc36ace749907b41f7966affdd3e",
+        "mobile390Width": 390,
+        "jpgSha256": "60d48fe5795be589977e002f463978e696332e2f8c076c15e941fd339dada0b6"
+      }
+    },
+    {
+      "cut": "07-07-008",
+      "status": "passed",
+      "note": "Redrawn as three sequential panels: student misconception, teacher correction, girlfriend learner restatement; exact text, tails, and DD=0 condition rechecked at 390px.",
+      "pngSha256": "1d28bc36d5b6d63c1f84376e616c998547a4897100456c1217cc86e2614f3f1d",
+      "sourcePage": "printed p.387",
+      "sourcePhysicalPage": 1035,
+      "exactVisibleDialogue": [
+        "소티노가 높으면 큰 손실 확률도 낮은 거야?",
+        "그렇진 않아. 평균 수익과 DD가 모두 비율에 영향을 줘.",
+        "높은 비율만으로 큰 손실 확률을 단정할 수 없고, DD=0일 땐 정의와 처리 기준부터 확인해야겠네."
+      ],
+      "speakerTailOrder": "Verified against the current PNG at full size; ordered by visible speech balloon and tail.",
+      "characterConsistency": "Compared with chapters/canonical_character_reference.png; role identities match.",
+      "narrativeProgression": "Current panels and action inspected full-size; see the v2 per-cut narrative record.",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true,
+        "sha256": "e076cf6d5ba8c871e369705e4f1c75630f87580269c13fa5d0e78dfa959b033d"
+      },
+      "publicationArtifacts": {
+        "pngSha256": "1d28bc36d5b6d63c1f84376e616c998547a4897100456c1217cc86e2614f3f1d",
+        "mobile390Sha256": "e076cf6d5ba8c871e369705e4f1c75630f87580269c13fa5d0e78dfa959b033d",
+        "mobile390Width": 390,
+        "jpgSha256": "3613c0421f865149f5a01d36a97c203c90ef1a246fadea8245d61bb96bb1a3ff"
+      }
+    },
+    {
+      "cut": "07-07-009",
+      "status": "passed",
+      "note": "Textbook simple RAROC is separated from institution-specific capital definitions; VaR is not an absolute loss cap. Reader-facing source-meta wording removed; corrected exact text and all retained formulas/numbers rechecked at 390px.",
+      "pngSha256": "1ee5959430e8c24cbde918f87eb46e58e721aed74db7bc3690896d65d75ad9e6",
+      "sourcePage": "printed p.387",
+      "sourcePhysicalPage": 1035,
+      "exactVisibleDialogue": [
+        "단순 RAROC 식은 참고하되 실제 기관의 자본 기준 정의와 구분하자."
+      ],
+      "speakerTailOrder": "Verified against the current PNG at full size; ordered by visible speech balloon and tail.",
+      "characterConsistency": "Compared with chapters/canonical_character_reference.png; role identities match.",
+      "narrativeProgression": "Current panels and action inspected full-size; see the v2 per-cut narrative record.",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true,
+        "sha256": "035bc1ec4329db9da8e4f0cdbb916d237b391d8e12efbad4b87e41ec34fdd73b"
+      },
+      "publicationArtifacts": {
+        "pngSha256": "1ee5959430e8c24cbde918f87eb46e58e721aed74db7bc3690896d65d75ad9e6",
+        "mobile390Sha256": "035bc1ec4329db9da8e4f0cdbb916d237b391d8e12efbad4b87e41ec34fdd73b",
+        "mobile390Width": 390,
+        "jpgSha256": "7f52091c75ea92c1c11004c563b6c5efd6aaa00faffcb8aeaf173578e702379d"
+      }
+    },
+    {
+      "cut": "07-07-010",
+      "status": "passed",
+      "note": "A alpha2%/residual sigma8%=0.25 and B active return6%/TE4%=1.50; distinct definitions are not ranked directly. Reader-facing source-meta wording removed; corrected exact text and all retained formulas/numbers rechecked at 390px.",
+      "pngSha256": "d238a5a4f5569e1dfd308d70376613aa4709579080bdb37089ff5811559a0abb",
+      "sourcePage": "printed p.388",
+      "sourcePhysicalPage": 1036,
+      "exactVisibleDialogue": [
+        "A는 회귀알파와 잔차위험, B는 기준 초과수익과 추적오차를 쓴 계산이구나."
+      ],
+      "speakerTailOrder": "Verified against the current PNG at full size; ordered by visible speech balloon and tail.",
+      "characterConsistency": "Compared with chapters/canonical_character_reference.png; role identities match.",
+      "narrativeProgression": "Current panels and action inspected full-size; see the v2 per-cut narrative record.",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true,
+        "sha256": "856cde37488306f28b47988b24856bac048510a8e31aa2198c55b2e0607e0856"
+      },
+      "publicationArtifacts": {
+        "pngSha256": "d238a5a4f5569e1dfd308d70376613aa4709579080bdb37089ff5811559a0abb",
+        "mobile390Sha256": "856cde37488306f28b47988b24856bac048510a8e31aa2198c55b2e0607e0856",
+        "mobile390Width": 390,
+        "jpgSha256": "fd2f0bbea79daeb7d8af34691c03c07fee0782c466343459c3e0f992058f2dc2"
+      }
+    },
+    {
+      "cut": "07-07-011",
+      "status": "passed",
+      "note": "Closes at the next Topic 08 performance-factor-analysis doorway without introducing its formula or results.",
+      "pngSha256": "c83e263a9ccc3af3e3895adcf1bad9885edee9b68a612e55095a5c8f9444996b",
+      "sourcePage": "printed p.389",
+      "sourcePhysicalPage": 1037,
+      "exactVisibleDialogue": [
+        "이제 수익이 어떤 요인에서 나왔는지도 살펴보자."
+      ],
+      "speakerTailOrder": "Verified against the current PNG at full size; ordered by visible speech balloon and tail.",
+      "characterConsistency": "Compared with chapters/canonical_character_reference.png; role identities match.",
+      "narrativeProgression": "Current panels and action inspected full-size; see the v2 per-cut narrative record.",
+      "mobile390px": {
+        "width": 390,
+        "inspected": true,
+        "readable": true,
+        "sha256": "24501b759dc3f0ebd3848dce075f3e9f6f80e8fd2036f7d91f41e7cc13e9c0e2"
+      },
+      "publicationArtifacts": {
+        "pngSha256": "c83e263a9ccc3af3e3895adcf1bad9885edee9b68a612e55095a5c8f9444996b",
+        "mobile390Sha256": "24501b759dc3f0ebd3848dce075f3e9f6f80e8fd2036f7d91f41e7cc13e9c0e2",
+        "mobile390Width": 390,
+        "jpgSha256": "4b2f87c5038877366befa993d1ccf24703abafe34c57c4eb5bcd298c617b04c1"
+      }
+    }
+  ],
+  "composition_notes": "Distinct webtoon scenes: city bike lane, fountain side channel, printmaking studio, bridge construction, clocktower spiral, rainy curb, hydro-reservoir wall, traveling magic show, bank risk room, separate workspaces, sunlit hallway handoff. Panel geometry and camera height vary.",
+  "limitations": "Equations and source values were checked full-size and at 390px. IR annualization requires assumptions; appraisal-ratio denominator equivalence is not unconditional.",
+  "noNewArtAudit": {
+    "mode": "frozen-art-reconciliation",
+    "status": "passed",
+    "artworkChanged": false,
+    "reviewedAt": "2026-11-28",
+    "sourceReviewBasis": "Post-hoc reconciliation of frozen masters. Existing visual_source_audit records direct source-scan review for printed pp.386-388 and the p.389 Topic 08 boundary (scan images 1034-1037). Current scripts/storyboard, all current PNG/JPG hashes, and all 390px previews were reconciled; 07-07-005 learner speaker is now aligned to the visible tail. This is not a claim that preproduction approval occurred before drawing.",
+    "sourceImagePath": "책_투자자산운용사_p1476/1034.png",
+    "sourceImageSha256": "0123b5b640f598897dad95b7c9516e92817c28159f3b20b92e3d124d49e3edaa",
+    "sourceScanSha256ByPhysicalPage": {
+      "1034": "0123b5b640f598897dad95b7c9516e92817c28159f3b20b92e3d124d49e3edaa",
+      "1035": "81ed7dcdc77373b51efa98474fb7c440a1bc5352ee0ff8b0ebd183de504b4116",
+      "1036": "77b194c56b42126c49460fff7e9f0e14194394c0d1d863b71dad2c32e55890c8",
+      "1037": "aa1779e45ddc4e9ed83c1d08c6d19c092705c270ac5c41c35e35105fb19cbb45"
+    },
+    "scriptCutInventoryMatches": true,
+    "storyboardCutInventoryMatches": true,
+    "pngSha256": {
+      "07-07-001": "fcc352ac2756d8514cd471662173ac7e8b970ab0347e4bf5a060e4b601399ab1",
+      "07-07-002": "c79800e73e7dfa28286e0d5d8f6c65ce1cebbe9129be112e1afc1ddd5a8c9cf3",
+      "07-07-003": "4bbecd49a7498faf6e55370960ca275625f77fd3329fe79d83bfa2d3a4717a74",
+      "07-07-004": "a0043e420a020b6b22a331966d39080ca874afdad2adc1632eca9bfbc0318c16",
+      "07-07-005": "4e7e8d5829f4176cddbd007923a9bdf2bc7f2f2a9927f7f58ab62bfe9f30466c",
+      "07-07-006": "d634f4024a52fdd6b81721b1f1cd80dd6a1f049cb7af8a1f047bca465dc071f0",
+      "07-07-007": "cc7dbf4c5f8a4974f65e750d74a53801f216ef6e4103c2838f9199f416f5b497",
+      "07-07-008": "1d28bc36d5b6d63c1f84376e616c998547a4897100456c1217cc86e2614f3f1d",
+      "07-07-009": "1ee5959430e8c24cbde918f87eb46e58e721aed74db7bc3690896d65d75ad9e6",
+      "07-07-010": "d238a5a4f5569e1dfd308d70376613aa4709579080bdb37089ff5811559a0abb",
+      "07-07-011": "c83e263a9ccc3af3e3895adcf1bad9885edee9b68a612e55095a5c8f9444996b"
+    },
+    "mobile390": {
+      "07-07-001": {
+        "sha256": "ef718d9bc5d7ecf37c59ca7bdbf76e2d35220b22a3b2173ea24b5e2ae4cd5822",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "07-07-002": {
+        "sha256": "16498d6429151453cd8d8a1ccafed96c6486d562d314350b96adf591f80e1104",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "07-07-003": {
+        "sha256": "b35873f15c2eca4a557c2753bc313f223ef66b8859abc1dbe1215644270c2525",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "07-07-004": {
+        "sha256": "1d8c575e465b714e0f9bc8e648d31fb73a72da5823f3f0d65a8269e9e7a6a5fb",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "07-07-005": {
+        "sha256": "5a065bc93c97a0093c000fcc73f2773388d483be992458ee1f890f4b14b6f08b",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "07-07-006": {
+        "sha256": "b0eb16595d62361695b89968b1df863a637f8eefb4d96eed53cda8175b9afe97",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "07-07-007": {
+        "sha256": "01ed89c0bfc4b81e59adcd4fc4511ef18414dc36ace749907b41f7966affdd3e",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "07-07-008": {
+        "sha256": "e076cf6d5ba8c871e369705e4f1c75630f87580269c13fa5d0e78dfa959b033d",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "07-07-009": {
+        "sha256": "035bc1ec4329db9da8e4f0cdbb916d237b391d8e12efbad4b87e41ec34fdd73b",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "07-07-010": {
+        "sha256": "856cde37488306f28b47988b24856bac048510a8e31aa2198c55b2e0607e0856",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      },
+      "07-07-011": {
+        "sha256": "24501b759dc3f0ebd3848dce075f3e9f6f80e8fd2036f7d91f41e7cc13e9c0e2",
+        "inspected": true,
+        "readable": true,
+        "width": 390
+      }
+    },
+    "perCut": {
+      "07-07-001": {
+        "sourcePage": "printed p.386",
+        "sourceClaims": [
+          "Information Ratio is average active return divided by tracking error."
+        ],
+        "narrativeProgression": [
+          "moving bicycle wheel establishes the comparison",
+          "teacher presents average active return over tracking error while student rides the benchmark lane"
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "fcc352ac2756d8514cd471662173ac7e8b970ab0347e4bf5a060e4b601399ab1",
+        "jpgSha256": "5f1329350aef77c2291889a88d66564b2cbbde25a14aa9adef060b2a45ea1453",
+        "mobile390Sha256": "ef718d9bc5d7ecf37c59ca7bdbf76e2d35220b22a3b2173ea24b5e2ae4cd5822"
+      },
+      "07-07-002": {
+        "sourcePage": "printed p.386",
+        "sourceClaims": [
+          "Tracking error is benchmark-relative variation, not market beta; a high past ratio does not establish future skill."
+        ],
+        "narrativeProgression": [
+          "fountain channel separates market beta from benchmark-relative variation",
+          "learner identifies the denominator and the group sees the past-performance limitation"
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "c79800e73e7dfa28286e0d5d8f6c65ce1cebbe9129be112e1afc1ddd5a8c9cf3",
+        "jpgSha256": "bffa2d505e43bd9e592cd3e91d2e195f60e41cb57598f8dddf524ba6145fb529",
+        "mobile390Sha256": "16498d6429151453cd8d8a1ccafed96c6486d562d314350b96adf591f80e1104"
+      },
+      "07-07-003": {
+        "sourcePage": "printed p.386",
+        "sourceClaims": [
+          "Appraisal ratio uses regression alpha divided by residual standard deviation; this denominator is not generally identical to IR tracking error."
+        ],
+        "narrativeProgression": [
+          "teacher presents the regression-alpha ratio at the print table",
+          "close detail contrasts residual sigma with IR tracking error"
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "4bbecd49a7498faf6e55370960ca275625f77fd3329fe79d83bfa2d3a4717a74",
+        "jpgSha256": "e4e758314f6cf1dad4853725663e47c31cc77ccbf11596a3d581fc16739175ab",
+        "mobile390Sha256": "b35873f15c2eca4a557c2753bc313f223ef66b8859abc1dbe1215644270c2525"
+      },
+      "07-07-004": {
+        "sourcePage": "printed p.386",
+        "sourceClaims": [
+          "When Rp=alpha+beta*Rb+epsilon, active return is alpha+(beta-1)*Rb+epsilon; beta exposure may contribute to active-return variation."
+        ],
+        "narrativeProgression": [
+          "teacher lays out the regression identity",
+          "team lifts alpha, beta exposure difference, and residual terms into the bridge"
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "a0043e420a020b6b22a331966d39080ca874afdad2adc1632eca9bfbc0318c16",
+        "jpgSha256": "231b6f6eb87a24add93869b578650dc54a3c98daed068fe411ffadbe45b05ef8",
+        "mobile390Sha256": "1d8c575e465b714e0f9bc8e648d31fb73a72da5823f3f0d65a8269e9e7a6a5fb"
+      },
+      "07-07-005": {
+        "sourcePage": "printed p.386",
+        "sourceClaims": [
+          "Monthly-to-annual IR scaling by square-root 12 requires aligned periods and assumptions."
+        ],
+        "narrativeProgression": [
+          "hourglass staircase introduces period scaling",
+          "girlfriend/learner restates the period and assumption condition beside the gear inset"
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "4e7e8d5829f4176cddbd007923a9bdf2bc7f2f2a9927f7f58ab62bfe9f30466c",
+        "jpgSha256": "58de090a19b266caf01128bad5109da7e38381eab3473074a55a3058a04f380f",
+        "mobile390Sha256": "5a065bc93c97a0093c000fcc73f2773388d483be992458ee1f890f4b14b6f08b"
+      },
+      "07-07-006": {
+        "sourcePage": "printed p.387",
+        "sourceClaims": [
+          "Sortino ratio is (mean portfolio return minus MAR) divided by downside deviation; MAR is minimum acceptable return."
+        ],
+        "narrativeProgression": [
+          "teacher introduces MAR and downside deviation in the rain",
+          "student follows the target line and measures below-target observations"
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "d634f4024a52fdd6b81721b1f1cd80dd6a1f049cb7af8a1f047bca465dc071f0",
+        "jpgSha256": "dc0ec44788db8d73bb214ba3ba7b8b7554de088cb193044dbba7281fc0f99e02",
+        "mobile390Sha256": "b0eb16595d62361695b89968b1df863a637f8eefb4d96eed53cda8175b9afe97"
+      },
+      "07-07-007": {
+        "sourcePage": "printed p.387",
+        "sourceClaims": [
+          "The displayed downside-deviation formula follows the n-1 sample convention and defines n as the total observation count."
+        ],
+        "narrativeProgression": [
+          "learner measures the MAR boundary at the reservoir",
+          "notebook detail applies the n-1 formula and total observation count"
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "cc7dbf4c5f8a4974f65e750d74a53801f216ef6e4103c2838f9199f416f5b497",
+        "jpgSha256": "60d48fe5795be589977e002f463978e696332e2f8c076c15e941fd339dada0b6",
+        "mobile390Sha256": "01ed89c0bfc4b81e59adcd4fc4511ef18414dc36ace749907b41f7966affdd3e"
+      },
+      "07-07-008": {
+        "sourcePage": "printed p.387",
+        "sourceClaims": [
+          "A high Sortino does not guarantee a lower probability of a large loss; numerator and downside deviation both affect the ratio, and DD=0 needs defined handling."
+        ],
+        "narrativeProgression": [
+          "student reaches to stamp a high ratio as a guarantee",
+          "teacher explains numerator and DD; learner restates the limitation and DD=0 check"
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "1d28bc36d5b6d63c1f84376e616c998547a4897100456c1217cc86e2614f3f1d",
+        "jpgSha256": "3613c0421f865149f5a01d36a97c203c90ef1a246fadea8245d61bb96bb1a3ff",
+        "mobile390Sha256": "e076cf6d5ba8c871e369705e4f1c75630f87580269c13fa5d0e78dfa959b033d"
+      },
+      "07-07-009": {
+        "sourcePage": "printed p.387",
+        "sourceClaims": [
+          "The printed RAROC formula is a simple form; VaR is not an absolute maximum-loss cap and institutions may define capital differently."
+        ],
+        "narrativeProgression": [
+          "student writes the simple RAROC formula in the risk room",
+          "teacher distinguishes the formula from institution-specific capital definitions and VaR limits"
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "1ee5959430e8c24cbde918f87eb46e58e721aed74db7bc3690896d65d75ad9e6",
+        "jpgSha256": "7f52091c75ea92c1c11004c563b6c5efd6aaa00faffcb8aeaf173578e702379d",
+        "mobile390Sha256": "035bc1ec4329db9da8e4f0cdbb916d237b391d8e12efbad4b87e41ec34fdd73b"
+      },
+      "07-07-010": {
+        "sourcePage": "printed p.388",
+        "sourceClaims": [
+          "The A and B worked examples use different risk denominators and cannot be directly ranked as one common measure."
+        ],
+        "narrativeProgression": [
+          "teacher records A in the first workspace",
+          "student compares B in the second workspace and states the denominators differ"
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "d238a5a4f5569e1dfd308d70376613aa4709579080bdb37089ff5811559a0abb",
+        "jpgSha256": "fd2f0bbea79daeb7d8af34691c03c07fee0782c466343459c3e0f992058f2dc2",
+        "mobile390Sha256": "856cde37488306f28b47988b24856bac048510a8e31aa2198c55b2e0607e0856"
+      },
+      "07-07-011": {
+        "sourcePage": "printed p.389",
+        "sourceClaims": [
+          "This cut signals only the boundary to Topic 08 performance-factor analysis."
+        ],
+        "narrativeProgression": [
+          "group walks along the corridor",
+          "teacher opens the next-topic door and names performance-factor analysis"
+        ],
+        "imageVisualMatches": true,
+        "sourceClaimReviewed": true,
+        "scriptAndStoryboardAligned": true,
+        "visibleLetteringCheckedAt390px": true,
+        "speakerAndTailChecked": true,
+        "narrativeProgressionReviewed": true,
+        "sequentialPanelBeats": 2,
+        "pngSha256": "c83e263a9ccc3af3e3895adcf1bad9885edee9b68a612e55095a5c8f9444996b",
+        "jpgSha256": "4b2f87c5038877366befa993d1ccf24703abafe34c57c4eb5bcd298c617b04c1",
+        "mobile390Sha256": "24501b759dc3f0ebd3848dce075f3e9f6f80e8fd2036f7d91f41e7cc13e9c0e2"
+      }
+    }
+  }
+}

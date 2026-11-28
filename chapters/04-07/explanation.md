@@ -1,4 +1,4 @@
-﻿# 04-07 개념 해설
+# 04-07 개념 해설
 
 교재는 전략적 자산배분의 실행방법을 네 가지로 제시한다.
 
@@ -14,3 +14,7 @@
 - 인쇄 p.216: 전략적 자산배분의 네 실행방법 및 시장가치 접근의 소규모 자금 한계
 - 인쇄 p.216 보충문제: KOSPI100 사례의 분류
 - PDF 물리 pp.1063–1064(두 번째 페이지는 중복 스캔)
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

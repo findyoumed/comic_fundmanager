@@ -1,25 +1,37 @@
-﻿{
-    "id":  "04-05",
-    "title":  "기대수익률의 추정",
-    "sourceChapter":  "제3과목 제4장 주식투자운용/투자전략",
-    "sourceTopic":  "Topic 05 자산운용의 기본준비-(2) 기대수익률의 추정",
-    "sourcePage":  "인쇄 pp.212–213 (PDF 물리 pp.1058–1060; p.1059 중복 스캔)",
-    "sourceStatus":  "source-verified",
-    "format":  "naver-webtoon-vertical-scroll",
-    "episodeGoal":  "기대수익률 추정 네 방법을 구별하고 근본적 분석 예제를 계산하며 GARCH와 위험 추정을 구분한다.",
-    "script":  "script.md",
-    "storyboard":  "storyboard.md",
-    "explanation":  "explanation.md",
-    "status":  "complete",
-    "scrollAssets":  [
-                         "scroll/04-05-001.png",
-                         "scroll/04-05-002.png",
-                         "scroll/04-05-003.png",
-                         "scroll/04-05-004.png",
-                         "scroll/04-05-005.png"
-                     ],
-    "exportDirectory":  "../../upload_ready/naver_challenge/04-05",
-    "review":  "webtoon_review.json",
-    "exportManifest":  "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
-    "naverRequirementsVerified":  "https://help.naver.com/service/5635/contents/18779?lang=ko\u0026osType=COMMONOS"
+{
+  "id": "04-05",
+  "title": "기대수익률의 추정",
+  "sourceChapter": "제3과목 제4장 주식투자운용/투자전략",
+  "sourceTopic": "Topic 05 자산운용의 기본준비-(2) 기대수익률의 추정",
+  "sourcePage": "Printed pp.212-213 / p1195 PDF physical pp.859-860",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "기대수익률 추정 네 방법을 구별하고 근본적 분석 예제를 계산하며 GARCH와 위험 추정을 구분한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "status": "complete",
+  "scrollAssets": [
+    "scroll/04-05-001.png",
+    "scroll/04-05-002.png",
+    "scroll/04-05-003.png",
+    "scroll/04-05-004.png",
+    "scroll/04-05-005.png"
+  ],
+  "exportDirectory": "../../upload_ready/naver_challenge/04-05",
+  "review": "webtoon_review.json",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "plannedCutCount": 5,
+  "sourcePrintedPages": "212–213",
+  "sourcePhysicalPages": "859–860",
+  "historicalSourceMapping": {
+    "sourcePage": "인쇄 pp.212–213 (PDF 물리 pp.1058–1060; p.1059 중복 스캔)",
+    "sourcePhysicalPages": "1058–1060",
+    "supersededOn": "2026-11-28",
+    "reason": "Prior physical pages do not match the available p1195 PDF: direct physical pages 859-860 show printed pages 212-213."
+  },
+  "sourcePdf": "../../책_투자자산운용사_p1195.pdf",
+  "currentPdfMappingVerifiedAt": "2026-11-28",
+  "sourceDetails": "2026-11-28 crosswalk: selected available PDF 책_투자자산운용사_p1195.pdf (SHA-256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd); printed pp.212-213 match physical pp.859-860. Pages 851-890 were rendered in four visual contact sheets and the printed footer/topic sequence checked. Corresponding scan PNG filenames are 0859-0860.png.\n\nChapter 4 crosswalk verified 2026-11-28: available PDF 책_투자자산운용사_p1195.pdf, SHA-256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd; printed pages 212-213 match physical pages 859-860. Physical pages 851-890 were rendered in four visual contact sheets and footer/topic order checked. Corresponding scan filenames are 0859-0860.png."
 }

@@ -1,4 +1,4 @@
-﻿# 04-09 전술적 자산배분-(2) 실행방법
+# 04-09 전술적 자산배분-(2) 실행방법
 
 ## 학습 목표
 
@@ -56,3 +56,7 @@
 ## 원전 출처
 
 인쇄 pp.219–221 (PDF 물리 pp.1069–1072). p.219 실행도구와 포뮬러 플랜, p.220 정률법·정액법 및 실행과정, p.221 펀드수익률과 주가 관계·포트폴리오 보험전략 비교를 대조했다. PDF 물리 p.1072는 인쇄 p.221 중복 스캔이다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

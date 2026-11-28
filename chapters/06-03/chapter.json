@@ -1,0 +1,52 @@
+{
+  "id": "06-03",
+  "title": "선물거래 메커니즘",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 03 선물거래 메커니즘",
+  "sourcePage": "인쇄 pp.314–316 / p1195 PDF 물리 pp.962–964",
+  "sourceDetails": "p1195 PDF ?? pp.962?964?? Topic 03 ?? pp.314?316? ?? ?? ????. ?? p.965?? Topic 04 ?? p.317 ??? ????. ?? ?????????? ??? ?? ?? ???? ????.",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "반대거래·일일정산·마진콜을 구별하고 거래별 미결제약정 변화를 계산한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 10,
+  "scrollAssets": [
+    "scroll/06-03-001.png",
+    "scroll/06-03-002.png",
+    "scroll/06-03-003.png",
+    "scroll/06-03-004.png",
+    "scroll/06-03-005.png",
+    "scroll/06-03-006.png",
+    "scroll/06-03-007.png",
+    "scroll/06-03-008.png",
+    "scroll/06-03-009.png",
+    "scroll/06-03-010.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-03",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 10,
+    "completedAt": "2026-11-16",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-16",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-16"
+  },
+  "sourcePrintedPages": "314–316",
+  "sourcePhysicalPages": "962–964"
+}

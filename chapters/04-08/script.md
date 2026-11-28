@@ -1,4 +1,4 @@
-﻿# 04-08 전술적 자산배분-(1) 개념 및 이론적 배경
+# 04-08 전술적 자산배분-(1) 개념 및 이론적 배경
 
 ## 학습 목표
 
@@ -48,3 +48,7 @@
 ## 원전 출처
 
 인쇄 pp.217–218 (PDF 물리 pp.1065–1068). p.217 전술적 자산배분의 개념·허용범위·성과책임과 역투자전략, p.218 시장 과잉반응·평균반전·랜덤워크 설명을 대조했다. 물리 p.1066은 인쇄 p.217의 중복 스캔이다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

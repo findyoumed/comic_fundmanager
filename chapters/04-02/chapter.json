@@ -1,23 +1,40 @@
-﻿{
-    "sourceChapter":  "제3과목 제4장 주식투자운용/투자전략",
-    "sourceStatus":  "source-verified",
-    "exportDirectory":  "../../upload_ready/naver_challenge/04-02",
-    "sourceTopic":  "Topic 02 주식투자와 효율적 시장가설",
-    "storyboard":  "storyboard.md",
-    "status":  "complete",
-    "scrollAssets":  [
-                         "scroll/04-02-001.png",
-                         "scroll/04-02-002.png",
-                         "scroll/04-02-003.png"
-                     ],
-    "episodeGoal":  "주식의 높은 기대수익과 위험 특성을 알고, 효율적 시장가설의 약형·준강형·강형이 각각 어떤 정보가 가격에 반영됐다고 보는지 구분한다.",
-    "sourcePage":  "인쇄 pp.206–207 (PDF 물리 pp.1051–1052)",
-    "review":  "webtoon_review.json",
-    "exportManifest":  "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
-    "script":  "script.md",
-    "format":  "naver-webtoon-vertical-scroll",
-    "explanation":  "explanation.md",
-    "title":  "주식투자와 효율적 시장가설",
-    "naverRequirementsVerified":  "https://help.naver.com/service/5635/contents/18779?lang=ko\u0026osType=COMMONOS",
-    "id":  "04-02"
+{
+  "sourceChapter": "제3과목 제4장 주식투자운용/투자전략",
+  "sourceStatus": "source-verified",
+  "exportDirectory": "../../upload_ready/naver_challenge/04-02",
+  "sourceTopic": "Topic 02 주식투자와 효율적 시장가설",
+  "storyboard": "storyboard.md",
+  "status": "complete",
+  "scrollAssets": [
+    "scroll/04-02-001.png",
+    "scroll/04-02-002.png",
+    "scroll/04-02-003.png",
+    "scroll/04-02-004.png",
+    "scroll/04-02-005.png",
+    "scroll/04-02-006.png",
+    "scroll/04-02-007.png",
+    "scroll/04-02-008.png"
+  ],
+  "episodeGoal": "주식의 높은 기대수익과 위험 특성을 알고, 효율적 시장가설의 약형·준강형·강형이 각각 어떤 정보가 가격에 반영됐다고 보는지 구분한다.",
+  "sourcePage": "Printed pp.206-207 / p1195 PDF physical pp.853-854",
+  "review": "webtoon_review.json",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "script": "script.md",
+  "format": "naver-webtoon-vertical-scroll",
+  "explanation": "explanation.md",
+  "title": "주식투자와 효율적 시장가설",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "id": "04-02",
+  "plannedCutCount": 8,
+  "sourcePrintedPages": "206–207",
+  "sourcePhysicalPages": "853–854",
+  "historicalSourceMapping": {
+    "sourcePage": "인쇄 pp.206–207 (PDF 물리 pp.1051–1052)",
+    "sourcePhysicalPages": "1051–1052",
+    "supersededOn": "2026-11-28",
+    "reason": "Prior physical pages do not match the available p1195 PDF: direct physical pages 853-854 show printed pages 206-207."
+  },
+  "sourcePdf": "../../책_투자자산운용사_p1195.pdf",
+  "currentPdfMappingVerifiedAt": "2026-11-28",
+  "sourceDetails": "2026-11-28 crosswalk: selected available PDF 책_투자자산운용사_p1195.pdf (SHA-256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd); printed pp.206-207 match physical pp.853-854. Pages 851-890 were rendered in four visual contact sheets and the printed footer/topic sequence checked. Corresponding scan PNG filenames are 0853-0854.png.\n\nChapter 4 crosswalk verified 2026-11-28: available PDF 책_투자자산운용사_p1195.pdf, SHA-256 b383ed7cb1ab8347c785b1d2a981b24c0b1ad200bb95c21cf32b542e11459bcd; printed pages 206-207 match physical pages 853-854. Physical pages 851-890 were rendered in four visual contact sheets and footer/topic order checked. Corresponding scan filenames are 0853-0854.png."
 }

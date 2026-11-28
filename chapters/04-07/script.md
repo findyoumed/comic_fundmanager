@@ -1,4 +1,4 @@
-﻿# 04-07 전략적 자산배분-(2) 실행방법
+# 04-07 전략적 자산배분-(2) 실행방법
 
 ## 학습 목표
 
@@ -46,3 +46,7 @@
 ## 원전 출처
 
 인쇄 p.216 (PDF 물리 pp.1063–1064). 전략적 자산배분 실행방법 네 가지, 소규모 자금의 지수 추종 한계, 유사 기관투자자 배분 모방의 비보편성 및 KOSPI100 보충문제를 대조했다. PDF 물리 p.1064는 p.216의 중복 스캔이다.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

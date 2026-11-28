@@ -1,0 +1,195 @@
+{
+  "id": "06-05",
+  "title": "선물거래의 균형가격",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 05 선물거래의 균형가격",
+  "sourcePage": "Printed pp. 319-320 / p1195 physical PDF pp. 967-968",
+  "sourceDetails": "Directly visually checked p1195 physical pp.967-968 (printed pp.319-320); physical p.969 starts Topic 06, printed p.321. Use only textbook formulas, examples, explanations, and calculations on these pages.",
+  "goal": "선물환균형가격의통화·금리·기간조건을구분하고원전차익거래현금흐름과주가지수보유비용예제를계산한다.",
+  "conflict": "선물환고평가와달러현물매입을같은거래로혼동한초보가거래별현금흐름을나눠배운다.",
+  "explanation": "# 선물거래 균형가격 원전 해설\n\np1195 PDF 물리 pp.967-968의 인쇄 pp.319-320을 시각 확인했다. 물리 p.969에서 Topic 06 인쇄 p.321이 시작한다.\n\n인쇄 p.319는 원/달러 선물환 균형가격을 제시한다. 원화금리 r_d, 달러금리 r_f, 현물환율 S, 잔존기간(T-t)을 구분한다. 원전 표기 식은 F*=S[1+(r_d-r_f)×(T-t)/365]이고 금리차 근사 관계 (F-S)/S=r_d-r_f도 소개한다. 통화 표시와 기간 단위를 바꾸지 않는다.\n\n인쇄 p.320 예제의 현물환율 1,200원, 원화금리 4%, 달러금리 2%, 1년 선물환율 1,230원 조건에서 교재 근사 균형환율은 1,224원이다. 원전이 제시한 차익거래 흐름은 원화 차입, 달러 현물 매입·운용, 만기수취 1.02달러의 선물환 매도다. 만기 선물환 수취액은 1,254.6원이고 원화 차입상환액은 1,248원으로, 예제상 차이는 6.6원이다. 이 수치는 교재 예제 조건을 벗어나 일반화하지 않는다.\n\n주가지수선물 보유비용 모형은 F=S+CC로 표시되고 순보유비용 요소(r, c, d, y)가 설명된다. 금융선물에서는 실물 보관비용과 편의수익 항목이 없다고 설명한다. 원전 예제의 현물 100포인트, 이자율 6%, 배당률 2%, 잔존 3개월은 교재 계산에 따라 101포인트다. 잔존기간은 연 단위로 환산한다.\n",
+  "cuts": [
+    {
+      "title": "균형가격은 어떻게 정할까",
+      "source": "Printed p.319 / p1195 physical p.967",
+      "scene": "친구가현물환율과선물환율이왜다른지묻는다.누나가같은만기에끝나는두자금운용경로를펼친다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "같은 조건의 자금운용과 거래를 비교하는 무차익 관계부터 보자."
+        }
+      ],
+      "labels": [
+        "현물환율 S",
+        "선물환율 F",
+        "같은 통화·같은 만기 조건"
+      ],
+      "constraints": "Use only the authorized p1195 textbook page content. Keep all examples labeled as textbook examples. Preserve formula symbols, units, currency direction, and calculation values exactly. Do not add outside sources, current-market claims, or trading advice."
+    },
+    {
+      "title": "교재의 금리차 근사식",
+      "source": "Printed p.319 / p1195 physical p.967",
+      "scene": "원달러표시방향과금리기호를먼저설명하고식한개만크게보여준다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "원/달러 표시에서 국내금리와 외국금리의 자리를 구별해야겠네."
+        }
+      ],
+      "labels": [
+        "원/달러 표시",
+        "r_d: 원화금리 / r_f: 달러금리",
+        "τ: 연 단위 잔존기간",
+        "Textbook formula: F* = S × [1 + (r_d − r_f) × (T−t)/365]"
+      ],
+      "constraints": "Use only the authorized p1195 textbook page content. Keep all examples labeled as textbook examples. Preserve formula symbols, units, currency direction, and calculation values exactly. Do not add outside sources, current-market claims, or trading advice."
+    },
+    {
+      "title": "가격 비교부터",
+      "source": "Printed p.320 / p1195 physical p.968",
+      "scene": "교재예제조건을한줄씩보여준다.근사균형값과시장값을다른색으로구별한다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "교재의 근사식으로는 1,224원이야. 주어진 선물환가격 1,230원과 비교해."
+        }
+      ],
+      "labels": [
+        "교재 예제: S=1,200원/달러",
+        "원화금리 4% / 달러금리 2% / 1년",
+        "교재 근사 균형값 1,224원",
+        "시장 선물환 1,230원"
+      ],
+      "constraints": "Use only the authorized p1195 textbook page content. Keep all examples labeled as textbook examples. Preserve formula symbols, units, currency direction, and calculation values exactly. Do not add outside sources, current-market claims, or trading advice."
+    },
+    {
+      "title": "지금의 현금흐름",
+      "source": "Printed p.320 / p1195 physical p.968",
+      "scene": "원화1200원차입→달러1매입→연2%달러운용의세화살표.차입상환과외화운용을별도선으로구분한다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "원화를 빌려 달러를 매입하고 운용하는 흐름이구나."
+        }
+      ],
+      "labels": [
+        "교재 예제",
+        "원화 1,200원 차입",
+        "달러 1달러 매입·운용",
+        "1년 후 원화 상환액 1,248원"
+      ],
+      "constraints": "Use only the authorized p1195 textbook page content. Keep all examples labeled as textbook examples. Preserve formula symbols, units, currency direction, and calculation values exactly. Do not add outside sources, current-market claims, or trading advice."
+    },
+    {
+      "title": "만기에 받을 달러를 고정",
+      "source": "Printed p.320 / p1195 physical p.968",
+      "scene": "달러예금이1.02달러가되고처음시점에그1.02달러를선물환매도해받을원화를고정하는타임라인.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "만기에 받을 1.02달러의 환전가격을 선물환 매도로 정하는 거야."
+        }
+      ],
+      "labels": [
+        "1달러 × 1.02 = 1.02달러",
+        "처음에 1.02달러 선물환 매도",
+        "약정 환율 1,230원/달러"
+      ],
+      "constraints": "Use only the authorized p1195 textbook page content. Keep all examples labeled as textbook examples. Preserve formula symbols, units, currency direction, and calculation values exactly. Do not add outside sources, current-market claims, or trading advice."
+    },
+    {
+      "title": "만기 차액 확인",
+      "source": "Printed p.320 / p1195 physical p.968",
+      "scene": "수취1254.6원과상환1248원을각각큰칸에놓고차액6.6원을계산한다.보장문구금지.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "교재 가정에서 수취액과 상환액의 차이가 6.6원이네."
+        }
+      ],
+      "labels": [
+        "선물환 수취 = 1.02 × 1,230 = 1,254.6원",
+        "차입 원리금 = 1,200 × 1.04 = 1,248원",
+        "차액 = 6.6원",
+        "비용·거래제약 등을 제외한 교재 예제"
+      ],
+      "constraints": "Use only the authorized p1195 textbook page content. Keep all examples labeled as textbook examples. Preserve formula symbols, units, currency direction, and calculation values exactly. Do not add outside sources, current-market claims, or trading advice."
+    },
+    {
+      "title": "방향을 이름보다 먼저",
+      "source": "Printed p.320 / p1195 physical p.968",
+      "scene": "현재흐름원화차입/달러운용과반대흐름원화운용/달러차입을두줄로나눈다.가격조건없는매매권유금지.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "반대 괴리에서는 반대 거래를 비교해. 이름보다 실제 차입·운용 방향을 읽어야 해."
+        }
+      ],
+      "labels": [
+        "선물환 고평가: 선물환 매도·달러 현물 매입",
+        "반대 괴리: 반대 방향 검토",
+        "교재의 매수·매도 차익거래 명칭과 구별해 읽기"
+      ],
+      "constraints": "Use only the authorized p1195 textbook page content. Keep all examples labeled as textbook examples. Preserve formula symbols, units, currency direction, and calculation values exactly. Do not add outside sources, current-market claims, or trading advice."
+    },
+    {
+      "title": "보유비용 모형",
+      "source": "Printed p.320 / p1195 physical p.968",
+      "scene": "현물보유비용과혜택을저울에놓는다.통화금리와상품보관비용을섞지않는다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "현물을 보유하는 데 드는 비용과 보유 중 받는 혜택이 균형가격에 연결되네."
+        }
+      ],
+      "labels": [
+        "선물이론가격 = 현물가격 + 순보유비용",
+        "차입·보관비용 − 배당·편익수익",
+        "비용의 금액과 이자율 단위를 구별"
+      ],
+      "constraints": "Use only the authorized p1195 textbook page content. Keep all examples labeled as textbook examples. Preserve formula symbols, units, currency direction, and calculation values exactly. Do not add outside sources, current-market claims, or trading advice."
+    },
+    {
+      "title": "주가지수 예제",
+      "source": "Printed p.320 / p1195 physical p.968",
+      "scene": "현물100포인트·연금리6%·연배당률2%·3개월이라는조건을순서대로대입한다.",
+      "dialogue": [
+        {
+          "speaker": "누나",
+          "text": "원전 예제는 3개월을 연 단위 3/12로 환산한 근사 계산이야."
+        }
+      ],
+      "labels": [
+        "교재 예제: 현물지수 100포인트",
+        "연금리 6% / 연배당률 2% / 3개월",
+        "F* ≈ 100 × [1 + (0.06 − 0.02) × 3/12]",
+        "교재 계산값: 101포인트"
+      ],
+      "constraints": "Use only the authorized p1195 textbook page content. Keep all examples labeled as textbook examples. Preserve formula symbols, units, currency direction, and calculation values exactly. Do not add outside sources, current-market claims, or trading advice."
+    },
+    {
+      "title": "식의 조건까지 함께",
+      "source": "Printed p.320 / p1195 physical p.968",
+      "scene": "교재근사계산메모와정밀계산메모를분리하고비용·조달·만기조건체크를확인한다.",
+      "dialogue": [
+        {
+          "speaker": "여자 친구",
+          "text": "이론가격은 미래 가격의 예언이 아니라, 가정을 맞춘 비교 기준이구나."
+        }
+      ],
+      "labels": [
+        "원전의 선물환율 균형식과 금리차 근사식 구별",
+        "표시통화·기간·금리 기호 확인",
+        "다음: 투기거래와 헤지거래"
+      ],
+      "constraints": "Use only the authorized p1195 textbook page content. Keep all examples labeled as textbook examples. Preserve formula symbols, units, currency direction, and calculation values exactly. Do not add outside sources, current-market claims, or trading advice."
+    }
+  ],
+  "preparationOnly": true,
+  "releaseAfter": "05-18 and06-01through04 complete",
+  "officialSupplement": {
+    "url": "https://www.bis.org/publications/qr-201609/covered-interest-parity-lost-understanding-cross-currency-basis",
+    "verifiedAt": "2026-11-16",
+    "purpose": "Coveredinterestparity assumptions and realworld deviations"
+  }
+}

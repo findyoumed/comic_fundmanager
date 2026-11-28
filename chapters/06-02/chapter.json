@@ -1,0 +1,52 @@
+{
+  "id": "06-02",
+  "title": "선도(Forward)거래",
+  "sourceChapter": "제3과목 제6장 파생상품투자운용/투자전략",
+  "sourceTopic": "Topic 02 선도(Forward)거래",
+  "sourcePage": "인쇄 pp.312–313 / 현재 p1195 PDF 물리 pp.960–961; 다음962/인쇄314 Topic03",
+  "sourceDetails": "2026-11-17 현재 p1195 PDF 물리960–961 및 캡처0960–0961의 인쇄312–313 본문 전체를 재시각 확인했다. 다음0962/인쇄314는 Topic03 시작이다. 과거 p1476 물리1188–1189와 현재 PDF를 구별한다. 배추10,000포기·3개월·계약3,000원·만기시장5,000원 예제는 매수자+2,000원/매도자−2,000원(포기당)이다. 별도7,000원 예제와 섞지 않는다. PNG8개와 실제690px JPG8개를 전수 재시각 확인하여004/005/006/007의 교정 필요를 발견했다. 상세 reviews/06-02-reaudit-20261117.json. 교정과 재검토 전 완료 인증은 보류한다.",
+  "sourceStatus": "source-verified",
+  "format": "naver-webtoon-vertical-scroll",
+  "episodeGoal": "선도와 선물을 구분하고 미래 거래 약속의 계약손익·헤지 목적·신용위험을 설명한다.",
+  "script": "script.md",
+  "storyboard": "storyboard.md",
+  "explanation": "explanation.md",
+  "imagePrompts": "image_prompts.md",
+  "status": "complete",
+  "plannedCutCount": 8,
+  "scrollAssets": [
+    "scroll/06-02-001.png",
+    "scroll/06-02-002.png",
+    "scroll/06-02-003.png",
+    "scroll/06-02-004.png",
+    "scroll/06-02-005.png",
+    "scroll/06-02-006.png",
+    "scroll/06-02-007.png",
+    "scroll/06-02-008.png"
+  ],
+  "review": "webtoon_review.json",
+  "exportDirectory": "../../upload_ready/naver_challenge/06-02",
+  "exportManifest": "../../upload_ready/NAVER_EXPORT_MANIFEST.csv",
+  "imageGenerationStatus": {
+    "state": "complete",
+    "assetCount": 8,
+    "completedAt": "2026-11-16",
+    "tool": "built-in image_gen"
+  },
+  "naverRequirementsVerifiedAt": "2026-11-19",
+  "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
+  "naverUploadLimitsVerified": {
+    "widthPx": 690,
+    "formats": [
+      "jpg",
+      "gif"
+    ],
+    "maxFileBytes": 5242880,
+    "maxEpisodeBytes": 52428800,
+    "verifiedAt": "2026-11-19"
+  },
+  "correctionAudit": "../../reviews/06-02-reaudit-20261117.json",
+  "correctionReview": "../../reviews/06-02-correction-review-20261119.json",
+  "sourcePrintedPages": "312–313",
+  "sourcePhysicalPages": "960–961"
+}

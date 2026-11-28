@@ -8,3 +8,7 @@
 6. 기대수익·위험·상관관계의 불변 가정과 1987년 블랙먼데이 때 Floor 확보에 실패한 역사적 사례를 소개해 ‘보험’이 무조건적 보장을 뜻하지 않는다는 한계를 남긴다.
 
 원전 범위: 인쇄 pp.222–223, PDF 물리 pp.1073–1074.
+
+## Source pagination note
+
+Source pagination correction (2026-11-28): Older p1476 physical-page references in this document are historical; the active edition is the available p1195 PDF. Use CHAPTER_04_SOURCE_CROSSWALK.md for the verified printed-to-physical mapping.

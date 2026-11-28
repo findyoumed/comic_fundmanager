@@ -32,7 +32,10 @@
   "naverRequirementsVerified": "https://help.naver.com/service/5635/contents/18779?lang=ko&osType=COMMONOS",
   "naverUploadLimitsVerified": {
     "widthPx": 690,
-    "formats": ["jpg", "gif"],
+    "formats": [
+      "jpg",
+      "gif"
+    ],
     "maxFileBytes": 5242880,
     "maxEpisodeBytes": 52428800,
     "verifiedAt": "2026-11-13"
@@ -41,5 +44,8 @@
     "state": "complete",
     "completedAt": "2026-11-14",
     "assetCount": 10
-  }
+  },
+  "plannedCutCount": 10,
+  "sourcePrintedPages": "257–258",
+  "sourcePhysicalPages": "1114–1115"
 }
